@@ -1,4 +1,215 @@
 {
   "verifier": [],
-  "sauver": []
+  "sauver": [
+    {
+      "id": "923410f11edd",
+      "title": "Aus der Géigend",
+      "start": "2026-11-28T14:00",
+      "end": "2026-12-19T18:00",
+      "venue": "Galerie Pavillon du Centenaire",
+      "url": "https://www.echo.lu/fr/experiences/aus-der-geigend-6s7lnU",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Exposition de Chantal Maquet La Galerie GO ART et le Cercle artistique de Luxembourg vous invitent à découvrir l’exposition de Chantal Maquet, lauréate du Prix Grand-Duc Adolphe 2025, placé sous le haut patronage de Son Altesse Royale la Grande-Duche"
+    },
+    {
+      "id": "9b5382590265",
+      "title": "\"Grenzenlos\" Gemeinschafts-Concert",
+      "start": "2026-12-12T20:00",
+      "end": "2026-12-12T23:00",
+      "venue": "Centre Culturel Larei Vianden",
+      "url": "https://www.echo.lu/fr/experiences/grenzenlos-concert-veiner-musik-KyUSrA",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Das Gemeinschaftskonzert „Grenzenlos“ ist eine grenzüberschreitende Zusammenarbeit zwischen den Musikvereinen „Musikfreunde Altrich/Wengerohr“ und „Musikverein Lyra Mettendorf“. Mit rund 120 aktiven Musikerinnen und Musikern ist aus dem Zusammenschlu"
+    },
+    {
+      "id": "cd0a37978d74",
+      "title": "SINGENDE KLINGENDE BASILIKA",
+      "start": "2026-12-18T20:00",
+      "end": "2026-12-18T21:00",
+      "venue": "Basilique Echternach",
+      "url": "https://www.echo.lu/fr/experiences/singende-klingende-basilika-Hvambm",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "WeihnachtsKonzert mit 3 Chören (BasilikaChor, Consdor-Berdorf, Eurocantica + Orchester Estro Armonico"
+    },
+    {
+      "id": "0878a11adead",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2026-12-20T15:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "9f36a35a82fa",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2026-12-27T15:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "b206c5921e9d",
+      "title": "Tuffi - Junior Atelier (4-6)",
+      "start": "2027-01-16T10:30",
+      "end": "2027-01-16T11:30",
+      "venue": "Cercle Cité - Salle 503",
+      "url": "https://www.echo.lu/fr/experiences/tuffi-junior-atelier-4-6-hLvR4a",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "De klengen Äisbier An dëse Geschichten hunn sech der verluer a froe sech, ewéi se erëm heem kommen. Elleng sinn se verluer, mee mat Hëllef vu gudde Frënn, fanne Si de richtege Wee fir erëm heem bei Famill ze kommen. Alter : 4 bis 6 Joer Reservéierung"
+    },
+    {
+      "id": "c3b9769177ef",
+      "title": "Pferdetasche",
+      "start": "2027-01-30T10:00",
+      "end": "2027-01-30T12:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/pferdetasche-horse-bag-4WxuuX",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Nähkurs mit Anne-Marie Herckes Workshop Ein Pferd zum Mitnehmen? Das ist möglich: in diesem Kurs nähen die Kinder eine Tasche in Pferdform und haben ihr Pferd immer dabei. Infos Anne-Marie Herckes hat Modedesign an der „Royal Academy\" in Antwerpen un"
+    },
+    {
+      "id": "9c675ee2b661",
+      "title": "Family Day",
+      "start": "2027-01-30T11:00",
+      "end": "2027-01-30T17:00",
+      "venue": "Cercle Cité",
+      "url": "https://www.echo.lu/fr/experiences/family-day-TARDeN",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Tuffi Atelier (4-12) Les services culturels et pédagogiques de la Ville de Luxembourg invitent les enfants et leurs parents à une journée ludique au sein du Cercle Cité afin de découvrir et redécouvrir des jeux de société et de participer à des ateli"
+    },
+    {
+      "id": "90685a141802",
+      "title": "Eichhörnchen-Laterne",
+      "start": "2027-01-31T10:00",
+      "end": "2027-01-31T12:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/eichhornchen-laterne-squirrel-lantern-jQeaBB",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Eltern-Kind-Kreativworkshop mit Christelle Filet-Klein Workshop In diesem Eltern-Kind-Workshop gestalten Groß und Klein gemeinsam einen einzigartigen Lampion – mit Transparentpapier, Farben und Fantasie. Ob für den Laternenumzug oder als leuchtende D"
+    },
+    {
+      "id": "8103da61bfc9",
+      "title": "Kopfbedeckung für Karneval",
+      "start": "2027-02-06T10:30",
+      "end": "2027-02-06T12:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/kopfbedeckung-fur-karneval-a-cap-for-carnival-vaF1JT",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kreativworkshop mit Sophie Dewalque Workshop In diesem Kreativworkshop gestalten die Kinder eine Kappe ganz nach ihren Vorstellungen und Wünschen für Karneval. Infos Sophie Dewalque ist eine luxemburgische Mode- und Stoffdesignerin und Gründerin des "
+    },
+    {
+      "id": "6fc41120dd04",
+      "title": "Tango & Gastronomie – Ein Abend voller Leidenschaft und Genuss",
+      "start": "2027-02-26T18:00",
+      "end": "2027-02-26T23:30",
+      "venue": "Restaurant Bosque FeVi",
+      "url": "https://www.echo.lu/fr/experiences/tango-gastronomy-an-evening-of-passion-and-flavour-L5nzxj",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Wenn die Eleganz des Tangos auf die Kunst der gehobenen Gastronomie trifft. Genießen Sie Live-Musik, exquisite Küche und Tanz in stilvoller Atmosphäre – für Anfänger ohne Vorkenntnisse ebenso wie für erfahrene Tänzer Tango & Gastronomie – Ein Abend v"
+    },
+    {
+      "id": "473ce5079cf1",
+      "title": "Türkranz fürs Frühjahr",
+      "start": "2027-02-26T19:00",
+      "end": "2027-02-26T21:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/turkranz-furs-fruhjahr-a-door-wreath-for-spring-Pf0fUu",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Blumenworkshop mit Edith Riehm Workshop Die Natur erwacht – und mit ihr eine Vielfalt an frischen Farben und natürlichen Materialien. Entdecken Sie die Farben und die Schönheit der neuen Jahreszeit und gestalten Sie aus Naturmaterialien einen frühlin"
+    },
+    {
+      "id": "5707e243bcd1",
+      "title": "Mensch-ägere-dich-nicht",
+      "start": "2027-02-27T10:00",
+      "end": "2027-02-27T11:30",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/mensch-argere-dich-nicht-board-game-4yk86W",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kreativworkshop mit Carla Marques Workshop Gemeinsam gestalten wir unseren eigenen Klassiker „Mensch ärgere dich nicht“ auf Holz und verwandeln ihn in ein ganz persönliches Brettspiel. Kinder können alleine oder gemeinsam mit ihren Eltern kreativ wer"
+    },
+    {
+      "id": "5ac82fa6b96c",
+      "title": "Löwenmähne",
+      "start": "2027-03-07T10:00",
+      "end": "2027-03-07T11:30",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/lowenmahne-lion-s-mane-qlfZkG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kreativworkshop mit Carla Marques Workshop Die Kinder gestalten ihren eigenen Löwen auf einem Holzanhänger, bemalen ihn bunt und fädeln eine wunderschöne Mähne aus Wolle oder bunten Fäden. So entsteht eine einzigartige Dekoration, die sie mit nach Ha"
+    },
+    {
+      "id": "21db0b425fff",
+      "title": "Schuhe kreativ gestalten",
+      "start": "2027-03-07T14:00",
+      "end": "2027-03-07T16:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/schuhe-kreativ-gestalten-creative-shoe-customization-l-OGAE",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kreativworkshop mit Christelle Klein Workshop In diesem Workshop können die Kinder ihrer Kreativität beim Bemalen ihrer Schuhe freien Lauf lassen – frei nach dem Motto: Farbe oder Glitzer? Lëtz‘ style! Infos Seit ihrer Kindheit ist die Passion von Ch"
+    },
+    {
+      "id": "5f7eee6cb2ba",
+      "title": "Feenhaus aus DRY CLAY",
+      "start": "2027-03-13T13:00",
+      "end": "2027-03-13T15:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/feenhaus-aus-dry-clay-fairy-house-made-of-dry-clay-XsYVlH",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kreativworkshop für Kinder & Erwachene mit Christelle Filet-Klein Workshop Aus einfachen Gläsern und mit etwas Fantasie entstehen in diesem zweitägigen Workshop zauberhafte Feenhäuser – individuell gestaltet mit DRY CLAY und viel Liebe zum Detail. Fü"
+    },
+    {
+      "id": "cf5303c20d4a",
+      "title": "Feenhaus aus DRY CLAY",
+      "start": "2027-03-14T13:00",
+      "end": "2027-03-14T15:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/feenhaus-aus-dry-clay-fairy-house-made-of-dry-clay-XsYVlH",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kreativworkshop für Kinder & Erwachene mit Christelle Filet-Klein Workshop Aus einfachen Gläsern und mit etwas Fantasie entstehen in diesem zweitägigen Workshop zauberhafte Feenhäuser – individuell gestaltet mit DRY CLAY und viel Liebe zum Detail. Fü"
+    },
+    {
+      "id": "8483662c5af3",
+      "title": "Sunday Stitches",
+      "start": "2027-02-21T10:00",
+      "end": "2027-02-21T12:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/sunday-stitches-pHhHms",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Häkelkurs mit Christelle Filet-Klein Workshop Ob Du gerade erst loslegen möchtest oder schon ein Projekt auf den Nadeln hast – diese beiden Sonntagvormittage gehören ganz deinem Handarbeitsmoment. In entspannter Runde wird gehäkelt, gequatscht und we"
+    },
+    {
+      "id": "a6f373abf058",
+      "title": "Sunday Stitches",
+      "start": "2027-02-28T10:00",
+      "end": "2027-02-28T12:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/sunday-stitches-pHhHms",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Häkelkurs mit Christelle Filet-Klein Workshop Ob Du gerade erst loslegen möchtest oder schon ein Projekt auf den Nadeln hast – diese beiden Sonntagvormittage gehören ganz deinem Handarbeitsmoment. In entspannter Runde wird gehäkelt, gequatscht und we"
+    },
+    {
+      "id": "ee84116d5aca",
+      "title": "Sunday Stitches",
+      "start": "2027-05-02T10:00",
+      "end": "2027-05-02T12:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/sunday-stitches-pHhHms",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Häkelkurs mit Christelle Filet-Klein Workshop Ob Du gerade erst loslegen möchtest oder schon ein Projekt auf den Nadeln hast – diese beiden Sonntagvormittage gehören ganz deinem Handarbeitsmoment. In entspannter Runde wird gehäkelt, gequatscht und we"
+    },
+    {
+      "id": "1ff39ffcf8c2",
+      "title": "Sunday Stitches",
+      "start": "2027-05-09T10:00",
+      "end": "2027-05-09T12:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/sunday-stitches-pHhHms",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Häkelkurs mit Christelle Filet-Klein Workshop Ob Du gerade erst loslegen möchtest oder schon ein Projekt auf den Nadeln hast – diese beiden Sonntagvormittage gehören ganz deinem Handarbeitsmoment. In entspannter Runde wird gehäkelt, gequatscht und we"
+    }
+  ]
 }
