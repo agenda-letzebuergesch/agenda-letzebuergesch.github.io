@@ -1,5 +1,16 @@
 {
-  "verifier": [],
+  "verifier": [
+    {
+      "id": "3b0a4424007d",
+      "title": "Kinderlesung: Fuesent",
+      "start": "2027-02-12T14:00",
+      "end": "2027-02-12T14:30",
+      "venue": "Kulturhuef Musée Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/children-s-reading-session-fuesent-dPyfOL",
+      "reason": "mention « en luxembourgeois » dans le texte, lb non déclaré",
+      "snippet": "Verbringen Sie einen Sonntagnachmittag mit Christiane Kremer im Kulturhuef und lassen Sie sich zwei tolle Geschichten auf Luxemburgisch vorlesen! \"De Kuakerino - E Fräsch wëll an de Ballet\" von Stefanie Reich und Anja Ackermann Der Kuakerino ist glüc"
+    }
+  ],
   "sauver": [
     {
       "id": "923410f11edd",
@@ -12,6 +23,26 @@
       "snippet": "Exposition de Chantal Maquet La Galerie GO ART et le Cercle artistique de Luxembourg vous invitent à découvrir l’exposition de Chantal Maquet, lauréate du Prix Grand-Duc Adolphe 2025, placé sous le haut patronage de Son Altesse Royale la Grande-Duche"
     },
     {
+      "id": "0a4f69fa4eee",
+      "title": "Stroossener Chrëschtmaart 2026",
+      "start": "2026-12-11T16:00",
+      "end": "2026-12-11T22:00",
+      "venue": "Parc Barblé",
+      "url": "https://www.echo.lu/fr/experiences/stroossener-chreschtmaart-2026-p-rhEo",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "De Stroossener Chrëschtmaart ass nees do! 🎄✨ Kommt den 11. an 12. Dezember 2026 vu 16:00 bis 22:00 Auer an de Parc Barblé a genéisst eng gemittlech Chrëschtdagsstëmmung mat gudder Musek a Concerten. Mir freeën eis op Iech! 25 aussergewéinlech Chalete"
+    },
+    {
+      "id": "6bfc63457b5d",
+      "title": "Stroossener Chrëschtmaart 2026",
+      "start": "2026-12-12T16:00",
+      "end": "2026-12-12T22:00",
+      "venue": "Parc Barblé",
+      "url": "https://www.echo.lu/fr/experiences/stroossener-chreschtmaart-2026-p-rhEo",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "De Stroossener Chrëschtmaart ass nees do! 🎄✨ Kommt den 11. an 12. Dezember 2026 vu 16:00 bis 22:00 Auer an de Parc Barblé a genéisst eng gemittlech Chrëschtdagsstëmmung mat gudder Musek a Concerten. Mir freeën eis op Iech! 25 aussergewéinlech Chalete"
+    },
+    {
       "id": "9b5382590265",
       "title": "\"Grenzenlos\" Gemeinschafts-Concert",
       "start": "2026-12-12T20:00",
@@ -20,6 +51,106 @@
       "url": "https://www.echo.lu/fr/experiences/grenzenlos-concert-veiner-musik-KyUSrA",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Das Gemeinschaftskonzert „Grenzenlos“ ist eine grenzüberschreitende Zusammenarbeit zwischen den Musikvereinen „Musikfreunde Altrich/Wengerohr“ und „Musikverein Lyra Mettendorf“. Mit rund 120 aktiven Musikerinnen und Musikern ist aus dem Zusammenschlu"
+    },
+    {
+      "id": "94c19794925a",
+      "title": "Exposition : MOMENTER AUS DER NATUR",
+      "start": "2026-12-02T15:00",
+      "end": "2026-12-02T19:00",
+      "venue": "Galerie \"A Spiren\"",
+      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
+    },
+    {
+      "id": "be579c6f3732",
+      "title": "Exposition : MOMENTER AUS DER NATUR",
+      "start": "2026-12-03T15:00",
+      "end": "2026-12-03T19:00",
+      "venue": "Galerie \"A Spiren\"",
+      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
+    },
+    {
+      "id": "ec5865af4975",
+      "title": "Exposition : MOMENTER AUS DER NATUR",
+      "start": "2026-12-04T15:00",
+      "end": "2026-12-04T19:00",
+      "venue": "Galerie \"A Spiren\"",
+      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
+    },
+    {
+      "id": "97b15e9787b4",
+      "title": "Exposition : MOMENTER AUS DER NATUR",
+      "start": "2026-12-05T15:00",
+      "end": "2026-12-05T19:00",
+      "venue": "Galerie \"A Spiren\"",
+      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
+    },
+    {
+      "id": "e2dd623ae92a",
+      "title": "Exposition : MOMENTER AUS DER NATUR",
+      "start": "2026-12-06T15:00",
+      "end": "2026-12-06T19:00",
+      "venue": "Galerie \"A Spiren\"",
+      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
+    },
+    {
+      "id": "4375de17e120",
+      "title": "Exposition : MOMENTER AUS DER NATUR",
+      "start": "2026-12-09T15:00",
+      "end": "2026-12-09T19:00",
+      "venue": "Galerie \"A Spiren\"",
+      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
+    },
+    {
+      "id": "c57daa690550",
+      "title": "Exposition : MOMENTER AUS DER NATUR",
+      "start": "2026-12-10T15:00",
+      "end": "2026-12-10T19:00",
+      "venue": "Galerie \"A Spiren\"",
+      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
+    },
+    {
+      "id": "da01907da259",
+      "title": "Exposition : MOMENTER AUS DER NATUR",
+      "start": "2026-12-11T15:00",
+      "end": "2026-12-11T19:00",
+      "venue": "Galerie \"A Spiren\"",
+      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
+    },
+    {
+      "id": "7e33a6b32579",
+      "title": "Exposition : MOMENTER AUS DER NATUR",
+      "start": "2026-12-12T15:00",
+      "end": "2026-12-12T19:00",
+      "venue": "Galerie \"A Spiren\"",
+      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
+    },
+    {
+      "id": "201cd256ff57",
+      "title": "Exposition : MOMENTER AUS DER NATUR",
+      "start": "2026-12-13T15:00",
+      "end": "2026-12-13T19:00",
+      "venue": "Galerie \"A Spiren\"",
+      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
     },
     {
       "id": "cd0a37978d74",
@@ -60,6 +191,16 @@
       "url": "https://www.echo.lu/fr/experiences/tuffi-junior-atelier-4-6-hLvR4a",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "De klengen Äisbier An dëse Geschichten hunn sech der verluer a froe sech, ewéi se erëm heem kommen. Elleng sinn se verluer, mee mat Hëllef vu gudde Frënn, fanne Si de richtege Wee fir erëm heem bei Famill ze kommen. Alter : 4 bis 6 Joer Reservéierung"
+    },
+    {
+      "id": "9e578fe6aa6e",
+      "title": "CMCM Luxembourg Indoor Meeting 2027",
+      "start": "2027-01-17T14:00",
+      "end": "2027-01-17T19:00",
+      "venue": "Centre National Sportif & Culturel COQUE",
+      "url": "https://www.echo.lu/fr/experiences/cmcm-luxembourg-indoor-meeting-2027-8DpGpG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Internationales Hallen-Leichtathletikmeeting – World Athletics Indoor Tour Silver Das CMCM Luxembourg Indoor Meeting bringt internationale Spitzenathleten und die besten luxemburgischen Athleten in der Coque in Luxemburg-Kirchberg zu einem Wettkampfn"
     },
     {
       "id": "c3b9769177ef",
@@ -132,6 +273,16 @@
       "snippet": "Kreativworkshop mit Carla Marques Workshop Gemeinsam gestalten wir unseren eigenen Klassiker „Mensch ärgere dich nicht“ auf Holz und verwandeln ihn in ein ganz persönliches Brettspiel. Kinder können alleine oder gemeinsam mit ihren Eltern kreativ wer"
     },
     {
+      "id": "5daa221f4053",
+      "title": "MARCIN",
+      "start": "2027-03-01T20:30",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/marcin-1k3MBQ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "An Evening With Marcin Venue: Rockhal Club Configuration: Standing Promoter: Rockhal Doors: 20:00 About Marcin is a Polish guitarist who plays the acoustic guitar like a one-man orchestra: bass, melody and percussion all at once, thanks to a breathta"
+    },
+    {
       "id": "5ac82fa6b96c",
       "title": "Löwenmähne",
       "start": "2027-03-07T10:00",
@@ -172,6 +323,36 @@
       "snippet": "Kreativworkshop für Kinder & Erwachene mit Christelle Filet-Klein Workshop Aus einfachen Gläsern und mit etwas Fantasie entstehen in diesem zweitägigen Workshop zauberhafte Feenhäuser – individuell gestaltet mit DRY CLAY und viel Liebe zum Detail. Fü"
     },
     {
+      "id": "865b254b40ac",
+      "title": "MANON LISA",
+      "start": "2027-04-06T20:30",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/manon-lisa-aaiYVy",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "PETIT PECHEUR Venue: Rockhal Club Configuration: Standing Promoter: Rockhal Doors: 20:00 About Manon Lisa est une autrice, compositrice et interprète française dont la chanson engagée, à la croisée du slam et de la poésie, dit l’intime pour toucher à"
+    },
+    {
+      "id": "4f29e42894c9",
+      "title": "THE WATCH PLAYS GENESIS",
+      "start": "2027-04-11T16:00",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/the-watch-plays-genesis-qyt7ey",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Venue: Rockhal Club Configuration: Seated Promoter: Rockhal Doors: 15:00 About The Watch Plays Genesis is a progressive rock act built entirely around one mission: bringing Genesis’s legendary 1970–1976 era back to life, exactly as it sounded during "
+    },
+    {
+      "id": "27f077c2046e",
+      "title": "All about Design",
+      "start": "2027-04-24T10:00",
+      "end": "2027-04-24T16:00",
+      "venue": "Forum Geesseknäppchen",
+      "url": "https://redirect.echo.lu/ticket?link=5de54292b050c15913fb9a488232888c7ddd6bad6b06cef7e29550eee4d7d01173c266b8b1132b00f339aa1da230646d150bdda6fe663adc66d480c6448f25310e2908d33f11a5fe2a52b35efab8ab7559c48552c7cd0623e2345a38d3bc0ae9&id=B_ulGKd1b6lrLPEblwdAqN-ttsWHS",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Im Rahmen dieses Design-Tages haben die Teilnehmer*innen die Möglichkeit, mit der App „Fresco“ ihre eigenen Designs zu entwerfen. Der Vormittag ist der Gestaltung von Stickern gewidmet, am Nachmittag lernen wir die einzelnen Schritte kennen, die nöti"
+    },
+    {
       "id": "8483662c5af3",
       "title": "Sunday Stitches",
       "start": "2027-02-21T10:00",
@@ -210,6 +391,36 @@
       "url": "https://www.echo.lu/fr/experiences/sunday-stitches-pHhHms",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Häkelkurs mit Christelle Filet-Klein Workshop Ob Du gerade erst loslegen möchtest oder schon ein Projekt auf den Nadeln hast – diese beiden Sonntagvormittage gehören ganz deinem Handarbeitsmoment. In entspannter Runde wird gehäkelt, gequatscht und we"
+    },
+    {
+      "id": "4995e3f50ed6",
+      "title": "MESHUGGAH + PERIPHERY + VILDHJARTA",
+      "start": "2027-10-06T18:45",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/meshuggah-periphery-vildhjarta-5QmVKJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "The Forty-Year Anomaly with Special guests Periphery & Vildhjarta [TEMPLE OF METAL] Venue: Rockhal Main Hall Configuration: Standing Support: PERIPHERY + VILDHJARTA Doors: 18:00 About MESHUGGAH Few bands have altered the vocabulary of heavy music as "
+    },
+    {
+      "id": "70bfce0cddf2",
+      "title": "POWERWOLF + APOCALYPTICA + MAJESTICA",
+      "start": "2027-10-27T18:30",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/powerwolf-apocalyptica-majestica-bPIwT7",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Moral & Madness World Tour [TEMPLE OF METAL] Venue: Rockhal Main Hall Configuration: Standing Promoter: Rockhal Support: APOCALYPTICA + MAJESTICA Doors: 17:30 About POWERWOLF What began as an unconventional project in 2004 has evolved into one of the"
+    },
+    {
+      "id": "030196a839a7",
+      "title": "CHARLOTTE CARDIN",
+      "start": "2027-11-28T20:00",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/charlotte-cardin-l-WKPA",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Midnight, mon amour Tour Venue: Rockhal Main Hall Configuration: Standing Promoter: Rockhal Doors: 19:00 About Charlotte Cardin est cette chanteuse née à Montréal qui n’a jamais voulu se laisser enfermer dans une seule case, naviguant entre pop, R&B "
     }
   ]
 }
