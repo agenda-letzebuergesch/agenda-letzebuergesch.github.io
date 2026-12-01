@@ -1598,6 +1598,20 @@
     "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
+    "id": "b206c5921e9d",
+    "title": "Tuffi - Junior Atelier (4-6)",
+    "start": "2027-01-16T10:30",
+    "end": "2027-01-16T11:30",
+    "venue": "Cercle Cité - Salle 503",
+    "address": "Genistre 2, L-1623",
+    "description": "De klengen Äisbier An dëse Geschichten hunn sech der verluer a froe sech, ewéi se erëm heem kommen. Elleng sinn se verluer, mee mat Hëllef vu gudde Frënn, fanne Si de richtege Wee fir erëm heem bei Famill ze kommen. Alter : 4 bis 6 Joer Reservéierung obligatoresch. D'Aschreiwung ass vum 1. Dezember un op / Inscriptions à partir du 01 décembre tuffi@vdl.lu / www.citybiblio.lu",
+    "url": "https://www.echo.lu/fr/experiences/tuffi-junior-atelier-4-6-hLvR4a",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "b41945a1e160",
     "title": "Découvrez Lofy’s Place : une visite guidée",
     "start": "2027-01-16T15:00",
