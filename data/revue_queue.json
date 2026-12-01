@@ -2,16 +2,6 @@
   "verifier": [],
   "sauver": [
     {
-      "id": "923410f11edd",
-      "title": "Aus der Géigend",
-      "start": "2026-11-28T14:00",
-      "end": "2026-12-19T18:00",
-      "venue": "Galerie Pavillon du Centenaire",
-      "url": "https://www.echo.lu/fr/experiences/aus-der-geigend-6s7lnU",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Exposition de Chantal Maquet La Galerie GO ART et le Cercle artistique de Luxembourg vous invitent à découvrir l’exposition de Chantal Maquet, lauréate du Prix Grand-Duc Adolphe 2025, placé sous le haut patronage de Son Altesse Royale la Grande-Duche"
-    },
-    {
       "id": "52207245ac39",
       "title": "Agenda décembre",
       "start": "2026-12-01T09:00",
@@ -90,56 +80,6 @@
       "url": "https://www.echo.lu/fr/experiences/roller-disco-FgJugA",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Glissez dans une ambiance de Noël Le Roller Disco revient chez GRIDX 🛼 Après le succès des précédentes éditions, le Roller Disco fait son grand retour chez GRIDX pour une édition spéciale Noël ! Profitez d'un après-midi placé sous le signe du roller,"
-    },
-    {
-      "id": "94c19794925a",
-      "title": "Exposition : MOMENTER AUS DER NATUR",
-      "start": "2026-12-02T15:00",
-      "end": "2026-12-02T19:00",
-      "venue": "Galerie \"A Spiren\"",
-      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
-    },
-    {
-      "id": "be579c6f3732",
-      "title": "Exposition : MOMENTER AUS DER NATUR",
-      "start": "2026-12-03T15:00",
-      "end": "2026-12-03T19:00",
-      "venue": "Galerie \"A Spiren\"",
-      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
-    },
-    {
-      "id": "ec5865af4975",
-      "title": "Exposition : MOMENTER AUS DER NATUR",
-      "start": "2026-12-04T15:00",
-      "end": "2026-12-04T19:00",
-      "venue": "Galerie \"A Spiren\"",
-      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
-    },
-    {
-      "id": "97b15e9787b4",
-      "title": "Exposition : MOMENTER AUS DER NATUR",
-      "start": "2026-12-05T15:00",
-      "end": "2026-12-05T19:00",
-      "venue": "Galerie \"A Spiren\"",
-      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
-    },
-    {
-      "id": "e2dd623ae92a",
-      "title": "Exposition : MOMENTER AUS DER NATUR",
-      "start": "2026-12-06T15:00",
-      "end": "2026-12-06T19:00",
-      "venue": "Galerie \"A Spiren\"",
-      "url": "https://www.echo.lu/fr/experiences/exposition-momenter-aus-der-natur-vkL6Y3",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "🌿 MOMENTER AUS DER NATUR 🌿 Entdeckt d’Ausstellung vum Jean Theisen, Martin Patz a Jean-Paul Thiefels an der Galerie A Spiren a loosst Iech vun der Natur inspiréieren! 🥂 Vernissage: 26. November 2026 um 19:00 Auer 📅 Ausstellung: 27. November–13. Dezem"
     },
     {
       "id": "4375de17e120",
