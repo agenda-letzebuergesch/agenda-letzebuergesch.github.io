@@ -1,4 +1,45 @@
 {
   "verifier": [],
-  "sauver": []
+  "sauver": [
+    {
+      "id": "64e7b52954fd",
+      "title": "Café autour du fil & Repair Couture",
+      "start": "2026-12-05T14:00",
+      "end": "2026-12-05T17:00",
+      "venue": "MESA maison de la transition",
+      "url": "https://www.echo.lu/fr/experiences/cafe-autour-du-fil-repair-couture-J25sfR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "réparer au lieu de jeter Tous les premiers samedis du mois, rejoignez le Café autour du Fil à Facilitec, à Esch-sur-Alzette ! Le prochain rendez-vous : samedi 5 décembre, de 14h à 17h à Facilitec - 37b rue de la Fontaine, 4122 Esch-sur-Alzette (Accès"
+    },
+    {
+      "id": "33b99092f188",
+      "title": "De Literatur-Mëttwoch",
+      "start": "2026-12-16T18:30",
+      "end": "2026-12-16T20:00",
+      "venue": "Vieille Église St. Laurent, Diekirch",
+      "url": "https://www.echo.lu/fr/experiences/de-literatur-mettwoch-tGnDR-",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Femmes Pionnières Im Rahmen der 3. Lesung der Vorlesungsreihe \"Literatur-Mëttwoch\", die in Zusammenarbeit mit der Stadt Diekirch und Librairie Zimmer organisiert wird, freut sich das Musée d'Histoire[s] Diekirch, zum Jahresende \"Femmes Pionnières"
+    },
+    {
+      "id": "2ebf1b3b394b",
+      "title": "UGLY SWEATER XMAS PARTY",
+      "start": "2026-12-26T22:00",
+      "end": "",
+      "venue": "Brauerei - Big Beer Company",
+      "url": "https://www.echo.lu/fr/experiences/ugly-sweater-xmas-party-4IX-hS",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "DJ MAPE UGLY SWEATER XMAS PARTY 🎄✨ GET YOUR UGLIEST CHRISTMAS SWEATER READY! 📅 Saturday, December 26th 🎧 DJ MAPE 22h-03h 👉 Christmas & party hits! 🏆 UGLY SWEATER CONTEST • Wear your most ridiculous, outrageous or over-the-top Christmas sweater! • Sho"
+    },
+    {
+      "id": "9bb08578f578",
+      "title": "Kopfbedeckung für Karneval",
+      "start": "2027-01-30T13:00",
+      "end": "2027-01-30T14:30",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/kopfbedeckung-fur-karneval-a-cap-for-carnival-vaF1JT",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kreativworkshop mit Sophie Dewalque Workshop In diesem Kreativworkshop gestalten die Kinder eine Kappe ganz nach ihren Vorstellungen und Wünschen für Karneval. Infos Sophie Dewalque ist eine luxemburgische Mode- und Stoffdesignerin und Gründerin des "
+    }
+  ]
 }
