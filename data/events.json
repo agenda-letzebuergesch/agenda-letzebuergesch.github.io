@@ -982,6 +982,20 @@
     "reason": "texte en luxembourgeois (8 mots typiques)"
   },
   {
+    "id": "33b99092f188",
+    "title": "De Literatur-Mëttwoch",
+    "start": "2026-12-16T18:30",
+    "end": "2026-12-16T20:00",
+    "venue": "Vieille Église St. Laurent, Diekirch",
+    "address": "place Bech -, L-9211 DIEKIRCH",
+    "description": "mit Femmes Pionnières Im Rahmen der 3. Lesung der Vorlesungsreihe \"Literatur-Mëttwoch\", die in Zusammenarbeit mit der Stadt Diekirch und Librairie Zimmer organisiert wird, freut sich das Musée d'Histoire[s] Diekirch, zum Jahresende \"Femmes Pionnières du Luxembourg\" begrüssen zu dürfen. Der 2016 gegründete Verein hat es sich zum Ziel gesetzt, die Geschichte visionärer und inspirierender Frauen hervorzuheben, die zur Entwicklung Luxemburgs beigetragen haben. 4 Leserinnen des Vereins werden Auszüge aus dem 2024 erschienen Buch Eis Groussmammen vorlesen: die Präsidentin Joëlle Letsch, Colette Mart, Sandie Lahure und Valentina Becker. Im Laufe dieses Leseabends wird außerdem das neu erschienene Buch Mir sinn op Lëtzebuerg komm vorgestellt. Wir freuen uns darauf, Sie bei dieser Veranstaltung begrüßen zu dürfen! Freier Eintritt",
+    "url": "https://www.echo.lu/fr/experiences/de-literatur-mettwoch-tGnDR-",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "cba7c9e56687",
     "title": "Beweglichkeitskurs - Mobilitéitscours",
     "start": "2026-12-16T19:00",
