@@ -1458,6 +1458,20 @@
     "reason": "texte en luxembourgeois (4 mots typiques)"
   },
   {
+    "id": "1f1db5c328ba",
+    "title": "MiKonnect",
+    "start": "2027-01-15T19:00",
+    "end": "2027-01-15T21:00",
+    "venue": "Miseler Kollektiv - MiKo",
+    "address": "rue de Trèves 23, 6793 Grevenmacher",
+    "description": "An dat neit Joer mam Lynn a Sally En neit Joer, en neie Start –Zäit fir nei Impulser & Begéignungen! Wou wëll ech am neie Joer higoen? Wat wëll ech mat op mäi Wee huelen a wat dierf ech lassloossen? An dësem gemittleche Workshop huele mir eis Zäit, fir iwwer perséinlech Wënsch, Ziler a nei Perspektiven nozedenken. Mat klengen Übungen an inspiréierende Froen léiers du deng Prioritéite besser kennen, entdeckst nei Siichtweisen a kriss Iddien an Impulser fir dat neit Joer. Du kanns och spannend Saache wéi Orakelkaarten, Kristaller a Räucherwierker kenneléiere. Oppen fir jiddereen! Op Spendebasis ab 10 Eur",
+    "url": "https://www.echo.lu/fr/experiences/mikonnect-TAJqk4",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (8 mots typiques)"
+  },
+  {
     "id": "4f160fce60f2",
     "title": "D[ry]IE JANUARY",
     "start": "2027-01-15T19:00",
@@ -1610,6 +1624,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
+    "id": "95388231008c",
+    "title": "MiKonnect",
+    "start": "2027-01-22T19:00",
+    "end": "2027-01-22T21:00",
+    "venue": "Miseler Kollektiv - MiKo",
+    "address": "rue de Trèves 23, 6793 Grevenmacher",
+    "description": "Wollefs Vollmond Kreess an Meditatioun Vollmound Kreess Den éischte Vollmound vum Joer, och Wollefsmound genannt, invitéiert dech, bewosst bei dir selwer unzekommen an dech mat denger bannenzeger Kraaft ze verbannen. Guidéiert Chakra-Meditatioun ✧ D’Energie an d’Symbolik vum Wollefsmound ✧ Aféierung an d’Welt vun de siwe Chakren ✧Sacred Sounds mat Klangschuel, Trommel a Rassel ✧Connectioun mat denger Intuitioun a bannenzeger Kraaft ✧Gemeinsamt Vollmoundritual Oppen fir Fraen a Männer Oppene Bäitrag. ---------",
+    "url": "https://www.echo.lu/fr/experiences/mikonnect-qTjJiu",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (3 mots typiques)"
   },
   {
     "id": "3a68001b27b0",
@@ -2143,6 +2171,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (4 mots typiques)"
+  },
+  {
+    "id": "7a00efbaab18",
+    "title": "Kinderlesung: Fuesent mit Christiane Kremer (LU)",
+    "start": "2027-02-12T14:00",
+    "end": "2027-02-12T14:30",
+    "venue": "Kulturhuef Musée Grevenmacher",
+    "address": "ROUTE DE TREVES 54, L-6793 GREVENMACHER",
+    "description": "Kinderlesung: Fuesent mit Christiane Kremer (LU) Verbringen Sie einen Nachmittag mit Christiane Kremer im Kulturhuef und lassen Sie sich tolle Karnevalsgeschichten auf Luxemburgisch vorlesen!",
+    "url": "https://www.echo.lu/fr/experiences/children-s-story-time-carnival-with-christiane-kremer-lu-uuzAVZ",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "probable",
+    "reason": "mention « en luxembourgeois » dans le texte, lb non déclaré"
   },
   {
     "id": "a4b63f349eb0",
@@ -2851,7 +2893,7 @@
     "end": "2027-03-26T23:00",
     "venue": "Lëtzebuerg City Bibliothèque",
     "address": "rue du Genistre 3, 1623 Luxembourg",
-    "description": "Hutt dir iech scho mol gefrot, wat nuets anenger Bibliothéik geschitt? Fannt et eraus a besicht d’Lëtzebuerg City Bibliothèque am Kader vun der dësjäreger Nuecht vun de Bibliothéiken! Entdeckt d’Bibliothéik bei hirer aussergewéinlecher Ouverture bis 23:00 Auer, vun enger ganz neier Säit, inspizéiert déi verschidde Beräicher an Dokumenter a loosst iech vum Luisa Bevilacqua an déi faszinéierend Welt vun de Geschichten entféieren. O Mound, Mond, moon, lune oder luna : héichuewen am Himmel blénks du ëmmer t’selwecht fir jiddereen·t. Ob männlech oder weiblech, ob Gesiicht oder Schied, d’Dreem déi’s du eis schenks sinn onendlech. Verwandele kanns du dech an Hues, Prinzessin, Geescht oder Schwëster vun der Sonn, a ni hu mir es genuch denge Geschichten nozelauschteren. Mat \"O Luna\" hëlt d’Erzielkënschtlerin Kleng a Grouss op eng Entdeckungsrees mat fir deem sëlweregen Himmelskierper méi no ze kommen. E weidere besonneschen Highlight waart op déi kleng Bicherfrënn! Si kënnen hiert Liblingsplüschdéier matbréngen an et eng Nuecht an der Bibliothéik loossen. Wie weess, wat hire kuschelege Begleeder tëscht de Bicherregaler alles erlieft, wann et roueg gëtt? Reservéierung obligatoresch bibliotheque-events@vdl.lu www.citybiblio.lu",
+    "description": "Hutt dir iech scho mol gefrot, wat nuets anenger Bibliothéik geschitt? Fannt et eraus a besicht d’Lëtzebuerg City Bibliothèque am Kader vun der dësjäreger Nuecht vun de Bibliothéiken! Entdeckt d’Bibliothéik bei hirer aussergewéinlecher Ouverture bis 23:00 Auer, vun enger ganz neier Säit, inspizéiert déi verschidde Beräicher an Dokumenter a loosst iech vum Luisa Bevilacqua an déi faszinéierend Welt vun de Geschichten entféieren. O Mound, Mond, moon, lune oder luna : héichuewen am Himmel blénks du ëmmer t’selwecht fir jiddereen·t. Ob männlech oder weiblech, ob Gesiicht oder Schied, d’Dreem déi’s du eis schenks sinn onendlech. Verwandele kanns du dech an Hues, Prinzessin, Geescht oder Schwëster vun der Sonn, a ni hu mir es genuch denge Geschichten nozelauschteren. Mat \"O Luna\" hëlt d’Erzielkënschtlerin Kleng a Grouss op eng Entdeckungsrees mat fir deem sëlweregen Himmelskierper méi no ze kommen. E weidere besonneschen Highlight waart op déi kleng Bicherfrënn! Si kënnen hiert Liblingsplüschdéier matbréngen an et eng Nuecht an der Bibliothéik loossen. Wie weess, wat hire kuschelege Begleeder tëscht de Bicherregaler alles erlieft, wann et roueg gëtt? Ouni Unmeldung",
     "url": "https://www.echo.lu/fr/experiences/nuecht-vun-de-bibliotheiken-2027-Pc0RA7",
     "source": "ECHO API (officielle)",
     "echo": true,
@@ -2941,6 +2983,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "lb déclaré + mention explicite dans le texte"
+  },
+  {
+    "id": "6027facb1e7b",
+    "title": "Kinderlesung: Ostern",
+    "start": "2027-04-09T14:00",
+    "end": "2027-04-09T14:30",
+    "venue": "Kulturhuef Musée Grevenmacher",
+    "address": "ROUTE DE TREVES 54, L-6793 GREVENMACHER",
+    "description": "Verbringen Sie einen Nachmittag mit Christiane Kremer im Kulturhuef und lassen Sie sich tolle Ostergeschichten auf Luxemburgisch vorlesen!",
+    "url": "https://www.echo.lu/fr/experiences/children-s-reading-session-easter-edition-byfgE0",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "probable",
+    "reason": "mention « en luxembourgeois » dans le texte, lb non déclaré"
   },
   {
     "id": "b19c6e012c67",
