@@ -1,16 +1,6 @@
 {
   "verifier": [
     {
-      "id": "7a00efbaab18",
-      "title": "Kinderlesung: Fuesent mit Christiane Kremer (LU)",
-      "start": "2027-02-12T14:00",
-      "end": "2027-02-12T14:30",
-      "venue": "Kulturhuef Musée Grevenmacher",
-      "url": "https://www.echo.lu/fr/experiences/children-s-story-time-carnival-with-christiane-kremer-lu-uuzAVZ",
-      "reason": "mention « en luxembourgeois » dans le texte, lb non déclaré",
-      "snippet": "Kinderlesung: Fuesent mit Christiane Kremer (LU) Verbringen Sie einen Nachmittag mit Christiane Kremer im Kulturhuef und lassen Sie sich tolle Karnevalsgeschichten auf Luxemburgisch vorlesen!"
-    },
-    {
       "id": "6027facb1e7b",
       "title": "Kinderlesung: Ostern",
       "start": "2027-04-09T14:00",

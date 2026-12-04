@@ -757,8 +757,8 @@
     "reason": "texte en luxembourgeois (7 mots typiques)"
   },
   {
-    "id": "1998ead4e04d",
-    "title": "'t ass net ze gleewen",
+    "id": "b0033a5a8c1c",
+    "title": "! SOLD OUT ! 't ass net ze gleewen",
     "start": "2026-12-13T17:00",
     "end": "2026-12-13T18:15",
     "venue": "Kulturhaus Niederanven",
@@ -2087,20 +2087,6 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (4 mots typiques)"
-  },
-  {
-    "id": "7a00efbaab18",
-    "title": "Kinderlesung: Fuesent mit Christiane Kremer (LU)",
-    "start": "2027-02-12T14:00",
-    "end": "2027-02-12T14:30",
-    "venue": "Kulturhuef Musée Grevenmacher",
-    "address": "ROUTE DE TREVES 54, L-6793 GREVENMACHER",
-    "description": "Kinderlesung: Fuesent mit Christiane Kremer (LU) Verbringen Sie einen Nachmittag mit Christiane Kremer im Kulturhuef und lassen Sie sich tolle Karnevalsgeschichten auf Luxemburgisch vorlesen!",
-    "url": "https://www.echo.lu/fr/experiences/children-s-story-time-carnival-with-christiane-kremer-lu-uuzAVZ",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "probable",
-    "reason": "mention « en luxembourgeois » dans le texte, lb non déclaré"
   },
   {
     "id": "a4b63f349eb0",
