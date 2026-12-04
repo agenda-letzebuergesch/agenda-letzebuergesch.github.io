@@ -2887,20 +2887,6 @@
     "reason": "lb déclaré + mention explicite dans le texte"
   },
   {
-    "id": "6027facb1e7b",
-    "title": "Kinderlesung: Ostern",
-    "start": "2027-04-09T14:00",
-    "end": "2027-04-09T14:30",
-    "venue": "Kulturhuef Musée Grevenmacher",
-    "address": "ROUTE DE TREVES 54, L-6793 GREVENMACHER",
-    "description": "Verbringen Sie einen Nachmittag mit Christiane Kremer im Kulturhuef und lassen Sie sich tolle Ostergeschichten auf Luxemburgisch vorlesen!",
-    "url": "https://www.echo.lu/fr/experiences/children-s-reading-session-easter-edition-byfgE0",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "probable",
-    "reason": "mention « en luxembourgeois » dans le texte, lb non déclaré"
-  },
-  {
     "id": "b19c6e012c67",
     "title": "Visites guidées de l'exposition permanente",
     "start": "2027-04-11T16:00",
