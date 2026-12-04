@@ -1,4 +1,285 @@
 {
   "verifier": [],
-  "sauver": []
+  "sauver": [
+    {
+      "id": "4cd8cdde63db",
+      "title": "Winter Wonderquiz",
+      "start": "2026-12-17T19:00",
+      "end": "2026-12-17T22:30",
+      "venue": "Bei de Minettsdäpp – 8 rue Berwart L-4043 Esch/Uelzecht",
+      "url": "https://www.echo.lu/fr/experiences/winter-wonderquiz-AlFgkE",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "By Marco Grab a hot beverage and get cozy for our Winter Wonderquiz with Marco in English and Luxembourgish. 🎫 Entry fee: 5.- per person 💡 Groups: max. 6 players"
+    },
+    {
+      "id": "ce931cacc05d",
+      "title": "Foto Expo",
+      "start": "2026-12-12T14:00",
+      "end": "2026-12-12T18:00",
+      "venue": "Veiner Konstgalerie",
+      "url": "https://www.echo.lu/fr/experiences/photo-expo-LGkouX",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Entdecken Sie die einzigartigen Perspektiven lokaler Fotografen in der Ausstellung des Veiner Photoclubs. Die Ausstellung zeigt faszinierende Bilder von Veianen und darüber hinaus, aufgenommen durch die Linse passionierter Fotografen. Die Eröffnungsf"
+    },
+    {
+      "id": "7ef30361a004",
+      "title": "Foto Expo",
+      "start": "2026-12-13T14:00",
+      "end": "2026-12-13T18:00",
+      "venue": "Veiner Konstgalerie",
+      "url": "https://www.echo.lu/fr/experiences/photo-expo-LGkouX",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Entdecken Sie die einzigartigen Perspektiven lokaler Fotografen in der Ausstellung des Veiner Photoclubs. Die Ausstellung zeigt faszinierende Bilder von Veianen und darüber hinaus, aufgenommen durch die Linse passionierter Fotografen. Die Eröffnungsf"
+    },
+    {
+      "id": "6cd9ace8bb22",
+      "title": "A Cosy Winter Afternoon",
+      "start": "2026-12-20T14:00",
+      "end": "2026-12-20T18:00",
+      "venue": "Domaine Claude Bentz",
+      "url": "https://www.echo.lu/fr/experiences/a-cosy-winter-afternoon-OJ_rz2",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zum Jahresausklang laden wir Sie herzlich zu einem Cosy Winter Afternoon ! Sonntag, 20. Dezember 14:00 – 18:00 Uhr Freuen Sie sich auf einen festlichen Nachmittag mit Live-Musik und wunderschönen Weihnachtsliedern, präsentiert von der Sängerin Nina J"
+    },
+    {
+      "id": "bda0c4782e45",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-05T09:30",
+      "end": "2026-12-05T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "30bf035fec6b",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-06T09:30",
+      "end": "2026-12-06T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "921ae947ffcb",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-12T09:30",
+      "end": "2026-12-12T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "554526b81b14",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-13T09:30",
+      "end": "2026-12-13T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "01c72eb6e8dc",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-19T09:30",
+      "end": "2026-12-19T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "3765c462a52a",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-20T09:30",
+      "end": "2026-12-20T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "9b482ecc501d",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-21T09:30",
+      "end": "2026-12-21T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "002feb4e2525",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-22T09:30",
+      "end": "2026-12-22T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "d01b811fe4b4",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-23T09:30",
+      "end": "2026-12-23T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "c78cf8f771ee",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-24T09:30",
+      "end": "2026-12-24T12:00",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "b9147132dc99",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-27T09:30",
+      "end": "2026-12-27T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "c3075be795ce",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-28T09:30",
+      "end": "2026-12-28T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "3bb1f4900a7c",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-29T09:30",
+      "end": "2026-12-29T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "956572050af0",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-30T09:30",
+      "end": "2026-12-30T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "96aa9527b9a6",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2026-12-31T09:30",
+      "end": "2026-12-31T12:00",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "02815d8b20e8",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2027-01-02T09:30",
+      "end": "2027-01-02T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "a22865a2fc23",
+      "title": "Wanterzauber an der Robbesscheier",
+      "start": "2027-01-03T09:30",
+      "end": "2027-01-03T16:30",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
+    },
+    {
+      "id": "664501d613dc",
+      "title": "Chrëschtduerf – Weihnachtsdorf an der Robbesscheier",
+      "start": "2026-12-18T16:30",
+      "end": "2026-12-18T22:00",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/chreschtduerf-christmas-village-at-robbesscheier-a573Fy",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Glühwein, Steh-Fondue, Back-Atelier & Schneepiste unter Lichterketten Lust auf einen gemütlichen Winterabend unter Lichterketten? Ob mit Freunden, als Team-Treff oder mit der Familie – im Chrëschtduerf der Robbesscheier (auf der Wiese beim Sammeshaff"
+    },
+    {
+      "id": "eab4adeb9eda",
+      "title": "Chrëschtduerf – Weihnachtsdorf an der Robbesscheier",
+      "start": "2026-12-19T16:30",
+      "end": "2026-12-19T22:00",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/chreschtduerf-christmas-village-at-robbesscheier-a573Fy",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Glühwein, Steh-Fondue, Back-Atelier & Schneepiste unter Lichterketten Lust auf einen gemütlichen Winterabend unter Lichterketten? Ob mit Freunden, als Team-Treff oder mit der Familie – im Chrëschtduerf der Robbesscheier (auf der Wiese beim Sammeshaff"
+    },
+    {
+      "id": "e019a38b57ac",
+      "title": "Chrëschtduerf – Weihnachtsdorf an der Robbesscheier",
+      "start": "2026-12-20T16:30",
+      "end": "2026-12-20T22:00",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/chreschtduerf-christmas-village-at-robbesscheier-a573Fy",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Glühwein, Steh-Fondue, Back-Atelier & Schneepiste unter Lichterketten Lust auf einen gemütlichen Winterabend unter Lichterketten? Ob mit Freunden, als Team-Treff oder mit der Familie – im Chrëschtduerf der Robbesscheier (auf der Wiese beim Sammeshaff"
+    },
+    {
+      "id": "555b6f3c9a1c",
+      "title": "Chrëschtduerf – Weihnachtsdorf an der Robbesscheier",
+      "start": "2026-12-27T16:30",
+      "end": "2026-12-27T22:00",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/chreschtduerf-christmas-village-at-robbesscheier-a573Fy",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Glühwein, Steh-Fondue, Back-Atelier & Schneepiste unter Lichterketten Lust auf einen gemütlichen Winterabend unter Lichterketten? Ob mit Freunden, als Team-Treff oder mit der Familie – im Chrëschtduerf der Robbesscheier (auf der Wiese beim Sammeshaff"
+    },
+    {
+      "id": "3f68db0231ad",
+      "title": "Chrëschtduerf – Weihnachtsdorf an der Robbesscheier",
+      "start": "2027-01-02T16:30",
+      "end": "2027-01-02T22:00",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/chreschtduerf-christmas-village-at-robbesscheier-a573Fy",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Glühwein, Steh-Fondue, Back-Atelier & Schneepiste unter Lichterketten Lust auf einen gemütlichen Winterabend unter Lichterketten? Ob mit Freunden, als Team-Treff oder mit der Familie – im Chrëschtduerf der Robbesscheier (auf der Wiese beim Sammeshaff"
+    },
+    {
+      "id": "03d07554115b",
+      "title": "Chrëschtduerf – Weihnachtsdorf an der Robbesscheier",
+      "start": "2027-01-03T16:30",
+      "end": "2027-01-03T22:00",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/chreschtduerf-christmas-village-at-robbesscheier-a573Fy",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Glühwein, Steh-Fondue, Back-Atelier & Schneepiste unter Lichterketten Lust auf einen gemütlichen Winterabend unter Lichterketten? Ob mit Freunden, als Team-Treff oder mit der Familie – im Chrëschtduerf der Robbesscheier (auf der Wiese beim Sammeshaff"
+    },
+    {
+      "id": "a5d5d48ccfbc",
+      "title": "Chrëschtduerf – Weihnachtsdorf an der Robbesscheier",
+      "start": "2027-01-08T16:30",
+      "end": "2027-01-08T22:00",
+      "venue": "Robbesscheier",
+      "url": "https://www.echo.lu/fr/experiences/chreschtduerf-christmas-village-at-robbesscheier-a573Fy",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Glühwein, Steh-Fondue, Back-Atelier & Schneepiste unter Lichterketten Lust auf einen gemütlichen Winterabend unter Lichterketten? Ob mit Freunden, als Team-Treff oder mit der Familie – im Chrëschtduerf der Robbesscheier (auf der Wiese beim Sammeshaff"
+    }
+  ]
 }
