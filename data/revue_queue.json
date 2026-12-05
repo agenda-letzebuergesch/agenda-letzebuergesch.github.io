@@ -2,6 +2,16 @@
   "verifier": [],
   "sauver": [
     {
+      "id": "d5fc6612a8f1",
+      "title": "Große Verkostung der Weine aus dem Piemont",
+      "start": "2026-12-03T10:00",
+      "end": "2026-12-05T19:00",
+      "venue": "Vinissimo",
+      "url": "https://www.echo.lu/fr/experiences/grand-tasting-of-piedmont-wines-vGsFlU",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "In Anwesenheit der Winzer Große Verkostung am 3., 4. und 5. Dezember, in Anwesenheit der Winzer 2. Ausgabe : Piemont-Weinmesse, vom 3. bis 12. Dezember 2026 Große Verkostung in Anwesenheit der Winzer : drei exklusive Termine, um die Winzer persönlich"
+    },
+    {
       "id": "4cd8cdde63db",
       "title": "Winter Wonderquiz",
       "start": "2026-12-17T19:00",
