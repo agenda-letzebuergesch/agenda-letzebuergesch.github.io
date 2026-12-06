@@ -84,20 +84,6 @@
     "reason": "texte en luxembourgeois (10 mots typiques)"
   },
   {
-    "id": "2c8c503e3b0d",
-    "title": "Children's Literature Festival \"Book On!",
-    "start": "2026-12-06T11:00",
-    "end": "2026-12-06T17:00",
-    "venue": "neimënster - Centre Culturel de Rencontre Abbaye de Neumünster",
-    "address": "rue Münster 28, L-2160 Luxembourg",
-    "description": "La 4e edition du festival « Book On ! » est de retour! Une belle invitation pour les enfants et leurs familles à plonger dans l’univers fascinant de la littérature jeunesse. Destiné aux enfants de 0 à 14 ans et à leurs familles, Book On ! donne vie aux livres et aux histoires à travers le théâtre, le cinéma, les contes et des ateliers créatifs. Des histoires, de la créativité et de belles découvertes! Rencontrez des auteurs, illustrateurs et artistes venus du Luxembourg, de Lituanie, du Portugal, de France, de Belgique et d’Italie. Au programme : des rencontres inspirantes, des ateliers créatifs, des spectacles de théâtre, des projections de films, des lectures interactives et bien plus encore ! Des histoires sans frontières ! Les activités se dérouleront en luxembourgeois, français, allemand, italien, portugais, anglais et lituanien. En famille, venez découvrir un univers où les livres prennent vie et où le plaisir de lire se partage ! Le festival est organisé avec le soutien du Conseil lituanien pour la culture, de Global Lithuania, du ministère de la Culture du Luxembourg et de la Ville de Luxembourg",
-    "url": "https://www.echo.lu/fr/experiences/children-s-literature-festival-book-on-Vvnoe6",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "lb déclaré + mention explicite dans le texte"
-  },
-  {
     "id": "4582307d03ea",
     "title": "Visites guidées de l'exposition \"La vie secrète du Naturmusée\"",
     "start": "2026-12-06T16:00",
@@ -110,20 +96,6 @@
     "echo": true,
     "status": "confirmé",
     "reason": "lb déclaré + mention explicite dans le texte"
-  },
-  {
-    "id": "ee220f138327",
-    "title": "Kabaret Sténkdéier",
-    "start": "2026-12-06T17:00",
-    "end": "2026-12-06T19:30",
-    "venue": "Artikuss",
-    "address": "rue Jean Anen 3, L-4413 Soleuvre",
-    "description": "Alles a Fränjelen - 2026/27 De Programm 2026/27 vum Kabaret Sténkdéier. Et spillen Conny Braquet, Liette Engel, Joëlle Muller, René Engel, Luc Schumacher Texter a Regie Roland Meyer Musek Camille Nanquette Regieassistenz Bruna Gorza, Joe Heintzen Inspizienz Joe Heintzen D’Operatioun ass gelong, de Patient ass dout! Europa ass ugezielt an hänkt an de Seeler, den transatlanteschen Dram ass ausgedreemt. Lénks a riets gi mer iwwerholl. Op wie kanns de dech nach verloossen, wie klaut der d’Sue schonns aus der Täsch? De Klimawandel ass aus de Schlagzeilen, dofir iewer net vum Dësch a vill ze spéit hu mir geschnallt, wéi ofhängeg mir wierklech sinn. Vun engem Moment op deen anere war alles a Fränjelen an elo reiwe mir eis d’Aen a verstinn d’Welt net méi. Egal op Gesondheets-, Pensiouns-, Steierreform, bezuelbare Wunnraum oder unisex Toiletten; och dës Koalitioun huet, esou wéi déi virdrun, d’Probleemer vun de Leit net geléist an de Mann mam Hummer ass ënnerwee. De Bettel knipst Selfie mat sengem Dackel, de Frieden palavert ouni datt eppes nokënnt an de Rescht vun der Koalitioun hänkt um Baxter. A mat enger Oppositioun, déi hiren Numm net verdéngt huet, ass Besserung och net a Siicht. Egal ob rout, gréng oder wat och ëmmer, all hu se genuch mat sech selwer ze dinn. Esou kritt d’Zukunft vum Land grad wéi den ëffentlechen Transport ëmmer méi Retard. Oder kënnt Dir d’Piraten nach eescht huelen! Ee Land wat sech esou Politiker leescht, muss sech net wonneren. Mee grad elo zielt et! Wie fléckt d’Téitschen an eiser Realitéit? Wann alles a Fränjelen ass, de Kapitalismus grad esou wéi de Kommunismus ausgedéngt hunn, dann ass eis Zäit komm: Ironie, Satir, Sarkasmus an nei Hoffnung an Zouversiicht fir Lëtzebuerg! De Kabarettismus iwwerhëlt elo d’Rudder! Alles a Fränjelen , een Owend dee wéi deet, wann et néideg ass an dee wiermt, wann et méiglech ass.",
-    "url": "https://www.echo.lu/fr/experiences/kabaret-stenkdeier-8Pfu6F",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (18 mots typiques)"
   },
   {
     "id": "b003ded45bf2",
