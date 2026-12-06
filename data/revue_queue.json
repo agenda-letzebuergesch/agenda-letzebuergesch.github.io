@@ -2,16 +2,6 @@
   "verifier": [],
   "sauver": [
     {
-      "id": "d5fc6612a8f1",
-      "title": "Große Verkostung der Weine aus dem Piemont",
-      "start": "2026-12-03T10:00",
-      "end": "2026-12-05T19:00",
-      "venue": "Vinissimo",
-      "url": "https://www.echo.lu/fr/experiences/grand-tasting-of-piedmont-wines-vGsFlU",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "In Anwesenheit der Winzer Große Verkostung am 3., 4. und 5. Dezember, in Anwesenheit der Winzer 2. Ausgabe : Piemont-Weinmesse, vom 3. bis 12. Dezember 2026 Große Verkostung in Anwesenheit der Winzer : drei exklusive Termine, um die Winzer persönlich"
-    },
-    {
       "id": "4cd8cdde63db",
       "title": "Winter Wonderquiz",
       "start": "2026-12-17T19:00",
@@ -50,16 +40,6 @@
       "url": "https://www.echo.lu/fr/experiences/a-cosy-winter-afternoon-OJ_rz2",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Zum Jahresausklang laden wir Sie herzlich zu einem Cosy Winter Afternoon ! Sonntag, 20. Dezember 14:00 – 18:00 Uhr Freuen Sie sich auf einen festlichen Nachmittag mit Live-Musik und wunderschönen Weihnachtsliedern, präsentiert von der Sängerin Nina J"
-    },
-    {
-      "id": "bda0c4782e45",
-      "title": "Wanterzauber an der Robbesscheier",
-      "start": "2026-12-05T09:30",
-      "end": "2026-12-05T16:30",
-      "venue": "Robbesscheier",
-      "url": "https://www.echo.lu/fr/experiences/wanterzauber-winter-magic-at-robbesscheier-aH2_xi",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "5 Weihnachts-Ateliers, Kutschfahrten & tierische Begegnungen für die ganze Familie Vorfreude auf Weihnachten und kreative Ferientage für die ganze Familie in Munshausen: Beim „Wanterzauber an der Robbesscheier“ erwarten euch fünf Weihnachts-Ateliers,"
     },
     {
       "id": "30bf035fec6b",
@@ -300,6 +280,16 @@
       "url": "https://www.echo.lu/fr/experiences/drumming-workshop-jam-session-ZfSdd2",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Spier de Rhythmus, looss d'Uspannungen lass a géi mat eis an de Flow. Bréng gär deng Trommel oder en anert Museksinstrument mat. Virkenntnisser si keng néideg! Nom Workshop um 16h00 starten mir an eng Jamsession oppen fir jiddereen! Workshop op Spend"
+    },
+    {
+      "id": "3479d9034e10",
+      "title": "Karneval Party für Kinder",
+      "start": "2027-01-31T14:00",
+      "end": "2027-01-31T18:00",
+      "venue": "Sportikuss (Scheierhaff, Soleuvre)",
+      "url": "https://www.echo.lu/fr/experiences/carnival-party-for-children-6-36YT",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Eng grouss Fuesparty fir Kanner mat vill Spiller, Musek an Animatioun"
     }
   ]
 }
