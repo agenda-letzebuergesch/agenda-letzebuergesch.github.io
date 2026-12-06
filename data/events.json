@@ -1234,6 +1234,20 @@
     "reason": "rattrapé manuellement"
   },
   {
+    "id": "e6c625abaeb1",
+    "title": "Trommelworkshop & Jamsession",
+    "start": "2027-01-16T15:00",
+    "end": "2027-01-16T17:00",
+    "venue": "Miseler Kollektiv - MiKo",
+    "address": "rue de Trèves 23, 6793 Grevenmacher",
+    "description": "Spier de Rhythmus, looss d'Uspannungen lass a géi mat eis an de Flow. Bréng gär deng Trommel oder en anert Museksinstrument mat. Virkenntnisser si keng néideg! Nom Workshop um 16h00 starten mir an eng Jamsession oppen fir jiddereen! Workshop op Spendebasis. _______",
+    "url": "https://www.echo.lu/fr/experiences/drumming-workshop-jam-session-ZfSdd2",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "b41945a1e160",
     "title": "Découvrez Lofy’s Place : une visite guidée",
     "start": "2027-01-16T15:00",
@@ -1653,6 +1667,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "lb déclaré + mention explicite dans le texte"
+  },
+  {
+    "id": "3479d9034e10",
+    "title": "Karneval Party für Kinder",
+    "start": "2027-01-31T14:00",
+    "end": "2027-01-31T18:00",
+    "venue": "Sportikuss (Scheierhaff, Soleuvre)",
+    "address": "rue Jean Anen 3, L-4413 SOLEUVRE",
+    "description": "Eng grouss Fuesparty fir Kanner mat vill Spiller, Musek an Animatioun",
+    "url": "https://www.echo.lu/fr/experiences/carnival-party-for-children-6-36YT",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "e6cb1996d14e",
