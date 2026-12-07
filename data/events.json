@@ -84,20 +84,6 @@
     "reason": "texte en luxembourgeois (10 mots typiques)"
   },
   {
-    "id": "4582307d03ea",
-    "title": "Visites guidées de l'exposition \"La vie secrète du Naturmusée\"",
-    "start": "2026-12-06T16:00",
-    "end": "2026-12-06T17:00",
-    "venue": "Musée national d'histoire naturelle – Naturmusée",
-    "address": "Rue Münster 25, L-2160 Luxembourg",
-    "description": "Que peut révéler l’ADN présent dans l’air d’une pièce ? Comment un spécimen oublié pendant des décennies dans un tiroir peut-il devenir une découverte scientifique ? Et que peut nous apprendre un fossile vieux de millions d’années ? À l’occasion des 30 ans du Naturmusée dans le Grund, cette nouvelle exposition vous emmène dans les coulisses du musée. Loin des seules vitrines, découvrez le travail qui se cache derrière les collections : comment les spécimens sont collectés, conservés, étudiés et numérisés — et comment les nouvelles technologies permettent aujourd’hui de leur faire raconter des histoires que personne ne pouvait encore lire au moment de leur découverte. Suggéré à partir de 10 ans. 15.11.2026 : en luxembourgeois 29.11.2026 : en français 06.12.2026 : en luxembourgeois 27.12.2026 : en français (avec Patrick Michaely, directeur du musée) 03.01.2027 : en anglais 07.02.2027 : en luxembourgeois (avec Patrick Michaely, directeur du musée) 28.02.2027 : en français 14.03.2027 : en luxembourgeois (avec Patrick Michaely, directeur du musée)",
-    "url": "https://www.echo.lu/fr/experiences/visites-guidees-de-l-exposition-la-vie-secrete-du-naturmusee-uLuwcG",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "lb déclaré + mention explicite dans le texte"
-  },
-  {
     "id": "b003ded45bf2",
     "title": "Babymassage",
     "start": "2026-12-07T10:00",
@@ -1585,6 +1571,20 @@
     "reason": "texte en luxembourgeois (5 mots typiques)"
   },
   {
+    "id": "548ee8154bb2",
+    "title": "D'Mina an d'Stärefra",
+    "start": "2027-01-28T15:00",
+    "end": "",
+    "venue": "Mierscher Theater",
+    "address": "rue Grande-Duchesse Charlotte 53, L-7520 Mersch",
+    "description": "Wann d'Stäre fonkelen Trio Dora, Catherine Hengesch, Jenny Spielmann D’Mina ass nuets eleng ënnerwee. De Mound steet um Himmel an d’Stäre blénken. Him fält op, datt et Stäre ginn, déi méi hell liichten a Stären, déi manner hell liichten. Hatt freet sech firwat dat esou ass. Hatt streckt sech, gräift no engem Stär an hëlt e bei sech. Et ass ee Stär, dee kaum fonkelt, mee just ganz liicht glënnert. Gutt dass d’Stärefra an de Mound dem Mina hëllefe fir d’Stäre rëm un d’Liichten ze kréien. An dësem Musekstheater fir Kanner vun 3 bis 6 Joer dierfen net just d’Stäre rëm méi hell liichten, mee och déi 3 Komponistinnen Elfrida Andrée, Mélanie Bonis an Julia Smith erstralen.",
+    "url": "https://www.echo.lu/fr/experiences/d-mina-an-d-starefra-XtFMCv",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
     "id": "dc27fadee137",
     "title": "Après-Ski Party am Hesper Chalet",
     "start": "2027-01-29T18:00",
@@ -1989,20 +1989,6 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (5 mots typiques)"
-  },
-  {
-    "id": "bd33896cb219",
-    "title": "D'Mina an d'Stärefra",
-    "start": "2027-02-18T15:00",
-    "end": "",
-    "venue": "Mierscher Theater",
-    "address": "rue Grande-Duchesse Charlotte 53, L-7520 Mersch",
-    "description": "Wann d'Stäre fonkelen Trio Dora, Catherine Hengesch, Jenny Spielmann D’Mina ass nuets eleng ënnerwee. De Mound steet um Himmel an d’Stäre blénken. Him fält op, datt et Stäre ginn, déi méi hell liichten a Stären, déi manner hell liichten. Hatt freet sech firwat dat esou ass. Hatt streckt sech, gräift no engem Stär an hëlt e bei sech. Et ass ee Stär, dee kaum fonkelt, mee just ganz liicht glënnert. Gutt dass d’Stärefra an de Mound dem Mina hëllefe fir d’Stäre rëm un d’Liichten ze kréien. An dësem Musekstheater fir Kanner vun 3 bis 6 Joer dierfen net just d’Stäre rëm méi hell liichten, mee och déi 3 Komponistinnen Elfrida Andrée, Mélanie Bonis an Julia Smith erstralen.",
-    "url": "https://www.echo.lu/fr/experiences/d-mina-an-d-starefra-XtFMCv",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
     "id": "938d47c31808",
@@ -3278,5 +3264,19 @@
     "echo": true,
     "status": "confirmé",
     "reason": "lb déclaré + mention explicite dans le texte"
+  },
+  {
+    "id": "9b0c8acd66de",
+    "title": "Eng Sonn fir jiddereen",
+    "start": "2027-10-28T15:15",
+    "end": "2027-10-28T16:15",
+    "venue": "Artikuss",
+    "address": "rue Jean Anen 3, L-4413 Soleuvre",
+    "description": "Kannerspektakel - Culture Club 2000 Suessem De Sonnekinik Solaris kritt seng Energie vun der Sonn fir esou d’Natur am Gläichgewiicht ze halen. Mä d’Ryx, dat eleng an der Däischtert an der Keelt lieft, decidéiert zesumme mat sengem Schiet Pipou d’Sonn ze klauen a se an enger Këscht ze verstoppen. D’Sonn verschwënnt, d’Natur geréit aus dem Gläichgewiicht an de Solaris gëtt ëmmer méi schwaach. De Winti an d’Madamm Professer Météo maache sech op d’Sich a kréien Hëllef vun de Kanner fir d’Këscht mat der Sonn ze fannen an d’Schlass vun der Këscht op ze maachen. Um Enn steet d’Sonn erëm um Himmel an d’Natur ass gerett. Représentation scolaire : 10h45 Représentation SEA et public : 15h15 À partir de 6 ans, en langue luxembourgeoise Produktioun - Culture Club 2000 Suessem Konzept, Text, Regie - Jean Claude Majerus Musek - Christophe Morang a Pit Majerus Kostümer - Sophie Morang Bün - Mike Wenzel Choreographie - Anna Majerus De Solaris - Sylvain Gregorius Winti - Mike Wenzel Prof. Météo - Tania Schneider D‘Ryx - Sophie Morang Pipou - Nathalie Nickels",
+    "url": "https://www.echo.lu/fr/experiences/eng-sonn-fir-jiddereen-sS5AsY",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
   }
 ]

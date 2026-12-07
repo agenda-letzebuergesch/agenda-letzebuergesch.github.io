@@ -1,4 +1,165 @@
 {
   "verifier": [],
-  "sauver": []
+  "sauver": [
+    {
+      "id": "5fb29d38905b",
+      "title": "Foto Expo",
+      "start": "2026-12-14T14:00",
+      "end": "2026-12-14T18:00",
+      "venue": "Veiner Konstgalerie",
+      "url": "https://www.echo.lu/fr/experiences/photo-expo-5SxKrS",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Entdecken Sie die einzigartigen Perspektiven lokaler Fotografen in der Ausstellung des Veiner Photoclubs. Die Ausstellung zeigt faszinierende Bilder von Veianen und darüber hinaus, aufgenommen durch die Linse passionierter Fotografen. Die Eröffnungsf"
+    },
+    {
+      "id": "0d940afdf31b",
+      "title": "Foto Expo",
+      "start": "2026-12-15T14:00",
+      "end": "2026-12-15T18:00",
+      "venue": "Veiner Konstgalerie",
+      "url": "https://www.echo.lu/fr/experiences/photo-expo-McKCFm",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Entdecken Sie die einzigartigen Perspektiven lokaler Fotografen in der Ausstellung des Veiner Photoclubs. Die Ausstellung zeigt faszinierende Bilder von Veianen und darüber hinaus, aufgenommen durch die Linse passionierter Fotografen. Die Eröffnungsf"
+    },
+    {
+      "id": "4013d03cc5db",
+      "title": "Die große EU-Weihnachtsschnitzeljagd!",
+      "start": "2026-12-07T10:00",
+      "end": "2026-12-07T18:00",
+      "venue": "Europa Expérience",
+      "url": "https://www.echo.lu/fr/experiences/the-great-eu-christmas-treasure-hunt-SdHa46",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bereit für ein festliches Abenteuer? Besuche das Erlebnis Europa Luxemburg und begib dich auf eine Weihnachtsschnitzeljagd für alle Altersgruppen! Suche die im gesamten Zentrum versteckten Symbole, die auf unserem Adventskalender abgebildet sind. Hin"
+    },
+    {
+      "id": "7fa5e0960e59",
+      "title": "Die große EU-Weihnachtsschnitzeljagd!",
+      "start": "2026-12-08T10:00",
+      "end": "2026-12-08T18:00",
+      "venue": "Europa Expérience",
+      "url": "https://www.echo.lu/fr/experiences/the-great-eu-christmas-treasure-hunt-SdHa46",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bereit für ein festliches Abenteuer? Besuche das Erlebnis Europa Luxemburg und begib dich auf eine Weihnachtsschnitzeljagd für alle Altersgruppen! Suche die im gesamten Zentrum versteckten Symbole, die auf unserem Adventskalender abgebildet sind. Hin"
+    },
+    {
+      "id": "7903b2033320",
+      "title": "Die große EU-Weihnachtsschnitzeljagd!",
+      "start": "2026-12-09T10:00",
+      "end": "2026-12-09T18:00",
+      "venue": "Europa Expérience",
+      "url": "https://www.echo.lu/fr/experiences/the-great-eu-christmas-treasure-hunt-SdHa46",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bereit für ein festliches Abenteuer? Besuche das Erlebnis Europa Luxemburg und begib dich auf eine Weihnachtsschnitzeljagd für alle Altersgruppen! Suche die im gesamten Zentrum versteckten Symbole, die auf unserem Adventskalender abgebildet sind. Hin"
+    },
+    {
+      "id": "61ff9ea173ed",
+      "title": "Die große EU-Weihnachtsschnitzeljagd!",
+      "start": "2026-12-10T10:00",
+      "end": "2026-12-10T18:00",
+      "venue": "Europa Expérience",
+      "url": "https://www.echo.lu/fr/experiences/the-great-eu-christmas-treasure-hunt-SdHa46",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bereit für ein festliches Abenteuer? Besuche das Erlebnis Europa Luxemburg und begib dich auf eine Weihnachtsschnitzeljagd für alle Altersgruppen! Suche die im gesamten Zentrum versteckten Symbole, die auf unserem Adventskalender abgebildet sind. Hin"
+    },
+    {
+      "id": "569c973c9624",
+      "title": "Die große EU-Weihnachtsschnitzeljagd!",
+      "start": "2026-12-11T10:00",
+      "end": "2026-12-11T18:00",
+      "venue": "Europa Expérience",
+      "url": "https://www.echo.lu/fr/experiences/the-great-eu-christmas-treasure-hunt-SdHa46",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bereit für ein festliches Abenteuer? Besuche das Erlebnis Europa Luxemburg und begib dich auf eine Weihnachtsschnitzeljagd für alle Altersgruppen! Suche die im gesamten Zentrum versteckten Symbole, die auf unserem Adventskalender abgebildet sind. Hin"
+    },
+    {
+      "id": "87694137297f",
+      "title": "Die große EU-Weihnachtsschnitzeljagd!",
+      "start": "2026-12-12T10:00",
+      "end": "2026-12-12T18:00",
+      "venue": "Europa Expérience",
+      "url": "https://www.echo.lu/fr/experiences/the-great-eu-christmas-treasure-hunt-SdHa46",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bereit für ein festliches Abenteuer? Besuche das Erlebnis Europa Luxemburg und begib dich auf eine Weihnachtsschnitzeljagd für alle Altersgruppen! Suche die im gesamten Zentrum versteckten Symbole, die auf unserem Adventskalender abgebildet sind. Hin"
+    },
+    {
+      "id": "d7d95deae8d6",
+      "title": "Die große EU-Weihnachtsschnitzeljagd!",
+      "start": "2026-12-14T10:00",
+      "end": "2026-12-14T18:00",
+      "venue": "Europa Expérience",
+      "url": "https://www.echo.lu/fr/experiences/the-great-eu-christmas-treasure-hunt-SdHa46",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bereit für ein festliches Abenteuer? Besuche das Erlebnis Europa Luxemburg und begib dich auf eine Weihnachtsschnitzeljagd für alle Altersgruppen! Suche die im gesamten Zentrum versteckten Symbole, die auf unserem Adventskalender abgebildet sind. Hin"
+    },
+    {
+      "id": "2f799bfe05ca",
+      "title": "Die große EU-Weihnachtsschnitzeljagd!",
+      "start": "2026-12-15T10:00",
+      "end": "2026-12-15T18:00",
+      "venue": "Europa Expérience",
+      "url": "https://www.echo.lu/fr/experiences/the-great-eu-christmas-treasure-hunt-SdHa46",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bereit für ein festliches Abenteuer? Besuche das Erlebnis Europa Luxemburg und begib dich auf eine Weihnachtsschnitzeljagd für alle Altersgruppen! Suche die im gesamten Zentrum versteckten Symbole, die auf unserem Adventskalender abgebildet sind. Hin"
+    },
+    {
+      "id": "30d820bd667c",
+      "title": "Die große EU-Weihnachtsschnitzeljagd!",
+      "start": "2026-12-16T10:00",
+      "end": "2026-12-16T18:00",
+      "venue": "Europa Expérience",
+      "url": "https://www.echo.lu/fr/experiences/the-great-eu-christmas-treasure-hunt-SdHa46",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bereit für ein festliches Abenteuer? Besuche das Erlebnis Europa Luxemburg und begib dich auf eine Weihnachtsschnitzeljagd für alle Altersgruppen! Suche die im gesamten Zentrum versteckten Symbole, die auf unserem Adventskalender abgebildet sind. Hin"
+    },
+    {
+      "id": "a09b1a97f678",
+      "title": "Die große EU-Weihnachtsschnitzeljagd!",
+      "start": "2026-12-17T10:00",
+      "end": "2026-12-17T18:00",
+      "venue": "Europa Expérience",
+      "url": "https://www.echo.lu/fr/experiences/the-great-eu-christmas-treasure-hunt-SdHa46",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bereit für ein festliches Abenteuer? Besuche das Erlebnis Europa Luxemburg und begib dich auf eine Weihnachtsschnitzeljagd für alle Altersgruppen! Suche die im gesamten Zentrum versteckten Symbole, die auf unserem Adventskalender abgebildet sind. Hin"
+    },
+    {
+      "id": "52b210ed0663",
+      "title": "Die große EU-Weihnachtsschnitzeljagd!",
+      "start": "2026-12-18T10:00",
+      "end": "2026-12-18T18:00",
+      "venue": "Europa Expérience",
+      "url": "https://www.echo.lu/fr/experiences/the-great-eu-christmas-treasure-hunt-SdHa46",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bereit für ein festliches Abenteuer? Besuche das Erlebnis Europa Luxemburg und begib dich auf eine Weihnachtsschnitzeljagd für alle Altersgruppen! Suche die im gesamten Zentrum versteckten Symbole, die auf unserem Adventskalender abgebildet sind. Hin"
+    },
+    {
+      "id": "1515f48fd8a2",
+      "title": "BAZAAR Screening & Discussion",
+      "start": "2027-01-25T18:30",
+      "end": "",
+      "venue": "Ciné Utopia",
+      "url": "https://www.echo.lu/fr/experiences/bazaar-screening-discussion-aRZlN7",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": ""
+    },
+    {
+      "id": "7da6ac0841d3",
+      "title": "Mudamini Workshop: Milk Carton Prints",
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-22T12:00",
+      "venue": "Mudam Luxembourg – Musée d'Art Moderne Grand-Duc Jean",
+      "url": "https://www.echo.lu/fr/experiences/mudamini-workshop-milk-carton-prints-ALgU0X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Begleitende Ausstellung: Kaihō: Japanese Women Artists after 1945 Sprache: LU/FR/DE/EN Zugang: Keine Erfahrung und kein Material erforderlich Für alle Kinder zwischen 6 und 12 Jahren Max. Teilnehmer:innen: 12 Tickets: Platz reservieren Dieser Worksho"
+    },
+    {
+      "id": "06703be31fb4",
+      "title": "Mudamini Workshop: Milk Carton Prints",
+      "start": "2027-02-11T10:00",
+      "end": "2027-02-11T12:00",
+      "venue": "Mudam Luxembourg – Musée d'Art Moderne Grand-Duc Jean",
+      "url": "https://www.echo.lu/fr/experiences/mudamini-workshop-milk-carton-prints-ALgU0X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Begleitende Ausstellung: Kaihō: Japanese Women Artists after 1945 Sprache: LU/FR/DE/EN Zugang: Keine Erfahrung und kein Material erforderlich Für alle Kinder zwischen 6 und 12 Jahren Max. Teilnehmer:innen: 12 Tickets: Platz reservieren Dieser Worksho"
+    }
+  ]
 }
