@@ -1,4 +1,215 @@
 {
   "verifier": [],
-  "sauver": []
+  "sauver": [
+    {
+      "id": "211838b00daa",
+      "title": "Geschichtenzauber",
+      "start": "2026-12-12T15:00",
+      "end": "2026-12-12T16:00",
+      "venue": "Ettelbrécker Bibliothéik",
+      "url": "https://www.echo.lu/fr/experiences/geschichtenzauber-p0gp2S",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "eng speziell Editioun zum 50. Ettelbrécker Chrëschtmaart Am Kader vum 50. Ettelbrécker Chrëschtmaart ginn an der Bibliothéik an Zesummenaarbecht mam Ettelbruck City Tourist Office Kannergeschichte virgelies, Samsden, den 12. Dezember um 15 Auer . Mir"
+    },
+    {
+      "id": "389da81fd194",
+      "title": "Art & Bubbles",
+      "start": "2026-12-11T14:00",
+      "end": "2026-12-11T19:00",
+      "venue": "VGalerie",
+      "url": "https://www.echo.lu/fr/experiences/art-bubbles-PWYNZg",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "X-Mas Edition Festive season is here - join us for a little pre-Christmas and end-of-the-year cheer 🥂🍾✨❄️🧁🍪 Friday, 11.12.26 | 14:00-19:00 Saturday, 12.12.26 | 14:00-19:00 Friday, 18.12.26 | 14:00-19:00 Saturday, 19.12.26 | 14:00-19:00 Looking forwar"
+    },
+    {
+      "id": "245fa8e68ede",
+      "title": "Art & Bubbles",
+      "start": "2026-12-12T14:00",
+      "end": "2026-12-12T19:00",
+      "venue": "VGalerie",
+      "url": "https://www.echo.lu/fr/experiences/art-bubbles-PWYNZg",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "X-Mas Edition Festive season is here - join us for a little pre-Christmas and end-of-the-year cheer 🥂🍾✨❄️🧁🍪 Friday, 11.12.26 | 14:00-19:00 Saturday, 12.12.26 | 14:00-19:00 Friday, 18.12.26 | 14:00-19:00 Saturday, 19.12.26 | 14:00-19:00 Looking forwar"
+    },
+    {
+      "id": "3061dd8c7ffb",
+      "title": "Art & Bubbles",
+      "start": "2026-12-18T14:00",
+      "end": "2026-12-18T19:00",
+      "venue": "VGalerie",
+      "url": "https://www.echo.lu/fr/experiences/art-bubbles-PWYNZg",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "X-Mas Edition Festive season is here - join us for a little pre-Christmas and end-of-the-year cheer 🥂🍾✨❄️🧁🍪 Friday, 11.12.26 | 14:00-19:00 Saturday, 12.12.26 | 14:00-19:00 Friday, 18.12.26 | 14:00-19:00 Saturday, 19.12.26 | 14:00-19:00 Looking forwar"
+    },
+    {
+      "id": "ec4fecc033c6",
+      "title": "Art & Bubbles",
+      "start": "2026-12-19T14:00",
+      "end": "2026-12-19T19:00",
+      "venue": "VGalerie",
+      "url": "https://www.echo.lu/fr/experiences/art-bubbles-PWYNZg",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "X-Mas Edition Festive season is here - join us for a little pre-Christmas and end-of-the-year cheer 🥂🍾✨❄️🧁🍪 Friday, 11.12.26 | 14:00-19:00 Saturday, 12.12.26 | 14:00-19:00 Friday, 18.12.26 | 14:00-19:00 Saturday, 19.12.26 | 14:00-19:00 Looking forwar"
+    },
+    {
+      "id": "b358071dbd13",
+      "title": "Joé Lahos",
+      "start": "2026-12-20T18:00",
+      "end": "2026-12-20T18:45",
+      "venue": "Eglise Paroissiale Saint Laurent Diekirch",
+      "url": "https://www.echo.lu/fr/experiences/joe-lahos-GZHJup",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Jeux d'Orgue - Amis de l'Orgue Diekirch Joé Lahos Jeux d'Orgue Diekirch"
+    },
+    {
+      "id": "9aeec3972f39",
+      "title": "The Bluebird Combo Sessions",
+      "start": "2027-01-16T16:00",
+      "end": "2027-01-16T18:00",
+      "venue": "Neimënster",
+      "url": "https://www.echo.lu/fr/experiences/the-bluebird-combo-sessions-zlAXxp",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Musikschulen Pétange & Differdange Kommt vorbei zu den Bluebird Combo Sessions , organisiert von Bluebird Music ASBL! Diese besonderen Sessions richten sich an die Musikschulen der Region Gutland und finden samstags von 16:00 bis 18:30 Uhr in Zusamme"
+    },
+    {
+      "id": "a3ed8cee0f3e",
+      "title": "The Bluebird Combo Sessions",
+      "start": "2027-01-30T16:00",
+      "end": "2027-01-30T18:00",
+      "venue": "Neimënster",
+      "url": "https://www.echo.lu/fr/experiences/the-bluebird-combo-sessions-zlAXxp",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Musikschulen Pétange & Differdange Kommt vorbei zu den Bluebird Combo Sessions , organisiert von Bluebird Music ASBL! Diese besonderen Sessions richten sich an die Musikschulen der Region Gutland und finden samstags von 16:00 bis 18:30 Uhr in Zusamme"
+    },
+    {
+      "id": "b515d5957567",
+      "title": "Moulinex – Atelier Afterwork",
+      "start": "2027-02-19T18:00",
+      "end": "2027-02-19T22:00",
+      "venue": "den Atelier",
+      "url": "https://www.echo.lu/fr/experiences/moulinex-atelier-afterwork-ds9-xa",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "MOULINEX – Atelier Afterwork Meet Moulinex – the afterwork for people who still love a good party… but also love waking up functional the next day. DJ Tony, DJ Fritz (aka Buick) & DJ Tollekk Everything gets mixed. Nothing gets destroyed. Make sure yo"
+    },
+    {
+      "id": "7d51ecb78950",
+      "title": "Unterwasserwelt",
+      "start": "2027-03-13T10:00",
+      "end": "2027-03-13T12:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/unterwasserwelt-underwater-world-iDjGxz",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Nähkurs mit Anne-Marie Herckes Workshop Unter Anleitung von Anne-Marie Herckes nähen die Kinder Wesen der Unterwasserwelt: stellt sich nur die Frage, ob Fisch, Meerjungfrau, Seestern,…? Infos Anne-Marie Herckes hat Modedesign an der „Royal Academy\" i"
+    },
+    {
+      "id": "c84aaea37cd8",
+      "title": "Schnuppercours: Musek vun Ufank un",
+      "start": "2027-03-19T10:00",
+      "end": "2027-03-19T10:45",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/schnuppercours-musek-vun-ufank-un-trial-course-CQlKpj",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Musikworkshop mit Sarah Grün Workshop Musek huet keng Altersgrenzen. Zesumme mat enger erwuessener Begleetpersoun (Mamm, Papp, Boma, Bopa, ...) entdecken d’Kanner d’Welt vun der Musek. Infos D'Sarah Grün huet un der „Hochschule für Musik Saar\" zu Saa"
+    },
+    {
+      "id": "1a191a575e5a",
+      "title": "Duke´s Blues 2027",
+      "start": "2027-03-19T10:00",
+      "end": "2027-03-21T23:45",
+      "venue": "Buvette Rotondes",
+      "url": "https://www.echo.lu/fr/experiences/duke-s-blues-2027-h-E3w0",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Blues-Tanz FEstival Duke’s Blues ist ein Festival, das dem Blues-Tanzen gewidmet ist, mit großartiger Live-Musik und Partys, inspirierenden Workshops für Paare und Solo-Tänzer, gegeben von internationalen Lehrern! Begleite uns in unserer schönen Stad"
+    },
+    {
+      "id": "9a0151a1b4bf",
+      "title": "Florales Osternest",
+      "start": "2027-03-19T19:00",
+      "end": "2027-03-19T21:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/florales-osternest-floral-easter-basket-RXnhlz",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Blumenworkshop mit Edith Riehm Workshop Der Frühling zieht ein – gestalten Sie ein liebevoll arrangiertes Osternest mit frischen Blumen und Blumenzwiebeln und lassen Sie Ihrer Kreativität freien Lauf. Bitte beachten: Sie arbeiten mit scharfen Werkzeu"
+    },
+    {
+      "id": "09f374a5a66a",
+      "title": "Pferdekopf (Wanddeko)",
+      "start": "2027-03-20T10:00",
+      "end": "2027-03-20T12:00",
+      "venue": "Kulturhaus Niederanven",
+      "url": "https://www.echo.lu/fr/experiences/pferdekopf-horse-s-head-wall-decoration-PZ0Npc",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Nähkurs mit Anne-Marie Herckes Workshop In diesem Kurs lassen die Kinder Ihrer Fantasie freien Lauf und nähen eine Wanddeko in Form eines Pferdekopfs. Infos Anne-Marie Herckes hat Modedesign an der „Royal Academy\" in Antwerpen und an der „Universität"
+    },
+    {
+      "id": "a4907cfcdfe3",
+      "title": "Westgaard - Ber - Ho",
+      "start": "2027-03-30T20:30",
+      "end": "2027-03-30T23:00",
+      "venue": "Liquid Bar",
+      "url": "https://www.echo.lu/fr/experiences/hein-westgaard-trio-aK-nql",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Tuesday Jazz @ Liquid Bar Hein Westgaard ist ein norwegischer Jazzgitarrist mit Wohnsitz in Kopenhagen, Dänemark. Er hat sowohl seinen Bachelor- als auch seinen Masterabschluss am Rhythmic Music Conservatory in Kopenhagen erworben und ist mit seinen "
+    },
+    {
+      "id": "49e600398980",
+      "title": "Führung der Ausstellung",
+      "start": "2027-01-09T14:00",
+      "end": "2027-01-09T16:00",
+      "venue": "Bibliothèque nationale du Luxembourg",
+      "url": "https://www.echo.lu/fr/experiences/guided-tour-of-the-exhibition-5LqlLE",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der (un)erledigte Frieden Online-Anmeldung erforderlich Alle Termine und Sprachen der Führungen finden Sie auf unserer Website. https://gd.lu/97mqVF"
+    },
+    {
+      "id": "dbbbe55db1aa",
+      "title": "Führung der Ausstellung",
+      "start": "2027-01-23T16:00",
+      "end": "",
+      "venue": "Bibliothèque nationale du Luxembourg",
+      "url": "https://www.echo.lu/fr/experiences/guided-tour-of-the-exhibition-5LqlLE",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der (un)erledigte Frieden Online-Anmeldung erforderlich Alle Termine und Sprachen der Führungen finden Sie auf unserer Website. https://gd.lu/97mqVF"
+    },
+    {
+      "id": "ac486a9c2df6",
+      "title": "Führung der Ausstellung",
+      "start": "2027-02-27T11:00",
+      "end": "",
+      "venue": "Bibliothèque nationale du Luxembourg",
+      "url": "https://www.echo.lu/fr/experiences/guided-tour-of-the-exhibition-5LqlLE",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der (un)erledigte Frieden Online-Anmeldung erforderlich Alle Termine und Sprachen der Führungen finden Sie auf unserer Website. https://gd.lu/97mqVF"
+    },
+    {
+      "id": "3a08f2b59b01",
+      "title": "Führung der Ausstellung",
+      "start": "2027-03-27T11:00",
+      "end": "",
+      "venue": "Bibliothèque nationale du Luxembourg",
+      "url": "https://www.echo.lu/fr/experiences/guided-tour-of-the-exhibition-5LqlLE",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der (un)erledigte Frieden Online-Anmeldung erforderlich Alle Termine und Sprachen der Führungen finden Sie auf unserer Website. https://gd.lu/97mqVF"
+    },
+    {
+      "id": "03726fa75a85",
+      "title": "Führung der Ausstellung",
+      "start": "2027-04-17T11:00",
+      "end": "",
+      "venue": "Bibliothèque nationale du Luxembourg",
+      "url": "https://www.echo.lu/fr/experiences/guided-tour-of-the-exhibition-5LqlLE",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der (un)erledigte Frieden Online-Anmeldung erforderlich Alle Termine und Sprachen der Führungen finden Sie auf unserer Website. https://gd.lu/97mqVF"
+    },
+    {
+      "id": "a43e68814c7d",
+      "title": "Lesezeichen selbst gestalten",
+      "start": "2027-04-24T13:30",
+      "end": "2027-04-24T16:00",
+      "venue": "Bibliothèque nationale du Luxembourg",
+      "url": "https://www.echo.lu/fr/experiences/create-your-own-bookmark-inspired-by-our-collections-gz4VL4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Gestalten Sie Ihr eigenes, individuelles Lesezeichen aus Collagen, inspiriert von unseren patrimonialen Sammlungen. Für diese Ausgabe liegt der Schwerpunkt auf der Ephemerasammlung: Kalender, Andenken, Einladungen, Werbematerialien, Speisekarten und "
+    }
+  ]
 }

@@ -28,20 +28,6 @@
     "reason": "texte en luxembourgeois (4 mots typiques)"
   },
   {
-    "id": "60b94bf892e5",
-    "title": "Lëtzebuergesch verstoen a schwätze léieren",
-    "start": "2026-09-22T18:00",
-    "end": "2026-12-08T20:00",
-    "venue": "Munsbach - Ancienne école (Salle A)",
-    "address": "202, rue Principale, L-5366 Münsbach",
-    "description": "Mir üben a schwätze Lëtzebuergesch am Alldag – praktesch Uwendungen Cours vu 42 Stonnen, deen den 22.09.26 ufänkt. Si sinn ëmmer dënschdes a mëttwochs ab 18:00 Auer (2 Stonnen). Méi Informatiounen an obligatoresch Umeldung ënnert https://www.unipop.lu/formations/letzebuergesch-verstoen-a-schwatze-leiren-a-1-1-du-cecrl-la-lb-1859-/ Pratiquer et parler le luxembourgeois au quotidien – applications pratiques Cours de 42 heures débutant le 22/09/26. Les cours ont lieu tous les mardis et mercredis à partir de 18h (2 heures). Plus d’informations et inscription obligatoire sur https://www.unipop.lu/formations/letzebuergesch-verstoen-a-schwatze-leiren-a-1-1-du-cecrl-la-lb-1859-/ Practising and speaking Luxembourgish in everyday life – practical applications A 42-hour course starting on 22/09/26. Classes are held every Tuesday and Wednesday from 6 p.m. (2 hours). More information and compulsory registration at https://www.unipop.lu/formations/letzebuergesch-verstoen-a-schwatze-leiren-a-1-1-du-cecrl-la-lb-1859-/",
-    "url": "https://www.echo.lu/fr/experiences/letzebuergesch-verstoen-a-schwatze-leieren-kBHjCh",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "rattrapé manuellement"
-  },
-  {
     "id": "ca35d89d20ac",
     "title": "Lëtzebuergesch am Alldag - Schwätzen, verbesseren an uwenden",
     "start": "2026-10-15T16:40",
@@ -82,48 +68,6 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (10 mots typiques)"
-  },
-  {
-    "id": "0b8ca9d58e53",
-    "title": "Wantergeschichten am EltereCafé",
-    "start": "2026-12-08T15:00",
-    "end": "2026-12-08T17:00",
-    "venue": "EltereCafé - Café des Parents",
-    "address": "rue Louis Pasteur 1, L-4276 ESCH-SUR-ALZETTE",
-    "description": "Den EltereCafé : e flotte Kader fir iwwert d’Erzéiung vun den Kanner ze diskutéieren, aner Elteren ze treffen, Tuyauen austauschen, sech informéieren... mee awer och och zesumme laachen, sech entspanen. Haut kréien d'Kanner Geschichte ronderëm de Wanter erzielt Esch/Alzette, 1, rue Louis Pasteur - EltereCafé Atelier fir Elteren a Kanner (LU) Sprooch: LU, DE Intervenantes/Interveners: Siri Peiffer, Françoise Erpelding, Éducatrices graduées Limitéiert Plazen - Place limitées - limited places Aschreiwung: https://www.kannerschlass.lu/fr/nos-services/eltereschoul/agenda",
-    "url": "https://www.echo.lu/fr/experiences/wantergeschichten-am-elterecafe--oOieG",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (6 mots typiques)"
-  },
-  {
-    "id": "767b12f2842f",
-    "title": "Yoga for Everybody",
-    "start": "2026-12-08T19:00",
-    "end": "2026-12-08T21:00",
-    "venue": "Miseler Kollektiv - MiKo",
-    "address": "rue de Trèves 23, 6793 Grevenmacher",
-    "description": "Yoga fir all Mënsch Dëse Yogacours ass eng Invitatioun, fir zur Rou ze kommen, de Kierper bewosst ze spieren an nei Kraaft ze tanken. Am integrale Yoga verbannen mir Kierperstellungen (Asana), bewosst Otmen (Pranayama), déif Entspanung an Uechtsamkeet zu enger ganzheetlecher Praxis. D’Übunge hëllefen, am Moment unzekommen, lasszeloossen an de Geescht souwéi de ganzen Nervesystem ze berouegen. De Cours ass fir jidderee gëeegent – onofhängeg vum Alter, der Beweeglechkeet oder der Yogaerfarung. All Übung gëtt individuell ugepasst, esou datt jidderee säin eegent Gläichgewiicht a säi Wuelbefanne fënnt. Et brauch kee Virwëssen, an et gëtt kee Leeschtungsdrock. Bréngt w.e.g. eng Yogamatt mat, eventuell eng Decken, a kommt a bequeemer Kleedung. Aschreiwungen: miko.coordination@osgrevenmacher.lu Bäitrag pro Cours: 15 eur",
-    "url": "https://www.echo.lu/fr/experiences/yoga-for-everybody-aYwPJR",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (6 mots typiques)"
-  },
-  {
-    "id": "d69dd28787e2",
-    "title": "Yoga for everybody with Olesia",
-    "start": "2026-12-08T19:00",
-    "end": "2026-12-08T20:30",
-    "venue": "Miseler Kollektiv - MiKo",
-    "address": "rue de Trèves 23, 6793 Grevenmacher",
-    "description": "**Déi wichtegst Reegel an dësem Cours: Lauschter op däi Kierper a vergläich dech net mat dengem Noper.** D'Olesia huet dëse Cours esou opgebaut, datt jidderee sech a sengem eegene Rhythmus a Wuelbefanne beweege kann. All Beweegung kann un deng Besoinen ugepasst ginn, a mir ginn Schrëtt fir Schrëtt vir – vun einfachen Übunge bis zu méi usprochsvolle Variatiounen. **Wéi funktionéiert et?** All Positioun huet verschidde Schwieregkeetsniveauen. Du entscheeds direkt am Cours, wéi eng Variant sech deen Dag fir dech richteg ufillt. **Fir Ufänger:innen:** Mir schafen eng sécher Basis, léiere bewosst ze ootmen, strecken d'Wirbelsail sanft a loossen d'Spannungen lass. **Fir Mëttelstuf-Praktizéierender:** Wann's du dech an der Basispositioun sécher fills, kanns du méi déif Stretchingen, Kraaft-Positiounen a spilleresch Gläichgewiichtsübunge ausprobéieren. **Wat erwaart dech?** **Eng douce Opwiermung** – fir deng Gelenker a Muskelen z'erwächen. **Den Haaptdeel (Hatha / Vinyasa)** – fléissend a bewosst Beweegungen, mat „Light“- a „Pro“-Optioune fir all Positioun. **Gläichgewiicht & Core** – e bësse Kraafttraining fir e staarken a stabile Kierper. **Savasana** – zéng Minutte puren, verdéngte Fridden an enger gemittlecher leiender Positioun. De Cours gëtt op Englesch gehalen, mat Ënnerstëtzung op Russesch wann néideg. Maach der keng Suergen, wann's du keng vun dëse Sprooche schwätz – de Cours ass esou opgebaut, datt jidderee gutt matkomme kann. **10 € pro Cours**",
-    "url": "https://www.echo.lu/fr/experiences/yoga-for-everybody-with-olesia-eWEQrn",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (13 mots typiques)"
   },
   {
     "id": "8d1eeed0eae8",
@@ -982,6 +926,20 @@
     "reason": "texte en luxembourgeois (12 mots typiques)"
   },
   {
+    "id": "9b4795874550",
+    "title": "De Krichsursaachen op der Spur",
+    "start": "2027-01-09T09:30",
+    "end": "",
+    "venue": "Centre Culturel Altrimenti",
+    "address": "avenue Marie-Thérèse 5, L-2132 LUXEMBOURG",
+    "description": "E friddenspädagogesche Workshop mam Claude Sevenig (Ministère de l’Éducation nationale) a Claude Simon (Friddens- a Solidaritéitsplattform) Wat sinn d’Ursaache vum Krich? Leien se an der mënschlecher Natur, oder sinn et Feeler an eise sozialen oder politesche Systemer, déi fréier oder aktuell Kricher provozéieren? Duerch Übungen a Gruppendiskussioune probéiere mir, d’Ursaache vun engem aktuelle Krich ze erfuerschen. Et ass kee Virwëssen néideg. De Workshop baut op dat besteeënd Wësse vun de Participanten op an dauert 2 Stonnen. Duerno gëtt et eng Diskussioun iwwer Friddensbildung an doriwwer, wéi d’Lëtzebuerger Medien sech am Zesummenhang mat den aktuelle bewaffnete Konflikter positionéieren.",
+    "url": "https://www.echo.lu/fr/experiences/de-krichsursaachen-op-der-spur-xAlL53",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
     "id": "4462e9260f4c",
     "title": "Tuffi - Pro Atelier (6-10)",
     "start": "2027-01-09T10:30",
@@ -1569,6 +1527,34 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (4 mots typiques)"
+  },
+  {
+    "id": "8fb014aec066",
+    "title": "Féierungen vun der Nationalbibliothéik – Op Lëtzebuergesch",
+    "start": "2027-01-30T11:00",
+    "end": "2027-01-30T17:00",
+    "venue": "Bibliothèque nationale du Luxembourg",
+    "address": "Avenue John F. Kennedy 37D, L-1855 Luxembourg",
+    "description": "✍️ Online-Umeldung obligatoresch: https://reservation.bnl.lu Entdeckt d’National­bibliothéik bei enger Féierung duerch hir ëffentlech Beräicher an hir Kulissen. Dir gitt méi iwwer d’Aufgaben, d’Sammlungen an d’Aarbechts­weis vun der Bibliothéik gewuer an entdeckt d’Magasénger, déi normalerweis fir de Public net zougänglech sinn. Zur Féierung gehéiert och d’Presentatioun vun enger Auswiel u remarkabelen Dokumenter aus eise spezielle Sammlungen. D’Féierungen daueren ongeféier annerhallef Stonn.",
+    "url": "https://www.echo.lu/fr/experiences/feierungen-vun-der-nationalbibliotheik-op-letzebuergesch-rMd1WO",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
+    "id": "6d41e79f3129",
+    "title": "A-z.lu entdecken und gezielt recherchieren",
+    "start": "2027-01-30T14:00",
+    "end": "",
+    "venue": "Bibliothèque nationale du Luxembourg",
+    "address": "Avenue John F. Kennedy 37D, L-1855 Luxembourg",
+    "description": "Erfahren Sie, wie Sie a-z.lu für eine gezielte Recherche nutzen und auf die Sammlungen der Nationalbibliothek zugreifen können. Anhand praktischer Übungen lernen Sie, gedruckte Dokumente und Online-Ressourcen zu finden, Ihre Suchanfragen zu verfeinern und die Funktionen des Katalogs optimal zu nutzen. Unser Personal beantwortet Ihre Fragen auf Luxemburgisch, Französisch, Deutsch und Englisch. Der Workshop richtet sich an alle Erfahrungsstufen. Der Workshop dauert zwei Stunden. Vergewissern Sie sich bitte, dass Ihre Mitgliedschaft bei der Nationalbibliothek gültig ist und dass Sie Ihren Benutzernamen und Ihr Passwort zur Hand haben.",
+    "url": "https://www.echo.lu/fr/experiences/discover-a-z-lu-and-research-effectively-lY6CfL",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "lb déclaré + mention explicite dans le texte"
   },
   {
     "id": "6a78a203a312",
@@ -2313,6 +2299,20 @@
     "reason": "texte en luxembourgeois (5 mots typiques)"
   },
   {
+    "id": "533e6e0cca3c",
+    "title": "Féierungen vun der Nationalbibliothéik – Op Lëtzebuergesch",
+    "start": "2027-03-12T17:00",
+    "end": "",
+    "venue": "Bibliothèque nationale du Luxembourg",
+    "address": "Avenue John F. Kennedy 37D, L-1855 Luxembourg",
+    "description": "✍️ Online-Umeldung obligatoresch: https://reservation.bnl.lu Entdeckt d’National­bibliothéik bei enger Féierung duerch hir ëffentlech Beräicher an hir Kulissen. Dir gitt méi iwwer d’Aufgaben, d’Sammlungen an d’Aarbechts­weis vun der Bibliothéik gewuer an entdeckt d’Magasénger, déi normalerweis fir de Public net zougänglech sinn. Zur Féierung gehéiert och d’Presentatioun vun enger Auswiel u remarkabelen Dokumenter aus eise spezielle Sammlungen. D’Féierungen daueren ongeféier annerhallef Stonn.",
+    "url": "https://www.echo.lu/fr/experiences/feierungen-vun-der-nationalbibliotheik-op-letzebuergesch-rMd1WO",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
     "id": "35bb5d0d8f56",
     "title": "Stories from Outside",
     "start": "2027-03-12T18:00",
@@ -2409,6 +2409,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (7 mots typiques)"
+  },
+  {
+    "id": "ea6a463de3f7",
+    "title": "Vom Papier zum Bildschirm: Meistern Sie das ebooks.lu-Angebot",
+    "start": "2027-03-20T14:00",
+    "end": "",
+    "venue": "Bibliothèque nationale du Luxembourg",
+    "address": "Avenue John F. Kennedy 37D, L-1855 Luxembourg",
+    "description": "Lernen Sie, wie Sie ebooks.lu nutzen können, um auf Tausende von E-Books und Hörbüchern auf Französisch, Englisch und Deutsch zuzugreifen. Unser Team zeigt Ihnen, wie Sie den Katalog durchsuchen, Medien ausleihen und den Dienst auf Ihrem Smartphone, Tablet oder Computer nutzen können. Unser Personal beantwortet Ihre Fragen auf Luxemburgisch, Französisch, Deutsch und Englisch. Der Workshop richtet sich an alle Erfahrungsstufen. Der Workshop dauert zwei Stunden. Vergewissern Sie sich bitte, dass Ihre Mitgliedschaft bei der Nationalbibliothek gültig ist und dass Sie Ihren Benutzernamen und Ihr Passwort zur Hand haben. Wir empfehlen Ihnen außerdem, das Gerät mitzubringen, auf dem Sie E-Books lesen möchten (z. B. Tablet, E-Reader oder Smartphone).",
+    "url": "https://www.echo.lu/fr/experiences/from-paper-to-screen-mastering-the-ebooks-lu-offering-HgpquZ",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "lb déclaré + mention explicite dans le texte"
   },
   {
     "id": "cd21fe13aa8e",
@@ -2563,6 +2577,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (10 mots typiques)"
+  },
+  {
+    "id": "3215cfdee7a8",
+    "title": "Féierungen vun der Nationalbibliothéik – Op Lëtzebuergesch",
+    "start": "2027-03-26T20:00",
+    "end": "",
+    "venue": "Bibliothèque nationale du Luxembourg",
+    "address": "Avenue John F. Kennedy 37D, L-1855 Luxembourg",
+    "description": "✍️ Online-Umeldung obligatoresch: https://reservation.bnl.lu Entdeckt d’National­bibliothéik bei enger Féierung duerch hir ëffentlech Beräicher an hir Kulissen. Dir gitt méi iwwer d’Aufgaben, d’Sammlungen an d’Aarbechts­weis vun der Bibliothéik gewuer an entdeckt d’Magasénger, déi normalerweis fir de Public net zougänglech sinn. Zur Féierung gehéiert och d’Presentatioun vun enger Auswiel u remarkabelen Dokumenter aus eise spezielle Sammlungen. D’Féierungen daueren ongeféier annerhallef Stonn.",
+    "url": "https://www.echo.lu/fr/experiences/feierungen-vun-der-nationalbibliotheik-op-letzebuergesch-rMd1WO",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
     "id": "416cc424612a",
