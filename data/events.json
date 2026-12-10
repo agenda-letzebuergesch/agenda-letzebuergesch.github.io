@@ -2733,6 +2733,20 @@
     "reason": "lb déclaré + mention explicite dans le texte"
   },
   {
+    "id": "d0b66807abb1",
+    "title": "Philo-Café",
+    "start": "2027-04-07T17:30",
+    "end": "2027-04-07T19:00",
+    "venue": "De Gudde Wëllen Culture Club",
+    "address": "rue de Saint Esprit 17, L-1475 Luxembourg",
+    "description": "Mit Erik Eschmann & Nora Schleich Diskutieren Sie mit den beiden Philosph*innen Erik Eschmann und Nora Schleich über philosophisch-gewürzte Themen. Einmal im Monat treffen wir uns in gemütlicher Atmosphäre im De Gudde Wëllen und behandeln ein anderes Thema. Alle sind Willkommen! ♥️ Kein Vorwissen notwendig. --- Die Teilnahme ist GRATIS . Anmeldung: info@ewb.lu Mehr Informationen finden Sie hier .",
+    "url": "https://www.echo.lu/fr/experiences/philo-cafe-Ggdlqb",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "b19c6e012c67",
     "title": "Visites guidées de l'exposition permanente",
     "start": "2027-04-11T16:00",
