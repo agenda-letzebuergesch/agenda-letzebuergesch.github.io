@@ -2565,6 +2565,20 @@
     "reason": "texte en luxembourgeois (7 mots typiques)"
   },
   {
+    "id": "278f61aed841",
+    "title": "Sprachencafé",
+    "start": "2027-03-25T18:00",
+    "end": "2027-03-25T20:00",
+    "venue": "Centre Culturel \"Syrkus\"",
+    "address": "Route de Luxembourg 20, L-6910 ROODT-SUR-SYRE",
+    "description": "Sprachen-Café verschiedene Tische mit verschiedenen Sprachen (deutsch, französisch, luxemburgisch, italienisch, spanisch, englisch usw.) Freiwillige bieten ihre Sprachkenntnisse an Lernen Sie Ihre Nachbarn kennen :)",
+    "url": "https://www.echo.lu/fr/experiences/language-cafe-Tlutre",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "65c5f2ee151c",
     "title": "Nuecht vun de Bibliothéiken 2027",
     "start": "2027-03-26T19:00",
