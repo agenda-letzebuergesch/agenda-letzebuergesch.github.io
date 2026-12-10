@@ -2005,6 +2005,20 @@
     "reason": "texte en luxembourgeois (8 mots typiques)"
   },
   {
+    "id": "f19eb72d5cbd",
+    "title": "Kabaret Sténkdéier",
+    "start": "2027-02-26T20:00",
+    "end": "2027-02-26T22:00",
+    "venue": "Kultursall Steinsel",
+    "address": "RUE DES VERGERS, L-7339 STEINSEL",
+    "description": "Alles a Fränjelen D’Operatioun ass gelong, de Patient ass dout! Europa ass ugezielt an hänkt an de Seeler, den transatlanteschen Dram ass ausgedreemt. Lénks a riets gi mer iwwerholl. Op wie kanns de dech nach verloossen, wie klaut der d’Sue schonns aus der Täsch? De Klimawandel ass aus de Schlagzeilen, dofir iewer net vum Dësch a vill ze spéit hu mir geschnallt, wéi ofhängeg mir wierklech sinn. Vun engem Moment op deen anere war alles a Fränjelen an elo reiwe mir eis d’Aen a verstinn d’Welt net méi. Egal op Gesondheets-, Pensiouns-, Steierreform, bezuelbare Wunnraum oder unisex Toiletten; och dës Koalitioun huet, esou wéi déi virdrun, d’Probleemer vun de Leit net geléist an de Mann mam Hummer ass ënnerwee. De Bettel knipst Selfie mat sengem Dackel, de Frieden palavert ouni datt eppes nokënnt an de Rescht vun der Koalitioun hänkt um Baxter. A mat enger Oppositioun, déi hiren Numm net verdéngt huet, ass Besserung och net a Siicht. Egal ob rout, gréng oder wat och ëmmer, all hu se genuch mat sech selwer ze dinn. Esou kritt d’Zukunft vum Land grad wéi den ëffentlechen Transport ëmmer méi Retard. Oder kënnt Dir d’Piraten nach eescht huelen! Ee Land wat sech esou Politiker leescht, muss sech net wonneren. Mee grad elo zielt et! Wie fléckt d’Téitschen an eiser Realitéit? Wann alles a Fränjelen ass, de Kapitalismus grad esou wéi de Kommunismus ausgedéngt hunn, dann ass eis Zäit komm: Ironie, Satir, Sarkasmus an nei Hoffnung an Zouversiicht fir Lëtzebuerg! De Kabarettismus iwwerhëlt elo d’Rudder! A wie kéint dat besser wéi de Kabaret Sténkdéier! Wéini, wann net elo! « Alles a Fränjelen », een Owend dee wéi deet, wann et néideg ass an dee wiermt, wann et méiglech ass. Et spillen : Conny Braquet, Joëlle Muller, Irène Zeimes, René Engel, Luc Schumacher Texter a Regie : Roland Meyer Musek : Camille Nanquette Regieassistenz: Bruna Gorza a Joe Heintzen Inspizienz: Joe Heintzen",
+    "url": "https://www.echo.lu/fr/experiences/alles-a-franjelen-7m56Fg",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (19 mots typiques)"
+  },
+  {
     "id": "59709a71e660",
     "title": "Alles wat een iwwert d’Geschwëster-Bezéiung wësse muss",
     "start": "2027-02-27T10:00",
@@ -2703,6 +2717,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "771756c0f57d",
+    "title": "Legacy of the Celts",
+    "start": "2027-04-24T19:30",
+    "end": "",
+    "venue": "Machera - Centre culturel Grevenmacher",
+    "address": "Place du Marché aux Bestiaux 3, L-6731 Grevenmacher",
+    "description": "HMG & Pipers in Concert Legacy of the Celts Ancient Roots. Powerful Sounds. Timeless Emotions. When the Highlands Meet the Moselle! Déi wëll Schéinheet vun de schotteschen Highlands, déi mystesch Legenden aus Irland an déi rau Stëmmung an de Pubs – mat LEGACY OF THE CELTS bréngen d’Maacher Stadmusek an d'Spirit of the Highlands Pipes and Drums de Geescht vun der keltescher Kultur op d’Musel. Ënnert der musikalescher Leedung vum Steve Boehm a vum Sam Pitzen treffen zwou musikalesch Welten openeen: déi villfälteg Klangfaarwe vun enger innovativer Stadmusek an de charakteristesche Sound vun de schottesche Bagpipes an Drums. Vun der epescher Filmmusek aus Far and Away iwwer déi maträissend Rhythme vu Gaelforce bis hin zu de gefillvolle Melodie vun The Parting Glass an de majestéitesche Kläng vun Highland Cathedral – e musikalesche Programm, dee Geschichten erzielt, Landschaften zum Liewen erwächt an Emotiounen ervirrifft. Kommt mat op eng musikalesch Rees duerch déi faszinéierend Welt vun de Kelten, op där Traditioun an Innovatioun matenee verschmëlzen. Loosst Iech vun der Musek matrappe a genéisst en Owend voller Ofwiesslung, un deem de Geescht vun den Highlands duerch d’Wéngerte vun der Musel zitt. Feel the spirit. Experience the legacy.",
+    "url": "https://www.echo.lu/fr/experiences/legacy-of-the-celts-OrcWb4",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (9 mots typiques)"
   },
   {
     "id": "61ac4cb7f5b4",
