@@ -98,6 +98,20 @@
     "reason": "texte en luxembourgeois (3 mots typiques)"
   },
   {
+    "id": "938fdab0ba99",
+    "title": "Frohe Botschaft in Tönen",
+    "start": "2026-12-11T18:00",
+    "end": "",
+    "venue": "Eglise de Grevenmacher",
+    "address": "Rue de l'Eglise, L-6716 GREVENMACHER",
+    "description": "Weihnachtsoratorium J.S. Bach - Kantaten I, II und VI Frohe Botschaft in Tönen Weihnachtsoratorium J.S. Bach (Kantaten I, II und VI) Den 12. an 13. Dezember 2026 invitéiert d’Chorale Municipale Grevenmacher op e ganz besonnesche musikalesche Projet an d’Kierch zu Grevenmacher: D’Kantaten I, II a VI aus dem Weihnachtsoratorium BWV 248 vum Johann Sebastian Bach. Nieft der Chorale Municipale Grevenmacher an dem Kammerorchester Estro Armonico stinn dofir och d’Chorale Muselfénkelcher an d'Schülerinnen a Schüler vun der Regional Maacher Musekschoul mat op der Bühn. Och bei de Solistinnen a Soliste setzt de Projet bewosst op jonk professionell Sängerinnen a Sänger, déi trotz hirem jonken Alter schonn eng beandrockend Bühn- a Concerterfarung matbréngen: Anna Major – Sopran, Teresa Mertz Echauri – Alt, Konstantin Glomb – Evangelist an Tenor, Philipp Schneider – Bass Ënnert der musikalescher Leedung vum Salome Harms-Sanchez féieren d’Kantaten I, II a VI vum jubelnden Ufank vun der Chrëschtgeschicht iwwer déi méi intim Hiertemusek bis zum festleche Schluss vum Weihnachtsoratorium.",
+    "url": "https://www.echo.lu/fr/experiences/frohe-botschaft-in-tonen-3yeq5o",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
     "id": "c0b486737f38",
     "title": "Stories from Outside",
     "start": "2026-12-11T18:00",
@@ -2003,6 +2017,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "a124695e7c55",
+    "title": "Hüttengaudi XXL 2027",
+    "start": "2027-02-26T19:00",
+    "end": "2027-02-27T01:00",
+    "venue": "Chalet am Hesper Park",
+    "address": "route de Thionville 474, 5886",
+    "description": "HÜTTENGAUDI XXL 2027 No der sensationellen leschten Editiounen vun der HÜTTENGAUDI XXL am fantastësche Chalet am Hesper Park, gi mir lo an déi nächst Ronn! Natierlech och dës Kéier nees TOP STËMMUNG matt dem 'DJ aus de Bierger' DJ AL ! Rendez-vous ass Freides de 26.Feburar ab 19:00 Auer am uregen Chalet matt groussem gehëtzten Zelt! Hüttenfeeling 100% garantéiert ! Den Entréespräiss ass 7€ am Virverkaf an 10€ an der Oweskeess. HAPPY HOUR vun 19:00 bis 20:00 Auer! Grousse PARKING um Camping Alzeng! Fir Iessen a Gedrénks ass natierlech och gesuergt. Card & Wero & Cash ass wëllkomm!",
+    "url": "https://www.echo.lu/fr/experiences/huttengaudi-xxl-2027-VRPdDt",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
   },
   {
     "id": "f19eb72d5cbd",

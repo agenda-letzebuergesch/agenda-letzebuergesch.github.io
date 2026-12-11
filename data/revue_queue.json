@@ -1,4 +1,245 @@
 {
   "verifier": [],
-  "sauver": []
+  "sauver": [
+    {
+      "id": "96296298c171",
+      "title": "TRIO A CLAVIER",
+      "start": "2026-12-13T17:00",
+      "end": "",
+      "venue": "Château de Bourglinster",
+      "url": "https://www.echo.lu/fr/experiences/trio-a-clavier-yg-Idx",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Artiste : Hawijch Elders violon, Tom Feltgen violoncelle, Pallavi Mahidhara piano Œuvre : Œuvres de Franz Schubert, Felix Mendelssohn"
+    },
+    {
+      "id": "36169fdc2af5",
+      "title": "Nordic-Walking au Giele Botter",
+      "start": "2027-01-16T14:30",
+      "end": "2027-01-16T16:30",
+      "venue": "Beim Restaurant « Bei der Giedel » am Fond-de-Gras",
+      "url": "https://www.echo.lu/fr/experiences/nordic-walking-au-giele-botter-rO6yp0",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Randonnée de marche / marche nordique le long de la réserve naturelle Prenzebierg/Giele Botter. Ce parcours d’environ 9 km traverse de nombreuses prairies sèches, passe devant une ancienne galerie minière et une villa romaine antique, et s’enfonce da"
+    },
+    {
+      "id": "b70067420fc1",
+      "title": "D'Grüffelo Grousi",
+      "start": "2027-01-17T10:00",
+      "end": "2027-01-17T10:30",
+      "venue": "Centre Culturel Cessange",
+      "url": "https://www.echo.lu/fr/experiences/d-gruffelo-grousi--R2Jao",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Martine Schoellen stellt uns das neueste Familienmitglied des Grüffelos vor. Julia Donaldson und Axel Scheffler haben nach 26 Jahren ein neues Familienmitglied des Grüffelo geschaffen. Martine Schoellen, die auch diese Geschichte ins Luxemburgische ü"
+    },
+    {
+      "id": "f91a51277225",
+      "title": "Dat ass eeben esou....",
+      "start": "2027-01-22T18:30",
+      "end": "2027-01-22T19:30",
+      "venue": "Centre Culturel Cessange",
+      "url": "https://www.echo.lu/fr/experiences/dat-ass-eeben-esou-kf-vr7",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Eng Liesung mam Josiane Kartheiser Im Rahmen des Zessinger Büchermarktes liest Josiane Kartheiser kurze Ausschnitte aus ihren Texten, in denen sie die Wiedersprüche und Irrationalitäten des ganz normalen Lebens aufdeckt. Um eine Anmeldung wird gebete"
+    },
+    {
+      "id": "46e63717ed15",
+      "title": "Zessinger Büchermarkt",
+      "start": "2027-01-16T14:00",
+      "end": "2027-01-16T18:00",
+      "venue": "Centre Culturel Cessange",
+      "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt."
+    },
+    {
+      "id": "be128e7b0ccc",
+      "title": "Zessinger Büchermarkt",
+      "start": "2027-01-17T10:00",
+      "end": "2027-01-17T17:00",
+      "venue": "Centre Culturel Cessange",
+      "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt."
+    },
+    {
+      "id": "8d49fd0f4c8b",
+      "title": "Zessinger Büchermarkt",
+      "start": "2027-01-22T20:00",
+      "end": "2027-01-22T21:30",
+      "venue": "Centre Culturel Cessange",
+      "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt."
+    },
+    {
+      "id": "4f21107534f7",
+      "title": "Zessinger Büchermarkt",
+      "start": "2027-01-23T14:00",
+      "end": "2027-01-23T18:00",
+      "venue": "Centre Culturel Cessange",
+      "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt."
+    },
+    {
+      "id": "93bd98fd2f46",
+      "title": "Zessinger Büchermarkt",
+      "start": "2027-01-24T10:00",
+      "end": "2027-01-24T16:00",
+      "venue": "Centre Culturel Cessange",
+      "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt."
+    },
+    {
+      "id": "4d32cc39b871",
+      "title": "Versammlung für die lokalen Vereine",
+      "start": "2027-02-03T19:00",
+      "end": "2027-02-03T21:00",
+      "venue": "Pavillon Clervaux",
+      "url": "https://www.echo.lu/fr/experiences/meeting-for-the-local-associations-JV0yBe",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die Gemeinde Clerf lädt die Vorstandsmitglieder der örtlichen Vereine zu einer Informations- und Austauschveranstaltung ein. Treffpunkt ist am Mittwoch, 3. Februar 2027, 19.00 Uhr, im Pavillon, Route d’Eselborn, in Clerf."
+    },
+    {
+      "id": "7550c8f2e6bc",
+      "title": "Une balade à travers le Giele Botter",
+      "start": "2027-02-28T10:00",
+      "end": "2027-02-28T13:00",
+      "venue": "Parking Cimetière Pétange",
+      "url": "https://www.echo.lu/fr/experiences/une-balade-a-travers-le-giele-botter-dTCytJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Rejoignez-nous pour une agréable balade de 3 heures à travers le Giele Botter. Comment travaillait-on ici autrefois et où extrayait-on le minerai ? Laissez-vous guider par un vrai habitant de la région, à travers cette magnifique réserve naturelle et"
+    },
+    {
+      "id": "76b78a9d0fd9",
+      "title": "Nuit de la chouette",
+      "start": "2027-03-05T19:30",
+      "end": "2027-03-05T21:30",
+      "venue": "Centre nature et forêt Ellergronn",
+      "url": "https://www.echo.lu/fr/experiences/nuit-de-la-chouette-Z8M7qr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "La nuit, nous partons à la recherche des chouettes dans la réserve naturelle et écoutons leurs cris. Distance de 3km (facile). Veuillez adapter les vêtements aux conditions météorologiques. En langue luxembourgeoise et française! Guide: Claude Heidt "
+    },
+    {
+      "id": "cbd4ddb04f4a",
+      "title": "GROUSSBOTZ - Jährliche Frühlings-Säuberungsaktion",
+      "start": "2027-03-13T09:00",
+      "end": "2027-03-13T13:00",
+      "venue": "Commune de Clervaux - tous les villages",
+      "url": "https://www.echo.lu/fr/experiences/groussbotz-annual-spring-clean-up-XToIEt",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Eine Geste der Solidarität zur Erhaltung unserer Umwelt! Die Umweltkommission der Gemeinde Clerf lädt Sie ALLE ein, Jung und Alt, sich der Herausforderung des Frühjahrsputzes unserer Dörfer zu stellen, am Samstag, den 13. März 2027. Treffpunkt ist in"
+    },
+    {
+      "id": "d66b672d0da6",
+      "title": "Une balade à travers le Lannebierg",
+      "start": "2027-03-14T10:00",
+      "end": "2027-03-14T13:00",
+      "venue": "Parking Musée des Mines Rumelange",
+      "url": "https://www.echo.lu/fr/experiences/une-balade-a-travers-le-lannebierg-4Op7sW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Rejoignez-nous pour une balade d'environ 3 heures sur le Lannebierg. Comment extrayait-on le minerai de fer à ciel ouvert ? Comment vivaient et travaillaient les habitants de Rumelange ? Venez découvrir le Lannebierg et Steebierg, en laissant vous gu"
+    },
+    {
+      "id": "104f1d94bc9a",
+      "title": "L’homme qui plantait des arbres",
+      "start": "2027-03-20T14:30",
+      "end": "2027-03-20T16:30",
+      "venue": "Centre nature et forêt Ellergronn",
+      "url": "https://www.echo.lu/fr/experiences/l-homme-qui-plantait-des-arbres-IY-Nwe",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "L’Homme qui plantait des arbres – une adaptation libre, inspirée du récit de Jean Giono. Un conte simple, sincère et d’une grande pertinence. Au fil d’une promenade en forêt, nous découvrirons – en plusieurs étapes – l’histoire d’Elzéard Bouffier, un"
+    },
+    {
+      "id": "2ecdd9ef0b74",
+      "title": "Seniorenfeier",
+      "start": "2027-03-21T11:30",
+      "end": "2027-03-21T16:00",
+      "venue": "Hall Polyvalent Clervaux",
+      "url": "https://www.echo.lu/fr/experiences/senior-citizens-party-8owVy2",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der Frühling erwacht, und wir laden Sie herzlich zum traditionellen Seniorenfest ein, bei dem wir gemeinsam in frühlingshafter Atmosphäre angenehme Stunden verbringen möchten. Dieses Fest richtet sich an alle Einwohner der Gemeinde Clerf, die mindest"
+    },
+    {
+      "id": "e0591eee36f7",
+      "title": "Öffentliche Feier zum Nationalfeiertag",
+      "start": "2027-06-22T20:00",
+      "end": "2027-06-22T23:45",
+      "venue": "Place de marché Clervaux",
+      "url": "https://www.echo.lu/fr/experiences/public-celebration-of-national-day-KEXcUo",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Am 22. Juni, dem Vorabend des luxemburgischen Nationalfeiertags, findet im Zentrum von Clervaux das traditionelle Volksfest statt. Nach dem Te Deum in der Kirche von Clerf führt ein Fackelzug die Teilnehmer zum großen Volksfest auf dem Marktplatz: of"
+    },
+    {
+      "id": "19d11c43fc01",
+      "title": "Fest der Nationen in Clerf",
+      "start": "2027-07-04T11:00",
+      "end": "2027-07-04T17:00",
+      "venue": "Château de Clervaux",
+      "url": "https://www.echo.lu/fr/experiences/festival-of-nations-in-clervaux-ZhuBc_",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der Ausschuss für interkulturelles Zusammenleben der Gemeinde Clerf organisiert ein interkulturelles Fest – eine fröhliche Veranstaltung im Zeichen der Vielfalt, des Dialogs und der Geselligkeit. An diesem Tag stehen Kulturen, Musik, Tänze und Geschm"
+    },
+    {
+      "id": "716e5850b672",
+      "title": "TASTElek - Marché de l'alimentation locale",
+      "start": "2027-10-08T11:00",
+      "end": "2027-10-08T23:00",
+      "venue": "Hall Polyvalent Clervaux",
+      "url": "https://www.echo.lu/fr/experiences/tastelek-marche-des-produits-alimentaires-locaux-eX7nkA",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Ein Markt rund um lokale Erzeuger, kurze Lieferketten sowie das Wissen und Können unserer Region. Eine Initiative der Cittaslow-Gemeinde Clerf und des Naturparks Our. Freitag, 8. Oktober – Entdeckungstag für Schulklassen & öffentlicher Verkostungsabe"
+    },
+    {
+      "id": "1d56bdbb7c0b",
+      "title": "TASTElek - Marché de l'alimentation locale",
+      "start": "2027-10-09T10:30",
+      "end": "2027-10-09T18:00",
+      "venue": "Hall Polyvalent Clervaux",
+      "url": "https://www.echo.lu/fr/experiences/tastelek-marche-des-produits-alimentaires-locaux-eX7nkA",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Ein Markt rund um lokale Erzeuger, kurze Lieferketten sowie das Wissen und Können unserer Region. Eine Initiative der Cittaslow-Gemeinde Clerf und des Naturparks Our. Freitag, 8. Oktober – Entdeckungstag für Schulklassen & öffentlicher Verkostungsabe"
+    },
+    {
+      "id": "d6af25a892d8",
+      "title": "Speech Dating",
+      "start": "2027-03-16T19:00",
+      "end": "2027-03-16T21:00",
+      "venue": "Centre culturel Wasserbillig",
+      "url": "https://www.echo.lu/fr/experiences/speech-dating-XcJdrE",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kommen Sie eine Sprache Ihrer Wahl, in lockerer Atmosphäre, auffrischen oder verbessern und lernen Sie gleichzeitig neue Leute kennen. Alle Nationalitäten sind willkommen! Sprachrunden auf: FR / DE / LU / EN /…."
+    },
+    {
+      "id": "26e971730650",
+      "title": "Speech Dating",
+      "start": "2027-06-15T19:00",
+      "end": "2027-06-15T21:00",
+      "venue": "Centre culturel Wasserbillig",
+      "url": "https://www.echo.lu/fr/experiences/speech-dating-XcJdrE",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kommen Sie eine Sprache Ihrer Wahl, in lockerer Atmosphäre, auffrischen oder verbessern und lernen Sie gleichzeitig neue Leute kennen. Alle Nationalitäten sind willkommen! Sprachrunden auf: FR / DE / LU / EN /…."
+    },
+    {
+      "id": "721528587418",
+      "title": "Speech Dating",
+      "start": "2027-09-21T19:00",
+      "end": "2027-09-21T21:00",
+      "venue": "Centre culturel Wasserbillig",
+      "url": "https://www.echo.lu/fr/experiences/speech-dating-XcJdrE",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kommen Sie eine Sprache Ihrer Wahl, in lockerer Atmosphäre, auffrischen oder verbessern und lernen Sie gleichzeitig neue Leute kennen. Alle Nationalitäten sind willkommen! Sprachrunden auf: FR / DE / LU / EN /…."
+    },
+    {
+      "id": "22a58ff3a97d",
+      "title": "Speech Dating",
+      "start": "2027-11-23T19:00",
+      "end": "2027-11-23T21:00",
+      "venue": "Centre culturel Wasserbillig",
+      "url": "https://www.echo.lu/fr/experiences/speech-dating-XcJdrE",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kommen Sie eine Sprache Ihrer Wahl, in lockerer Atmosphäre, auffrischen oder verbessern und lernen Sie gleichzeitig neue Leute kennen. Alle Nationalitäten sind willkommen! Sprachrunden auf: FR / DE / LU / EN /…."
+    }
+  ]
 }
