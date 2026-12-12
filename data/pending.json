@@ -40,5 +40,19 @@
     "status": "probable",
     "reason": "texte semble en luxembourgeois (4 mots typiques)",
     "decision": null
+  },
+  {
+    "id": "267ed53e9b80",
+    "title": "80. Salon vum Art Vivant",
+    "start": "2026-12-13",
+    "end": "",
+    "venue": "Espace H2O Oberkorn",
+    "address": "20, rue Rattem, L-4658 DIFFERDANGE",
+    "description": "80 Years of Art Konscht ass aus evolutiounärer Siicht eigentlech net noutwendeg. Awer dem Mënsch säin Drang, eppes Neies ze erschafen, wat virdrun nach net existéiert huet, ass grouss. Konscht hëlleft eis, eis eegen Existenz ze manifestéieren an ze feieren. 80 Joer, an deenen de Bläistëft, de Pinsel, d’Spachtel, de Meessel an d’Feil weidergereecht goufen, fir datt déi grouss Famill vum Art Vivant ",
+    "url": "https://www.visitluxembourg.com/fr/evenement/80-salon-vum-art-vivant",
+    "source": "Visit Luxembourg (ECHO)",
+    "status": "probable",
+    "reason": "texte semble en luxembourgeois (3 mots typiques)",
+    "decision": null
   }
 ]
