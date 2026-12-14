@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "688c21ee71c7",
+    "title": "MyDSP on Tour",
+    "start": "2027-01-20T14:00",
+    "end": "2027-01-20T16:30",
+    "venue": "Hôtel de Ville",
+    "address": "",
+    "description": "Informatiounsversammlungen iwwert den elektronesche Gesondheetsdossier Wat ass den Dossier de Soin Partagé (DSP)? Fir wat déngt en? Wéi kann en am Alldag benotzt ginn? Wéi eng Virdeeler huet den DSP fir mech? Wéi kënnen d’Gesondheetsfachleit Zougang zu mengem DSP kréien? Bei zwou Informatiounsversammlunge vun der Agence eSanté, dem Service Jeunesse, Famille et Senior·es vun der Stad Diddeleng an d",
+    "url": "https://www.dudelange.lu/index.php/evenement/mydsp-on-tour/",
+    "source": "Ville de Dudelange",
+    "status": "probable",
+    "reason": "texte semble en luxembourgeois (5 mots typiques)",
+    "decision": null
+  },
+  {
+    "id": "60ffdb88adc8",
+    "title": "MyDSP on Tour",
+    "start": "2027-01-28T18:00",
+    "end": "2027-01-28T20:00",
+    "venue": "Hôtel de Ville",
+    "address": "",
+    "description": "Informatiounsversammlungen iwwert den elektronesche Gesondheetsdossier Wat ass den Dossier de Soin Partagé (DSP)? Fir wat déngt en? Wéi kann en am Alldag benotzt ginn? Wéi eng Virdeeler huet den DSP fir mech? Wéi kënnen d’Gesondheetsfachleit Zougang zu mengem DSP kréien? Bei zwou Informatiounsversammlunge vun der Agence eSanté, dem Service Jeunesse, Famille et Senior·es vun der Stad Diddeleng an d",
+    "url": "https://www.dudelange.lu/index.php/evenement/mydsp-on-tour-2/",
+    "source": "Ville de Dudelange",
+    "status": "probable",
+    "reason": "texte semble en luxembourgeois (5 mots typiques)",
+    "decision": null
+  }
+]

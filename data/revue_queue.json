@@ -2,6 +2,216 @@
   "verifier": [],
   "sauver": [
     {
+      "id": "6f5830b5726f",
+      "title": "Christmas Karaoke",
+      "start": "2026-12-17T19:30",
+      "end": "",
+      "venue": "Rainbow Center - Zentrum fir queer Kultur",
+      "url": "https://www.echo.lu/fr/experiences/christmas-karaoke-1beHNl",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "vom Queer Choir Luxembourg Der Queer Choir Luxembourg lädt euch ein, die Weihnachtszeit musikalisch zu feiern – beim Christmas Karaoke ! 🎄✨ An diesem Abend wird die reguläre Chorprobe kurzerhand in einen Karaoke-Abend verwandelt, zu dem alle herzlich"
+    },
+    {
+      "id": "f40f0467aa3d",
+      "title": "Queer Christmas Together",
+      "start": "2026-12-25T12:00",
+      "end": "2026-12-25T16:00",
+      "venue": "Rainbow Center - Zentrum fir queer Kultur",
+      "url": "https://www.echo.lu/fr/experiences/queer-christmas-together-xPc8qT",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Weihnachtsessen & Secret Santa Kommt zu 🌲 „Queer Christmas Together“🌲 ins Rainbow Center, das queere Kulturzentrum von Rosa Lëtzebuerg! Wenn ihr den 25. Dezember allein verbringt und die Feiertage in einer gemütlichen, freundlichen Atmosphäre feiern "
+    },
+    {
+      "id": "fc9fd45d3686",
+      "title": "Hüpfburg-Event",
+      "start": "2026-12-21T10:00",
+      "end": "2026-12-21T18:00",
+      "venue": "Centre Sportif Niki Bettendorf à Bertrange",
+      "url": "https://www.echo.lu/fr/experiences/bouncy-castle-event-AUx1lI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🎉 Großes Hüpfburgen-Event für Kinder! 🎉 Freut euch auf viele tolle Hüpfburgen für Kinder jeden Alters! 🤩 Für Essen und Getränke ist bestens gesorgt. 🍔🥤 🚫 Das Mitbringen von eigenem Picknick ist nicht erlaubt. 👨‍👩‍👧 Kinder dürfen nur in Begleitung und"
+    },
+    {
+      "id": "9a9ab1468a71",
+      "title": "Hüpfburg-Event",
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-22T18:00",
+      "venue": "Centre Sportif Niki Bettendorf à Bertrange",
+      "url": "https://www.echo.lu/fr/experiences/bouncy-castle-event-AUx1lI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🎉 Großes Hüpfburgen-Event für Kinder! 🎉 Freut euch auf viele tolle Hüpfburgen für Kinder jeden Alters! 🤩 Für Essen und Getränke ist bestens gesorgt. 🍔🥤 🚫 Das Mitbringen von eigenem Picknick ist nicht erlaubt. 👨‍👩‍👧 Kinder dürfen nur in Begleitung und"
+    },
+    {
+      "id": "2c3b690c9601",
+      "title": "Hüpfburg-Event",
+      "start": "2026-12-23T10:00",
+      "end": "2026-12-23T18:00",
+      "venue": "Centre Sportif Niki Bettendorf à Bertrange",
+      "url": "https://www.echo.lu/fr/experiences/bouncy-castle-event-AUx1lI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🎉 Großes Hüpfburgen-Event für Kinder! 🎉 Freut euch auf viele tolle Hüpfburgen für Kinder jeden Alters! 🤩 Für Essen und Getränke ist bestens gesorgt. 🍔🥤 🚫 Das Mitbringen von eigenem Picknick ist nicht erlaubt. 👨‍👩‍👧 Kinder dürfen nur in Begleitung und"
+    },
+    {
+      "id": "46784e292cf5",
+      "title": "Hüpfburg-Event",
+      "start": "2026-12-27T08:00",
+      "end": "2026-12-27T18:00",
+      "venue": "Centre Sportif Niki Bettendorf à Bertrange",
+      "url": "https://www.echo.lu/fr/experiences/bouncy-castle-event-AUx1lI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🎉 Großes Hüpfburgen-Event für Kinder! 🎉 Freut euch auf viele tolle Hüpfburgen für Kinder jeden Alters! 🤩 Für Essen und Getränke ist bestens gesorgt. 🍔🥤 🚫 Das Mitbringen von eigenem Picknick ist nicht erlaubt. 👨‍👩‍👧 Kinder dürfen nur in Begleitung und"
+    },
+    {
+      "id": "9a3125cd44b1",
+      "title": "Hüpfburg-Event",
+      "start": "2026-12-28T10:00",
+      "end": "2026-12-28T18:00",
+      "venue": "Centre Sportif Niki Bettendorf à Bertrange",
+      "url": "https://www.echo.lu/fr/experiences/bouncy-castle-event-AUx1lI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🎉 Großes Hüpfburgen-Event für Kinder! 🎉 Freut euch auf viele tolle Hüpfburgen für Kinder jeden Alters! 🤩 Für Essen und Getränke ist bestens gesorgt. 🍔🥤 🚫 Das Mitbringen von eigenem Picknick ist nicht erlaubt. 👨‍👩‍👧 Kinder dürfen nur in Begleitung und"
+    },
+    {
+      "id": "cc9b8a06779b",
+      "title": "Hüpfburg-Event",
+      "start": "2026-12-29T10:00",
+      "end": "2026-12-29T18:00",
+      "venue": "Centre Sportif Niki Bettendorf à Bertrange",
+      "url": "https://www.echo.lu/fr/experiences/bouncy-castle-event-AUx1lI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🎉 Großes Hüpfburgen-Event für Kinder! 🎉 Freut euch auf viele tolle Hüpfburgen für Kinder jeden Alters! 🤩 Für Essen und Getränke ist bestens gesorgt. 🍔🥤 🚫 Das Mitbringen von eigenem Picknick ist nicht erlaubt. 👨‍👩‍👧 Kinder dürfen nur in Begleitung und"
+    },
+    {
+      "id": "ceed64cf77db",
+      "title": "Hüpfburg-Event",
+      "start": "2026-12-30T10:00",
+      "end": "2026-12-30T18:00",
+      "venue": "Centre Sportif Niki Bettendorf à Bertrange",
+      "url": "https://www.echo.lu/fr/experiences/bouncy-castle-event-AUx1lI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "🎉 Großes Hüpfburgen-Event für Kinder! 🎉 Freut euch auf viele tolle Hüpfburgen für Kinder jeden Alters! 🤩 Für Essen und Getränke ist bestens gesorgt. 🍔🥤 🚫 Das Mitbringen von eigenem Picknick ist nicht erlaubt. 👨‍👩‍👧 Kinder dürfen nur in Begleitung und"
+    },
+    {
+      "id": "99b9a8d89e4d",
+      "title": "Schoulfoire vun de Lycéeën aus der Nordstad",
+      "start": "2027-01-23T09:00",
+      "end": "2027-01-23T12:30",
+      "venue": "Däichhal Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/schoulfoire-vun-de-lyceeen-aus-der-nordstad-EOrfC5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Foire des lycées de la Nordstad pour les élèves du cycle 4 Destinée aux élèves du cycle 4 et à leurs parents, la Foire des lycées de la Nordstad offre la possibilité de découvrir les établissements scolaires de la région, d’échanger avec leurs équipe"
+    },
+    {
+      "id": "887c325bf9dd",
+      "title": "WINE CHEESE ENJOY",
+      "start": "2027-02-04T19:00",
+      "end": "2027-02-04T22:00",
+      "venue": "Domaine viticole Mathis Bastian",
+      "url": "https://www.echo.lu/fr/experiences/wine-cheese-enjoy-mureV4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Weinerlebnisse an der Luxemburger Mosel Ein genussvoller Abend \"Wine Cheese Enjoy* auf dem Weingut Mathis Bastian – Luxemburgische Mosel Erleben Sie einen genussvollen Abend auf unserem Familienweingut! Freuen Sie sich auf ein Glas Luxemburger Créman"
+    },
+    {
+      "id": "4faea5080f57",
+      "title": "Queer Choir Luxembourg",
+      "start": "2027-01-07T19:00",
+      "end": "2027-01-07T20:30",
+      "venue": "Rainbow Center - Zentrum fir queer Kultur",
+      "url": "https://www.echo.lu/fr/experiences/queer-choir-luxembourg-Iaql2w",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Probe 🌈🎤 Feiert die Vielfalt und werdet Teil des Queer Choir Luxembourg! Du singst gerne und/oder spielst ein Instrument und möchtest dabei helfen, den Queer Choir in Luxemburg wieder zum Leben zu erwecken? Du träumst davon, auf der Bühne zu stehen? "
+    },
+    {
+      "id": "7ae000c88e66",
+      "title": "Queer Choir Luxembourg",
+      "start": "2027-01-14T19:00",
+      "end": "2027-01-14T20:30",
+      "venue": "Rainbow Center - Zentrum fir queer Kultur",
+      "url": "https://www.echo.lu/fr/experiences/queer-choir-luxembourg-Iaql2w",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Probe 🌈🎤 Feiert die Vielfalt und werdet Teil des Queer Choir Luxembourg! Du singst gerne und/oder spielst ein Instrument und möchtest dabei helfen, den Queer Choir in Luxemburg wieder zum Leben zu erwecken? Du träumst davon, auf der Bühne zu stehen? "
+    },
+    {
+      "id": "2b3761c28487",
+      "title": "Queer Choir Luxembourg",
+      "start": "2027-01-21T19:00",
+      "end": "2027-01-21T20:30",
+      "venue": "Rainbow Center - Zentrum fir queer Kultur",
+      "url": "https://www.echo.lu/fr/experiences/queer-choir-luxembourg-Iaql2w",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Probe 🌈🎤 Feiert die Vielfalt und werdet Teil des Queer Choir Luxembourg! Du singst gerne und/oder spielst ein Instrument und möchtest dabei helfen, den Queer Choir in Luxemburg wieder zum Leben zu erwecken? Du träumst davon, auf der Bühne zu stehen? "
+    },
+    {
+      "id": "16e8c6ecfbe1",
+      "title": "Queer Choir Luxembourg",
+      "start": "2027-01-28T19:00",
+      "end": "2027-01-28T20:30",
+      "venue": "Rainbow Center - Zentrum fir queer Kultur",
+      "url": "https://www.echo.lu/fr/experiences/queer-choir-luxembourg-Iaql2w",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Probe 🌈🎤 Feiert die Vielfalt und werdet Teil des Queer Choir Luxembourg! Du singst gerne und/oder spielst ein Instrument und möchtest dabei helfen, den Queer Choir in Luxemburg wieder zum Leben zu erwecken? Du träumst davon, auf der Bühne zu stehen? "
+    },
+    {
+      "id": "e8983bf5c7e6",
+      "title": "Queer Choir Luxembourg",
+      "start": "2027-02-04T19:00",
+      "end": "2027-02-04T20:30",
+      "venue": "Rainbow Center - Zentrum fir queer Kultur",
+      "url": "https://www.echo.lu/fr/experiences/queer-choir-luxembourg-Iaql2w",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Probe 🌈🎤 Feiert die Vielfalt und werdet Teil des Queer Choir Luxembourg! Du singst gerne und/oder spielst ein Instrument und möchtest dabei helfen, den Queer Choir in Luxemburg wieder zum Leben zu erwecken? Du träumst davon, auf der Bühne zu stehen? "
+    },
+    {
+      "id": "e384e1ff647c",
+      "title": "Queer Choir Luxembourg",
+      "start": "2027-02-11T19:00",
+      "end": "2027-02-11T20:30",
+      "venue": "Rainbow Center - Zentrum fir queer Kultur",
+      "url": "https://www.echo.lu/fr/experiences/queer-choir-luxembourg-Iaql2w",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Probe 🌈🎤 Feiert die Vielfalt und werdet Teil des Queer Choir Luxembourg! Du singst gerne und/oder spielst ein Instrument und möchtest dabei helfen, den Queer Choir in Luxemburg wieder zum Leben zu erwecken? Du träumst davon, auf der Bühne zu stehen? "
+    },
+    {
+      "id": "b21f3632618b",
+      "title": "Queer Choir Luxembourg",
+      "start": "2027-02-18T19:00",
+      "end": "2027-02-18T20:30",
+      "venue": "Rainbow Center - Zentrum fir queer Kultur",
+      "url": "https://www.echo.lu/fr/experiences/queer-choir-luxembourg-Iaql2w",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Probe 🌈🎤 Feiert die Vielfalt und werdet Teil des Queer Choir Luxembourg! Du singst gerne und/oder spielst ein Instrument und möchtest dabei helfen, den Queer Choir in Luxemburg wieder zum Leben zu erwecken? Du träumst davon, auf der Bühne zu stehen? "
+    },
+    {
+      "id": "c823245ae136",
+      "title": "Queer Choir Luxembourg",
+      "start": "2027-02-25T19:00",
+      "end": "2027-02-25T20:30",
+      "venue": "Rainbow Center - Zentrum fir queer Kultur",
+      "url": "https://www.echo.lu/fr/experiences/queer-choir-luxembourg-Iaql2w",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Probe 🌈🎤 Feiert die Vielfalt und werdet Teil des Queer Choir Luxembourg! Du singst gerne und/oder spielst ein Instrument und möchtest dabei helfen, den Queer Choir in Luxemburg wieder zum Leben zu erwecken? Du träumst davon, auf der Bühne zu stehen? "
+    },
+    {
+      "id": "029974c38070",
+      "title": "MASTODON",
+      "start": "2027-03-25T20:00",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/mastodon-R_rFtM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "[TEMPLE OF METAL] Venue: Rockhal Club Configuration: Standing Promoter: Rockhal Doors: 19:30 About GRAMMY® Award-winning band Mastodon have steadily evolved into one of the most influential, inimitable, andiconic rock bands of the modern era. Since e"
+    },
+    {
+      "id": "ebd582cec3bf",
+      "title": "Nature & More - Ein Tag in der Natur im Ellergronn",
+      "start": "2027-05-23T10:00",
+      "end": "2027-05-23T18:00",
+      "venue": "Centre nature et forêt Ellergronn",
+      "url": "https://www.echo.lu/fr/experiences/nature-more-a-day-in-nature-xEB_X3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Ein Tag für die ganze Familie, von der Natur umgeben mit Unterhaltung, Workshops, Kunsthandwerk, Tieren und Lebensmitteln."
+    },
+    {
       "id": "716e5850b672",
       "title": "TASTElek - Marché de l'alimentation locale",
       "start": "2027-10-08T11:00",
@@ -20,6 +230,36 @@
       "url": "https://www.echo.lu/fr/experiences/tastelek-marche-des-produits-alimentaires-locaux-eX7nkA",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Ein Markt rund um lokale Erzeuger, kurze Lieferketten sowie das Wissen und Können unserer Region. Eine Initiative der Cittaslow-Gemeinde Clerf und des Naturparks Our. Freitag, 8. Oktober – Entdeckungstag für Schulklassen & öffentlicher Verkostungsabe"
+    },
+    {
+      "id": "7d69b9b700c3",
+      "title": "DREAM THEATER",
+      "start": "2027-10-10T18:30",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/dream-theater-w0_f6O",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "[TEMPLE OF METAL] Venue: Rockhal Main Hall Configuration: Standing Promoter: Rockhal Doors: 18:30 About GRAMMY®-winning progressive music titans Dream Theater are heading back to Europe in late 2027 for a brand new run of headline shows. Following th"
+    },
+    {
+      "id": "9812f1d5e909",
+      "title": "PLEYMO",
+      "start": "2027-12-01T20:30",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/pleymo-GqTjkZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "[TEMPLE OF METAL] Venue: Rockhal Club Configuration: Standing Promoter: Rockhal Doors: 20:00 About Pleymo est un groupe français de nu metal formé en 1997, connu pour son énergie brute et ses influences mêlant rock, métal et hip-hop. 250 000 albums v"
+    },
+    {
+      "id": "00ca3a16b304",
+      "title": "CALEMA",
+      "start": "2028-03-18T20:00",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/calema-9PK5wX",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Venue: Rockhal Main Hall Configuration: Standing Promoter: Rockhal Doors: 19:00 CALEMA: 21:00 About After a sold-out show on November 14, 2026, Calema are returning on March 18, 2028, for another night of music and emotion. Born in São Tomé and Prínc"
     }
   ]
 }
