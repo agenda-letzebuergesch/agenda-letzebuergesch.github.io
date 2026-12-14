@@ -953,6 +953,20 @@
     "reason": "lb déclaré + mention explicite dans le texte"
   },
   {
+    "id": "93bd98fd2f46",
+    "title": "Zessinger Büchermarkt",
+    "start": "2027-01-24T10:00",
+    "end": "2027-01-24T16:00",
+    "venue": "Centre Culturel Cessange",
+    "address": "rue St. Joseph 1, L-1838 LUXEMBOURG",
+    "description": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt.",
+    "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "b48cc39c7624",
     "title": "Märerchersdag",
     "start": "2027-01-24T10:00",
