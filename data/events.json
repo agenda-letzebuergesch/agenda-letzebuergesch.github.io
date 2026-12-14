@@ -1975,6 +1975,20 @@
     "reason": "texte en luxembourgeois (9 mots typiques)"
   },
   {
+    "id": "76b78a9d0fd9",
+    "title": "Nuit de la chouette",
+    "start": "2027-03-05T19:30",
+    "end": "2027-03-05T21:30",
+    "venue": "Centre nature et forêt Ellergronn",
+    "address": "Ellergronn 1, L-4114 Esch-sur-Alzette",
+    "description": "La nuit, nous partons à la recherche des chouettes dans la réserve naturelle et écoutons leurs cris. Distance de 3km (facile). Veuillez adapter les vêtements aux conditions météorologiques. En langue luxembourgeoise et française! Guide: Claude Heidt Inscription obligatoire jusqu'au 04.03.2027 : ellergronn@anf.etat.lu ou 247 56 516",
+    "url": "https://www.echo.lu/fr/experiences/nuit-de-la-chouette-Z8M7qr",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "8f9003b94ff8",
     "title": "YANNCHEN HOFFMANN & CARLO HARTMANN",
     "start": "2027-03-05T20:00",
@@ -2185,6 +2199,20 @@
     "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
+    "id": "d66b672d0da6",
+    "title": "Une balade à travers le Lannebierg",
+    "start": "2027-03-14T10:00",
+    "end": "2027-03-14T13:00",
+    "venue": "Parking Musée des Mines Rumelange",
+    "address": "Rue de la Bruyere 26, L-3714 RUMELANGE",
+    "description": "Rejoignez-nous pour une balade d'environ 3 heures sur le Lannebierg. Comment extrayait-on le minerai de fer à ciel ouvert ? Comment vivaient et travaillaient les habitants de Rumelange ? Venez découvrir le Lannebierg et Steebierg, en laissant vous guider par un vrai habitant de la région qui saura vous raconter des histoires et anecdotes fascinantes. Distance : 5,5 km (difficulté modérée). En langue luxembourgeoise ! Guide: Alex Thill Inscription jusqu'au 12.03.2027 : ellergronn@anf.etat.lu ou 247 56 516",
+    "url": "https://www.echo.lu/fr/experiences/une-balade-a-travers-le-lannebierg-4Op7sW",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "8540f3ed82ca",
     "title": "Visites guidées de l'exposition \"La vie secrète du Naturmusée\"",
     "start": "2027-03-14T16:00",
@@ -2267,6 +2295,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "lb déclaré + mention explicite dans le texte"
+  },
+  {
+    "id": "104f1d94bc9a",
+    "title": "L’homme qui plantait des arbres",
+    "start": "2027-03-20T14:30",
+    "end": "2027-03-20T16:30",
+    "venue": "Centre nature et forêt Ellergronn",
+    "address": "Ellergronn 1, L-4114 Esch-sur-Alzette",
+    "description": "L’Homme qui plantait des arbres – une adaptation libre, inspirée du récit de Jean Giono. Un conte simple, sincère et d’une grande pertinence. Au fil d’une promenade en forêt, nous découvrirons – en plusieurs étapes – l’histoire d’Elzéard Bouffier, un humaniste et écologiste. L’expérience est enrichie par une musique d’ambiance composée par Nicolas Billaux. Distance : 3 km. En langue luxembourgeoise ! Guide: Muriel Nossem Inscription obligatoire jusqu'au 19.03.2027 : ellergronn@anf.etat.lu ou 247 56 516",
+    "url": "https://www.echo.lu/fr/experiences/l-homme-qui-plantait-des-arbres-IY-Nwe",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "cd21fe13aa8e",
@@ -2983,6 +3025,20 @@
     "reason": "texte en luxembourgeois (11 mots typiques)"
   },
   {
+    "id": "26e971730650",
+    "title": "Speech Dating",
+    "start": "2027-06-15T19:00",
+    "end": "2027-06-15T21:00",
+    "venue": "Centre culturel Wasserbillig",
+    "address": "Grand Rue /, 6630 Wasserbillig",
+    "description": "Kommen Sie eine Sprache Ihrer Wahl, in lockerer Atmosphäre, auffrischen oder verbessern und lernen Sie gleichzeitig neue Leute kennen. Alle Nationalitäten sind willkommen! Sprachrunden auf: FR / DE / LU / EN /….",
+    "url": "https://www.echo.lu/fr/experiences/speech-dating-XcJdrE",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "6897c5516c17",
     "title": "Fête de la Musique",
     "start": "2027-06-18T00:00",
@@ -3082,6 +3138,20 @@
     "reason": "texte en luxembourgeois (4 mots typiques)"
   },
   {
+    "id": "721528587418",
+    "title": "Speech Dating",
+    "start": "2027-09-21T19:00",
+    "end": "2027-09-21T21:00",
+    "venue": "Centre culturel Wasserbillig",
+    "address": "Grand Rue /, 6630 Wasserbillig",
+    "description": "Kommen Sie eine Sprache Ihrer Wahl, in lockerer Atmosphäre, auffrischen oder verbessern und lernen Sie gleichzeitig neue Leute kennen. Alle Nationalitäten sind willkommen! Sprachrunden auf: FR / DE / LU / EN /….",
+    "url": "https://www.echo.lu/fr/experiences/speech-dating-XcJdrE",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "7a60f53224c5",
     "title": "Una Serata Italiana",
     "start": "2027-10-09T20:00",
@@ -3136,5 +3206,19 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "22a58ff3a97d",
+    "title": "Speech Dating",
+    "start": "2027-11-23T19:00",
+    "end": "2027-11-23T21:00",
+    "venue": "Centre culturel Wasserbillig",
+    "address": "Grand Rue /, 6630 Wasserbillig",
+    "description": "Kommen Sie eine Sprache Ihrer Wahl, in lockerer Atmosphäre, auffrischen oder verbessern und lernen Sie gleichzeitig neue Leute kennen. Alle Nationalitäten sind willkommen! Sprachrunden auf: FR / DE / LU / EN /….",
+    "url": "https://www.echo.lu/fr/experiences/speech-dating-XcJdrE",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   }
 ]

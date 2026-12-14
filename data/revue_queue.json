@@ -2,76 +2,6 @@
   "verifier": [],
   "sauver": [
     {
-      "id": "76b78a9d0fd9",
-      "title": "Nuit de la chouette",
-      "start": "2027-03-05T19:30",
-      "end": "2027-03-05T21:30",
-      "venue": "Centre nature et forêt Ellergronn",
-      "url": "https://www.echo.lu/fr/experiences/nuit-de-la-chouette-Z8M7qr",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "La nuit, nous partons à la recherche des chouettes dans la réserve naturelle et écoutons leurs cris. Distance de 3km (facile). Veuillez adapter les vêtements aux conditions météorologiques. En langue luxembourgeoise et française! Guide: Claude Heidt "
-    },
-    {
-      "id": "cbd4ddb04f4a",
-      "title": "GROUSSBOTZ - Jährliche Frühlings-Säuberungsaktion",
-      "start": "2027-03-13T09:00",
-      "end": "2027-03-13T13:00",
-      "venue": "Commune de Clervaux - tous les villages",
-      "url": "https://www.echo.lu/fr/experiences/groussbotz-annual-spring-clean-up-XToIEt",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Eine Geste der Solidarität zur Erhaltung unserer Umwelt! Die Umweltkommission der Gemeinde Clerf lädt Sie ALLE ein, Jung und Alt, sich der Herausforderung des Frühjahrsputzes unserer Dörfer zu stellen, am Samstag, den 13. März 2027. Treffpunkt ist in"
-    },
-    {
-      "id": "d66b672d0da6",
-      "title": "Une balade à travers le Lannebierg",
-      "start": "2027-03-14T10:00",
-      "end": "2027-03-14T13:00",
-      "venue": "Parking Musée des Mines Rumelange",
-      "url": "https://www.echo.lu/fr/experiences/une-balade-a-travers-le-lannebierg-4Op7sW",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Rejoignez-nous pour une balade d'environ 3 heures sur le Lannebierg. Comment extrayait-on le minerai de fer à ciel ouvert ? Comment vivaient et travaillaient les habitants de Rumelange ? Venez découvrir le Lannebierg et Steebierg, en laissant vous gu"
-    },
-    {
-      "id": "104f1d94bc9a",
-      "title": "L’homme qui plantait des arbres",
-      "start": "2027-03-20T14:30",
-      "end": "2027-03-20T16:30",
-      "venue": "Centre nature et forêt Ellergronn",
-      "url": "https://www.echo.lu/fr/experiences/l-homme-qui-plantait-des-arbres-IY-Nwe",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "L’Homme qui plantait des arbres – une adaptation libre, inspirée du récit de Jean Giono. Un conte simple, sincère et d’une grande pertinence. Au fil d’une promenade en forêt, nous découvrirons – en plusieurs étapes – l’histoire d’Elzéard Bouffier, un"
-    },
-    {
-      "id": "2ecdd9ef0b74",
-      "title": "Seniorenfeier",
-      "start": "2027-03-21T11:30",
-      "end": "2027-03-21T16:00",
-      "venue": "Hall Polyvalent Clervaux",
-      "url": "https://www.echo.lu/fr/experiences/senior-citizens-party-8owVy2",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Der Frühling erwacht, und wir laden Sie herzlich zum traditionellen Seniorenfest ein, bei dem wir gemeinsam in frühlingshafter Atmosphäre angenehme Stunden verbringen möchten. Dieses Fest richtet sich an alle Einwohner der Gemeinde Clerf, die mindest"
-    },
-    {
-      "id": "e0591eee36f7",
-      "title": "Öffentliche Feier zum Nationalfeiertag",
-      "start": "2027-06-22T20:00",
-      "end": "2027-06-22T23:45",
-      "venue": "Place de marché Clervaux",
-      "url": "https://www.echo.lu/fr/experiences/public-celebration-of-national-day-KEXcUo",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Am 22. Juni, dem Vorabend des luxemburgischen Nationalfeiertags, findet im Zentrum von Clervaux das traditionelle Volksfest statt. Nach dem Te Deum in der Kirche von Clerf führt ein Fackelzug die Teilnehmer zum großen Volksfest auf dem Marktplatz: of"
-    },
-    {
-      "id": "19d11c43fc01",
-      "title": "Fest der Nationen in Clerf",
-      "start": "2027-07-04T11:00",
-      "end": "2027-07-04T17:00",
-      "venue": "Château de Clervaux",
-      "url": "https://www.echo.lu/fr/experiences/festival-of-nations-in-clervaux-ZhuBc_",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Der Ausschuss für interkulturelles Zusammenleben der Gemeinde Clerf organisiert ein interkulturelles Fest – eine fröhliche Veranstaltung im Zeichen der Vielfalt, des Dialogs und der Geselligkeit. An diesem Tag stehen Kulturen, Musik, Tänze und Geschm"
-    },
-    {
       "id": "716e5850b672",
       "title": "TASTElek - Marché de l'alimentation locale",
       "start": "2027-10-08T11:00",
@@ -90,36 +20,6 @@
       "url": "https://www.echo.lu/fr/experiences/tastelek-marche-des-produits-alimentaires-locaux-eX7nkA",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Ein Markt rund um lokale Erzeuger, kurze Lieferketten sowie das Wissen und Können unserer Region. Eine Initiative der Cittaslow-Gemeinde Clerf und des Naturparks Our. Freitag, 8. Oktober – Entdeckungstag für Schulklassen & öffentlicher Verkostungsabe"
-    },
-    {
-      "id": "26e971730650",
-      "title": "Speech Dating",
-      "start": "2027-06-15T19:00",
-      "end": "2027-06-15T21:00",
-      "venue": "Centre culturel Wasserbillig",
-      "url": "https://www.echo.lu/fr/experiences/speech-dating-XcJdrE",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Kommen Sie eine Sprache Ihrer Wahl, in lockerer Atmosphäre, auffrischen oder verbessern und lernen Sie gleichzeitig neue Leute kennen. Alle Nationalitäten sind willkommen! Sprachrunden auf: FR / DE / LU / EN /…."
-    },
-    {
-      "id": "721528587418",
-      "title": "Speech Dating",
-      "start": "2027-09-21T19:00",
-      "end": "2027-09-21T21:00",
-      "venue": "Centre culturel Wasserbillig",
-      "url": "https://www.echo.lu/fr/experiences/speech-dating-XcJdrE",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Kommen Sie eine Sprache Ihrer Wahl, in lockerer Atmosphäre, auffrischen oder verbessern und lernen Sie gleichzeitig neue Leute kennen. Alle Nationalitäten sind willkommen! Sprachrunden auf: FR / DE / LU / EN /…."
-    },
-    {
-      "id": "22a58ff3a97d",
-      "title": "Speech Dating",
-      "start": "2027-11-23T19:00",
-      "end": "2027-11-23T21:00",
-      "venue": "Centre culturel Wasserbillig",
-      "url": "https://www.echo.lu/fr/experiences/speech-dating-XcJdrE",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Kommen Sie eine Sprache Ihrer Wahl, in lockerer Atmosphäre, auffrischen oder verbessern und lernen Sie gleichzeitig neue Leute kennen. Alle Nationalitäten sind willkommen! Sprachrunden auf: FR / DE / LU / EN /…."
     }
   ]
 }
