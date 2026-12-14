@@ -686,6 +686,34 @@
     "reason": "rattrapé manuellement"
   },
   {
+    "id": "46e63717ed15",
+    "title": "Zessinger Büchermarkt",
+    "start": "2027-01-16T14:00",
+    "end": "2027-01-16T18:00",
+    "venue": "Centre Culturel Cessange",
+    "address": "rue St. Joseph 1, L-1838 LUXEMBOURG",
+    "description": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt.",
+    "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "36169fdc2af5",
+    "title": "Nordic-Walking au Giele Botter",
+    "start": "2027-01-16T14:30",
+    "end": "2027-01-16T16:30",
+    "venue": "Beim Restaurant « Bei der Giedel » am Fond-de-Gras",
+    "address": "Fond-de-Gras 4, L-4576 Esch-sur-Alzette",
+    "description": "Randonnée de marche / marche nordique le long de la réserve naturelle Prenzebierg/Giele Botter. Ce parcours d’environ 9 km traverse de nombreuses prairies sèches, passe devant une ancienne galerie minière et une villa romaine antique, et s’enfonce dans les paysages paradisiaques de la réserve naturelle. Il s’agit avant tout d’une randonnée sportive. Pensez à vous habiller en fonction des conditions météorologiques. En langue luxembourgeoise ! Guide: Carmen Jakoby Inscription obligatoire jusqu'au 15.01.2027 : ellergronn@anf.etat.lu ou 247 56 516",
+    "url": "https://www.echo.lu/fr/experiences/nordic-walking-au-giele-botter-rO6yp0",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "e6c625abaeb1",
     "title": "Trommelworkshop & Jamsession",
     "start": "2027-01-16T15:00",
@@ -754,6 +782,34 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (4 mots typiques)"
+  },
+  {
+    "id": "be128e7b0ccc",
+    "title": "Zessinger Büchermarkt",
+    "start": "2027-01-17T10:00",
+    "end": "2027-01-17T17:00",
+    "venue": "Centre Culturel Cessange",
+    "address": "rue St. Joseph 1, L-1838 LUXEMBOURG",
+    "description": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt.",
+    "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "b70067420fc1",
+    "title": "D'Grüffelo Grousi",
+    "start": "2027-01-17T10:30",
+    "end": "2027-01-17T11:15",
+    "venue": "Centre Culturel Cessange",
+    "address": "rue St. Joseph 1, L-1838 LUXEMBOURG",
+    "description": "Martine Schoellen stellt uns das neueste Familienmitglied des Grüffelos vor. Julia Donaldson und Axel Scheffler haben nach 26 Jahren ein neues Familienmitglied des Grüffelo geschaffen. Martine Schoellen, die auch diese Geschichte ins Luxemburgische übertragen hat, wird uns die Grüffelo Oma vorstellen.",
+    "url": "https://www.echo.lu/fr/experiences/d-gruffelo-grousi--R2Jao",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "75ac2c05bb9a",
@@ -826,6 +882,20 @@
     "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
+    "id": "f91a51277225",
+    "title": "Dat ass eeben esou....",
+    "start": "2027-01-22T18:30",
+    "end": "2027-01-22T19:30",
+    "venue": "Centre Culturel Cessange",
+    "address": "rue St. Joseph 1, L-1838 LUXEMBOURG",
+    "description": "Eng Liesung mam Josiane Kartheiser Im Rahmen des Zessinger Büchermarktes liest Josiane Kartheiser kurze Ausschnitte aus ihren Texten, in denen sie die Wiedersprüche und Irrationalitäten des ganz normalen Lebens aufdeckt. Um eine Anmeldung wird gebeten: bichermaart@cessange.lu",
+    "url": "https://www.echo.lu/fr/experiences/dat-ass-eeben-esou-kf-vr7",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "95388231008c",
     "title": "MiKonnect",
     "start": "2027-01-22T19:00",
@@ -868,6 +938,20 @@
     "reason": "texte en luxembourgeois (15 mots typiques)"
   },
   {
+    "id": "8d49fd0f4c8b",
+    "title": "Zessinger Büchermarkt",
+    "start": "2027-01-22T20:00",
+    "end": "2027-01-22T21:30",
+    "venue": "Centre Culturel Cessange",
+    "address": "rue St. Joseph 1, L-1838 LUXEMBOURG",
+    "description": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt.",
+    "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "bb5a629db062",
     "title": "Liesung mat der Autorin vum „De Bobby huet Angscht“",
     "start": "2027-01-23T10:00",
@@ -894,6 +978,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "4f21107534f7",
+    "title": "Zessinger Büchermarkt",
+    "start": "2027-01-23T14:00",
+    "end": "2027-01-23T18:00",
+    "venue": "Centre Culturel Cessange",
+    "address": "rue St. Joseph 1, L-1838 LUXEMBOURG",
+    "description": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt.",
+    "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "f61bf71a0ac2",
@@ -1765,6 +1863,20 @@
     "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
+    "id": "7550c8f2e6bc",
+    "title": "Une balade à travers le Giele Botter",
+    "start": "2027-02-28T10:00",
+    "end": "2027-02-28T13:00",
+    "venue": "Parking Cimetière Pétange",
+    "address": "rue Prinzenberg 1, L-4773 PETANGE",
+    "description": "Rejoignez-nous pour une agréable balade de 3 heures à travers le Giele Botter. Comment travaillait-on ici autrefois et où extrayait-on le minerai ? Laissez-vous guider par un vrai habitant de la région, à travers cette magnifique réserve naturelle et écoutez des histoires passionnantes et de superbes anecdotes tout au long du parcours. Distance : 4,8 km (parcours difficile). En langue luxembourgeoise ! Guide: Alex Thill Inscription obligatoire jusqu'au 26.02.2027 : ellergronn@anf.etat.lu ou 247 56 516",
+    "url": "https://www.echo.lu/fr/experiences/une-balade-a-travers-le-giele-botter-dTCytJ",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "efa6bc8b7303",
     "title": "Brode ton icône",
     "start": "2027-02-28T14:30",
@@ -2099,6 +2211,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "d6af25a892d8",
+    "title": "Speech Dating",
+    "start": "2027-03-16T19:00",
+    "end": "2027-03-16T21:00",
+    "venue": "Centre culturel Wasserbillig",
+    "address": "Grand Rue /, 6630 Wasserbillig",
+    "description": "Kommen Sie eine Sprache Ihrer Wahl, in lockerer Atmosphäre, auffrischen oder verbessern und lernen Sie gleichzeitig neue Leute kennen. Alle Nationalitäten sind willkommen! Sprachrunden auf: FR / DE / LU / EN /….",
+    "url": "https://www.echo.lu/fr/experiences/speech-dating-XcJdrE",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "4f9d169e61e8",
