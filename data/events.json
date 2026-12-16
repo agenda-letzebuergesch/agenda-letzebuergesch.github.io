@@ -686,6 +686,20 @@
     "reason": "rattrapé manuellement"
   },
   {
+    "id": "400c224225d5",
+    "title": "Wassergymnastik",
+    "start": "2027-01-15T18:00",
+    "end": "2027-01-15T19:00",
+    "venue": "Buvette Op der Schwämm Ëlwen",
+    "address": "rue Milbich 32, L-9905 TROISVIERGES",
+    "description": "10 Einheiten Wassergymnastik ist ein sanft es, gelenkschonendes Training. Es stärkt das Herz-Kreislaufsystem, fördert die Kondition, erhöht die Muskelkraft und ist zugleich eine Entspannung für Körper und Seele. Auch Nichtschwimmer können an der Wassergymnastik teilnehmen, da die Übungen im Nicht-Schwimmer-Bereich stattfinden. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/aquagym-ql0yYl",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "1f1db5c328ba",
     "title": "MiKonnect",
     "start": "2027-01-15T19:00",
@@ -910,6 +924,20 @@
     "reason": "texte en luxembourgeois (4 mots typiques)"
   },
   {
+    "id": "fbbdc4f4c68a",
+    "title": "Fotobuch am Computer erstellen",
+    "start": "2027-01-18T09:00",
+    "end": "2027-01-18T12:00",
+    "venue": "Club Haus op der Heed",
+    "address": "Kaesfurterstrooss 2, L-9755 Hupperdange",
+    "description": "Der Kursleiter zeigt Ihnen Schritt für Schritt wie Sie später zuhause ein Fotobuch entwerfen und dieses dann bei CEWE bestellen können. Mit dem Fotobuch-Anbieter CEWE, der bekannt ist für seine hervorragende Qualität, werden die digitalen Bilder einfach am Computer in das Fotobuch eingefügt. Hier können Sie das Layout der Seiten gestalten, die Fotos bearbeiten wie z.B. vergrößern, drehen, Dekoelemente einfügen und vieles mehr. Natürlich kann man noch nach Belieben einen Text hinzufügen. Dabei sind Ihrer Fantasie fast keine Grenzen gesetzt. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/creez-votre-album-photo-avec-cewe-RQgM7p",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "b693b099d82e",
     "title": "Yoga & Art: A Unique Experience",
     "start": "2027-01-18T17:30",
@@ -950,6 +978,48 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
+    "id": "7b2fc1548178",
+    "title": "Endlich Gitarre spielen",
+    "start": "2027-01-19T18:30",
+    "end": "2027-01-19T19:30",
+    "venue": "Salle des fêtes Bastendorf",
+    "address": "Haaptstrooss 6, L-9350 BASTENDORF",
+    "description": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die wichtigsten Grundlagen, um schon bald deine ersten Songs spielen zu können. Kursinhalte: • Die wichtigsten Akkorde – Aufbau, Grifftechnik und Anwendung • Rhythmus verstehen, lesen und in Strumming-Patterns umsetzen • Gängige Akkordfolgen bekannter Songs • Kleine Gruppe mit maximal 6 Teilnehmenden für eine individuelle Betreuung • Lehrmaterial inklusive Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "77c74a90443c",
+    "title": "Klassisches Yoga",
+    "start": "2027-01-19T19:00",
+    "end": "2027-01-19T20:00",
+    "venue": "Judo-Saal Wincrange",
+    "address": "Haaptstrooss 27, L-9780",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "d469db4c94ae",
+    "title": "Klassisches Yoga in Putscheid",
+    "start": "2027-01-21T19:00",
+    "end": "2027-01-21T20:00",
+    "venue": "Centre Culturel Putscheid",
+    "address": "Neit Wunnen 1, 9462",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "f91a51277225",
