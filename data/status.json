@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-15T12:43:50+00:00",
+  "updated": "2026-12-16T00:28:32+00:00",
   "sources": [
     {
       "name": "Visit Luxembourg (ECHO)",
       "ok": true,
-      "found": 1672,
+      "found": 1668,
       "kept": 2,
       "error": ""
     },
@@ -12,14 +12,14 @@
       "name": "Ville de Dudelange",
       "ok": true,
       "found": 50,
-      "kept": 2,
+      "kept": 3,
       "error": ""
     },
     {
       "name": "ECHO API (officielle)",
       "ok": true,
-      "found": 3806,
-      "kept": 266,
+      "found": 3853,
+      "kept": 267,
       "error": ""
     }
   ]

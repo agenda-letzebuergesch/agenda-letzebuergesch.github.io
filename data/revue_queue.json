@@ -2,6 +2,16 @@
   "verifier": [],
   "sauver": [
     {
+      "id": "281267c37edc",
+      "title": "Jährliche Generalversammlung",
+      "start": "2026-12-16T19:00",
+      "end": "2026-12-16T21:00",
+      "venue": "Rainbow Center - Zentrum fir queer Kultur",
+      "url": "https://www.echo.lu/fr/experiences/annual-general-meeting-2026-VQq_YP",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "des Vereins Rosa Lëtzebuerg asbl Die Generalversammlung trifft sich einmal im Jahr, um die Aktivitäten zu bilanzieren, die Konten zu präsentieren und die Projekte für das kommende Jahr zu besprechen. Sie ermöglicht auch die Erneuerung eines Teils des"
+    },
+    {
       "id": "6f5830b5726f",
       "title": "Christmas Karaoke",
       "start": "2026-12-17T19:30",
@@ -10,6 +20,16 @@
       "url": "https://www.echo.lu/fr/experiences/christmas-karaoke-1beHNl",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "vom Queer Choir Luxembourg Der Queer Choir Luxembourg lädt euch ein, die Weihnachtszeit musikalisch zu feiern – beim Christmas Karaoke ! 🎄✨ An diesem Abend wird die reguläre Chorprobe kurzerhand in einen Karaoke-Abend verwandelt, zu dem alle herzlich"
+    },
+    {
+      "id": "076d87912856",
+      "title": "CONCERT DES LAURÉATS AVEC L'ESTRO ARMONICO",
+      "start": "2026-12-20T19:00",
+      "end": "2026-12-20T21:00",
+      "venue": "Centre culturel CELO Hesperange",
+      "url": "https://www.echo.lu/fr/experiences/concert-des-laureats-avec-l-estro-armonico-3V959i",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "DIMANCHE 20 DÉCEMBRE À 19H00 CELO Hesperange Ce concert des lauréats mettra en valeur jeunes musiciens talentueux du Conservatoire de la Ville de Luxembourg qui se produiront en solistes, accompagnés par l’orchestre Estro Armonico. Renseignements et "
     },
     {
       "id": "f40f0467aa3d",
@@ -92,6 +112,96 @@
       "snippet": "🎉 Großes Hüpfburgen-Event für Kinder! 🎉 Freut euch auf viele tolle Hüpfburgen für Kinder jeden Alters! 🤩 Für Essen und Getränke ist bestens gesorgt. 🍔🥤 🚫 Das Mitbringen von eigenem Picknick ist nicht erlaubt. 👨‍👩‍👧 Kinder dürfen nur in Begleitung und"
     },
     {
+      "id": "f35754fb395c",
+      "title": "Kreativer Winterspaß für die ganze Familie !",
+      "start": "2026-12-23T14:00",
+      "end": "2026-12-23T16:30",
+      "venue": "Musée de l'Ardoise Haut-Martelange",
+      "url": "https://www.echo.lu/fr/experiences/a-cosy-winter-afternoon-SRFcFq",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Schiefer einmal anders – Ein Nachmittag voller Entdeckungen, Kreativität und Genuss Lust auf eine kleine Auszeit vom Alltag und einen gemütlichen Nachmittag mit der ganzen Familie? Das Schiefermusée in Haut-Martelange lädt euch in den Winterferien zu"
+    },
+    {
+      "id": "f272c7ce95b0",
+      "title": "Kreativer Winterspaß für die ganze Familie !",
+      "start": "2026-12-29T14:00",
+      "end": "2026-12-29T16:30",
+      "venue": "Musée de l'Ardoise Haut-Martelange",
+      "url": "https://www.echo.lu/fr/experiences/a-cosy-winter-afternoon-SRFcFq",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Schiefer einmal anders – Ein Nachmittag voller Entdeckungen, Kreativität und Genuss Lust auf eine kleine Auszeit vom Alltag und einen gemütlichen Nachmittag mit der ganzen Familie? Das Schiefermusée in Haut-Martelange lädt euch in den Winterferien zu"
+    },
+    {
+      "id": "76811ba1ab27",
+      "title": "Kreativer Winterspaß für die ganze Familie !",
+      "start": "2027-01-02T14:00",
+      "end": "2027-01-02T16:30",
+      "venue": "Musée de l'Ardoise Haut-Martelange",
+      "url": "https://www.echo.lu/fr/experiences/a-cosy-winter-afternoon-SRFcFq",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Schiefer einmal anders – Ein Nachmittag voller Entdeckungen, Kreativität und Genuss Lust auf eine kleine Auszeit vom Alltag und einen gemütlichen Nachmittag mit der ganzen Familie? Das Schiefermusée in Haut-Martelange lädt euch in den Winterferien zu"
+    },
+    {
+      "id": "aac1c1911f2b",
+      "title": "Funktionelles Training",
+      "start": "2027-01-11T20:00",
+      "end": "2027-01-11T21:00",
+      "venue": "Hall sportif Wilwerwiltz",
+      "url": "https://www.echo.lu/fr/experiences/entrainement-fonctionnel-RWQGZG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Gleichgewichtsübungen und Muskelaufbau zur Vorbeugung von Verletzungen. Funktionelles Training ist eine Trainingsmethode, die darauf abzielt, die Funktionalität und Leistungsfähigkeit des Körpers im Alltag und in sportlichen Aktivitäten zu verbessern"
+    },
+    {
+      "id": "ed75310af9d1",
+      "title": "Klassisches Yoga (Dienstag)",
+      "start": "2027-01-12T09:30",
+      "end": "2027-01-12T11:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-6fRm_3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "c011dfd201d3",
+      "title": "Luxemburgischkurs A1.1.",
+      "start": "2027-01-12T18:00",
+      "end": "2027-01-12T20:00",
+      "venue": "Administration communale Troisvierges",
+      "url": "https://www.echo.lu/fr/experiences/cours-de-luxembourgeois-a1-debutants--BdTQP",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Séances dans vos activités quotidiennes. Compétences visées : L’élève peut comprendre et utiliser des expressions familières et quotidiennes ainsi que des énoncés très simples qui visent à satisfaire des besoins concrets. Il peut se présenter ou p"
+    },
+    {
+      "id": "d1dd89fa5726",
+      "title": "Klassisches Yoga (Donnerstag)",
+      "start": "2027-01-14T09:30",
+      "end": "2027-01-14T11:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-KwJqXV",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "400c224225d5",
+      "title": "Wassergymnastik",
+      "start": "2027-01-15T18:00",
+      "end": "2027-01-15T19:00",
+      "venue": "Buvette Op der Schwämm Ëlwen",
+      "url": "https://www.echo.lu/fr/experiences/aquagym-ql0yYl",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Wassergymnastik ist ein sanft es, gelenkschonendes Training. Es stärkt das Herz-Kreislaufsystem, fördert die Kondition, erhöht die Muskelkraft und ist zugleich eine Entspannung für Körper und Seele. Auch Nichtschwimmer können an der Wass"
+    },
+    {
+      "id": "8462c56572c8",
+      "title": "TORTÜ",
+      "start": "2027-01-22T20:00",
+      "end": "2027-01-22T23:00",
+      "venue": "Ancien Cinéma Vianden",
+      "url": "https://www.echo.lu/fr/experiences/tortu-dfzqVt",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "LIVE CONCERT Tortü , Marie Weis (Gesang, Klavier, Bariton-Ukulele) und Pascal Burbach (Schlagzeug, Glockenspiel), spielen akustische und ehrliche Musik. Durch Ritterkämpfe, in denen es um schwere Entscheidungen geht, demütig geschriebene Briefe an da"
+    },
+    {
       "id": "99b9a8d89e4d",
       "title": "Schoulfoire vun de Lycéeën aus der Nordstad",
       "start": "2027-01-23T09:00",
@@ -102,6 +212,56 @@
       "snippet": "Foire des lycées de la Nordstad pour les élèves du cycle 4 Destinée aux élèves du cycle 4 et à leurs parents, la Foire des lycées de la Nordstad offre la possibilité de découvrir les établissements scolaires de la région, d’échanger avec leurs équipe"
     },
     {
+      "id": "3564519f9459",
+      "title": "GALA-KONZERT 2027",
+      "start": "2027-01-23T20:00",
+      "end": "",
+      "venue": "Centre Culturel Heinerscheid",
+      "url": "https://www.echo.lu/fr/experiences/gala-conzert-2027-t5G_vP",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Es ist unser Jährliches Gala-Konzert 2027. Eine musikalische Reise durch verschiedene Eben. Mit verschieden spektakulärischen Sout, schon etwas speciles. Für Essen und Trinken ist auch gesorgt und eine schone Tombola ist auch da.."
+    },
+    {
+      "id": "fbbdc4f4c68a",
+      "title": "Fotobuch am Computer erstellen",
+      "start": "2027-01-18T09:00",
+      "end": "2027-01-18T12:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/creez-votre-album-photo-avec-cewe-RQgM7p",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der Kursleiter zeigt Ihnen Schritt für Schritt wie Sie später zuhause ein Fotobuch entwerfen und dieses dann bei CEWE bestellen können. Mit dem Fotobuch-Anbieter CEWE, der bekannt ist für seine hervorragende Qualität, werden die digitalen Bilder einf"
+    },
+    {
+      "id": "e7c4ab8856b9",
+      "title": "Fotobuch am Computer erstellen",
+      "start": "2027-01-25T09:00",
+      "end": "2027-01-25T12:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/creez-votre-album-photo-avec-cewe-RQgM7p",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der Kursleiter zeigt Ihnen Schritt für Schritt wie Sie später zuhause ein Fotobuch entwerfen und dieses dann bei CEWE bestellen können. Mit dem Fotobuch-Anbieter CEWE, der bekannt ist für seine hervorragende Qualität, werden die digitalen Bilder einf"
+    },
+    {
+      "id": "5a59cdc7c466",
+      "title": "Abstrakte, expressive Acrylmalerei",
+      "start": "2027-01-30T10:00",
+      "end": "2027-01-30T17:00",
+      "venue": "Festsall Merscheid",
+      "url": "https://www.echo.lu/fr/experiences/peinture-acrylique-abstraite-hXiZsY",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "\"Von der kreativen Unordnung zur gelungenen Komposition\" In diesem Workshop liegt der Fokus auf spontaner und intuitiver Malerei. Wir experimentieren mit verschiedenen Farben und Techniken, ohne vorher festgelegte Vorstellungen zu haben. Erst nach de"
+    },
+    {
+      "id": "6d17eddec267",
+      "title": "Besichtigung Moulin Dieschbourg und geführte Besichtigung Echternach",
+      "start": "2027-02-04T08:00",
+      "end": "2027-02-04T18:00",
+      "venue": "Moulin Dieschbourg",
+      "url": "https://www.echo.lu/fr/experiences/visite-moulin-dieschbourg-et-visite-guidee-echternach-classique-brPE0L",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Bei einer geführten Besichtigung der Moulin Dieschbourg in Echternach entdecken die Besucher die Geschichte der Mühle, ihre Funktionsweise und entdecken wie früher Getreide mithilfe der Wasserkraft gemahlen wurde. Sie erfahren Wissenswertes über die "
+    },
+    {
       "id": "887c325bf9dd",
       "title": "WINE CHEESE ENJOY",
       "start": "2027-02-04T19:00",
@@ -110,6 +270,36 @@
       "url": "https://www.echo.lu/fr/experiences/wine-cheese-enjoy-mureV4",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Weinerlebnisse an der Luxemburger Mosel Ein genussvoller Abend \"Wine Cheese Enjoy* auf dem Weingut Mathis Bastian – Luxemburgische Mosel Erleben Sie einen genussvollen Abend auf unserem Familienweingut! Freuen Sie sich auf ein Glas Luxemburger Créman"
+    },
+    {
+      "id": "15987adb4a38",
+      "title": "Einstieg in Instagram",
+      "start": "2027-02-16T09:30",
+      "end": "2027-02-16T12:00",
+      "venue": "Gemengesall Fouhren",
+      "url": "https://www.echo.lu/fr/experiences/instagram-A7bLIJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "verstehen, entdecken, ausprobieren Instagram ist längst mehr als nur eine Plattform für Fotos – es ist ein Ort zum Entdecken, Informieren und Kommunizieren. In diesem Workshop erhalten Sie einen Einblick in die Welt von Instagram: Wie funktioniert di"
+    },
+    {
+      "id": "4683d00fc11b",
+      "title": "Ungeduld vs. Geduld im Alter",
+      "start": "2027-02-20T10:00",
+      "end": "2027-02-20T17:00",
+      "venue": "Bibliothèque Tony Bourg",
+      "url": "https://www.echo.lu/fr/experiences/la-pleine-conscience-o_0C9B",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Was Achtsamkeit dabei bewirken kann Ein Tages-Workshop über das Verhältnis zur Zeit und die Kunst der Gelassenheit. Mit steigender Lebenserfahrung verändert sich unser Blick auf die Zeit: Sie wird kostbarer, während Prozesse im Alltag oder im eigenen"
+    },
+    {
+      "id": "f519b0e24069",
+      "title": "Workshop „Geoportail.lu“",
+      "start": "2027-02-25T19:00",
+      "end": "2027-02-25T21:00",
+      "venue": "Centre Communal Consthum",
+      "url": "https://www.echo.lu/fr/experiences/workshop-geoportail-lu-KxSy33",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die Internetseite Geoportail.lu ist eine offizielle Plattform für geographische Daten und Dienstleistungen. Hier finden Sie Informationen zu Kataster-Plänen, Topografie, Infrastruktur und zu vielen andere Daten. Auch Wanderwege, Radtouren und tourist"
     },
     {
       "id": "4faea5080f57",
@@ -192,6 +382,476 @@
       "snippet": "Probe 🌈🎤 Feiert die Vielfalt und werdet Teil des Queer Choir Luxembourg! Du singst gerne und/oder spielst ein Instrument und möchtest dabei helfen, den Queer Choir in Luxemburg wieder zum Leben zu erwecken? Du träumst davon, auf der Bühne zu stehen? "
     },
     {
+      "id": "cb6bcc0c8efa",
+      "title": "Aromatherapie",
+      "start": "2027-02-26T19:00",
+      "end": "2027-02-26T21:00",
+      "venue": "Centre Médical Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/aromatherapie-pz4DP8",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Boost your System with essential oils Mir genéissen ee Gesiichtsdampfbad, eng Gesiichtsmask, Übunge vir eis Hormoner a Schwong an a Balance ze bréngen …..., eng kleng Meditatioun a kucken einfach mol no eisem Wuelbefannen ! Hei gees du mat dengem eeg"
+    },
+    {
+      "id": "85983ffc3b5e",
+      "title": "Visitt vun der Hotelschoul zu Dikkrich",
+      "start": "2027-03-02T12:00",
+      "end": "2027-03-02T14:00",
+      "venue": "École d'Hôtellerie et de Tourisme du Luxembourg, Campus Diekirch",
+      "url": "https://www.echo.lu/fr/experiences/visite-de-l-ecole-hoteliere-de-diekirch-XncupI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Lassen Sie sich zum Mittagessen in der École d’Hôtellerie et de Tourisme du Luxembourg (EHTL) in Diekirch kulinarisch verwöhnen und erkunden Sie danach, was sich hinter den Türen des Hauses abspielt. Hier werden angehende Köche, Restaurantfachleute, "
+    },
+    {
+      "id": "8355b0e79943",
+      "title": "Keramikatelier für den Frühling",
+      "start": "2027-03-06T10:00",
+      "end": "2027-03-06T13:00",
+      "venue": "atelier mol-mol",
+      "url": "https://www.echo.lu/fr/experiences/atelier-de-ceramique-pour-noel-SsAWuJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "1. Datum: Unter fachlicher Anleitung modellieren Sie hier aus Ton Ihr persönliches Kunstwerk für den Frühling. Anschließend wird das Werk getrocknet und gebrannt. 2. Datum: Beim zweiten Termin verleihen Sie Ihrem gebrannten Keramikstück mit verschied"
+    },
+    {
+      "id": "debb7a739bf5",
+      "title": "Keramikatelier für den Frühling",
+      "start": "2027-03-20T10:00",
+      "end": "2027-03-20T13:00",
+      "venue": "atelier mol-mol",
+      "url": "https://www.echo.lu/fr/experiences/atelier-de-ceramique-pour-noel-SsAWuJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "1. Datum: Unter fachlicher Anleitung modellieren Sie hier aus Ton Ihr persönliches Kunstwerk für den Frühling. Anschließend wird das Werk getrocknet und gebrannt. 2. Datum: Beim zweiten Termin verleihen Sie Ihrem gebrannten Keramikstück mit verschied"
+    },
+    {
+      "id": "630baedadc01",
+      "title": "Gymnastik für Menschen ab 50",
+      "start": "2027-01-12T14:00",
+      "end": "2027-01-12T15:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/gymnastique-douce-50-Q2xea9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "12 Einheiten Die Gymnastikübungen trainieren Kraft, Beweglichkeit und Koordination. Mit Musik und in einer Gruppe Gleichgesinnter wird es Ihnen Spaß machen, sich fi t zu halten! Unter Anleitung der erfahrenen Trainerin Mariette de Dood, turnen die Te"
+    },
+    {
+      "id": "a24e999fed4e",
+      "title": "Gymnastik für Menschen ab 50",
+      "start": "2027-01-19T14:00",
+      "end": "2027-01-19T15:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/gymnastique-douce-50-Q2xea9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "12 Einheiten Die Gymnastikübungen trainieren Kraft, Beweglichkeit und Koordination. Mit Musik und in einer Gruppe Gleichgesinnter wird es Ihnen Spaß machen, sich fi t zu halten! Unter Anleitung der erfahrenen Trainerin Mariette de Dood, turnen die Te"
+    },
+    {
+      "id": "d8856ba979ac",
+      "title": "Gymnastik für Menschen ab 50",
+      "start": "2027-01-26T14:00",
+      "end": "2027-01-26T15:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/gymnastique-douce-50-Q2xea9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "12 Einheiten Die Gymnastikübungen trainieren Kraft, Beweglichkeit und Koordination. Mit Musik und in einer Gruppe Gleichgesinnter wird es Ihnen Spaß machen, sich fi t zu halten! Unter Anleitung der erfahrenen Trainerin Mariette de Dood, turnen die Te"
+    },
+    {
+      "id": "a83ea0e89cf4",
+      "title": "Gymnastik für Menschen ab 50",
+      "start": "2027-02-02T14:00",
+      "end": "2027-02-02T15:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/gymnastique-douce-50-Q2xea9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "12 Einheiten Die Gymnastikübungen trainieren Kraft, Beweglichkeit und Koordination. Mit Musik und in einer Gruppe Gleichgesinnter wird es Ihnen Spaß machen, sich fi t zu halten! Unter Anleitung der erfahrenen Trainerin Mariette de Dood, turnen die Te"
+    },
+    {
+      "id": "533bbbe1a9ee",
+      "title": "Gymnastik für Menschen ab 50",
+      "start": "2027-02-16T14:00",
+      "end": "2027-02-16T15:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/gymnastique-douce-50-Q2xea9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "12 Einheiten Die Gymnastikübungen trainieren Kraft, Beweglichkeit und Koordination. Mit Musik und in einer Gruppe Gleichgesinnter wird es Ihnen Spaß machen, sich fi t zu halten! Unter Anleitung der erfahrenen Trainerin Mariette de Dood, turnen die Te"
+    },
+    {
+      "id": "88d1c0f3b910",
+      "title": "Gymnastik für Menschen ab 50",
+      "start": "2027-03-02T14:00",
+      "end": "2027-03-02T15:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/gymnastique-douce-50-Q2xea9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "12 Einheiten Die Gymnastikübungen trainieren Kraft, Beweglichkeit und Koordination. Mit Musik und in einer Gruppe Gleichgesinnter wird es Ihnen Spaß machen, sich fi t zu halten! Unter Anleitung der erfahrenen Trainerin Mariette de Dood, turnen die Te"
+    },
+    {
+      "id": "e3b48533eed3",
+      "title": "Gymnastik für Menschen ab 50",
+      "start": "2027-03-09T14:00",
+      "end": "2027-03-09T15:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/gymnastique-douce-50-Q2xea9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "12 Einheiten Die Gymnastikübungen trainieren Kraft, Beweglichkeit und Koordination. Mit Musik und in einer Gruppe Gleichgesinnter wird es Ihnen Spaß machen, sich fi t zu halten! Unter Anleitung der erfahrenen Trainerin Mariette de Dood, turnen die Te"
+    },
+    {
+      "id": "437eb950fd63",
+      "title": "Gymnastik für Menschen ab 50",
+      "start": "2027-03-16T14:00",
+      "end": "2027-03-16T15:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/gymnastique-douce-50-Q2xea9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "12 Einheiten Die Gymnastikübungen trainieren Kraft, Beweglichkeit und Koordination. Mit Musik und in einer Gruppe Gleichgesinnter wird es Ihnen Spaß machen, sich fi t zu halten! Unter Anleitung der erfahrenen Trainerin Mariette de Dood, turnen die Te"
+    },
+    {
+      "id": "6be027f6db03",
+      "title": "Gymnastik für Menschen ab 50",
+      "start": "2027-03-23T14:00",
+      "end": "2027-03-23T15:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/gymnastique-douce-50-Q2xea9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "12 Einheiten Die Gymnastikübungen trainieren Kraft, Beweglichkeit und Koordination. Mit Musik und in einer Gruppe Gleichgesinnter wird es Ihnen Spaß machen, sich fi t zu halten! Unter Anleitung der erfahrenen Trainerin Mariette de Dood, turnen die Te"
+    },
+    {
+      "id": "9f1ee5d0b248",
+      "title": "Fit zu Wëntger",
+      "start": "2027-01-12T18:00",
+      "end": "2027-01-12T19:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/fit-zu-wentger-nRMhA5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Trainingskurs, der Ihre Muskeln herausfordert und dabei hilft , die Kernmuskeln Ihres Körpers wie Bauchmuskeln, Rücken, Gesäß und Oberschenkel zu stärken und aufzubauen. Ein exzellentes Training, das zu einem stärkeren Kern, einer verbesserten Körper"
+    },
+    {
+      "id": "6078f75c9c1f",
+      "title": "Fit zu Wëntger",
+      "start": "2027-01-19T18:00",
+      "end": "2027-01-19T19:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/fit-zu-wentger-nRMhA5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Trainingskurs, der Ihre Muskeln herausfordert und dabei hilft , die Kernmuskeln Ihres Körpers wie Bauchmuskeln, Rücken, Gesäß und Oberschenkel zu stärken und aufzubauen. Ein exzellentes Training, das zu einem stärkeren Kern, einer verbesserten Körper"
+    },
+    {
+      "id": "1f9caebf5399",
+      "title": "Fit zu Wëntger",
+      "start": "2027-01-26T18:00",
+      "end": "2027-01-26T19:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/fit-zu-wentger-nRMhA5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Trainingskurs, der Ihre Muskeln herausfordert und dabei hilft , die Kernmuskeln Ihres Körpers wie Bauchmuskeln, Rücken, Gesäß und Oberschenkel zu stärken und aufzubauen. Ein exzellentes Training, das zu einem stärkeren Kern, einer verbesserten Körper"
+    },
+    {
+      "id": "3114c6a95b70",
+      "title": "Fit zu Wëntger",
+      "start": "2027-02-02T18:00",
+      "end": "2027-02-02T19:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/fit-zu-wentger-nRMhA5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Trainingskurs, der Ihre Muskeln herausfordert und dabei hilft , die Kernmuskeln Ihres Körpers wie Bauchmuskeln, Rücken, Gesäß und Oberschenkel zu stärken und aufzubauen. Ein exzellentes Training, das zu einem stärkeren Kern, einer verbesserten Körper"
+    },
+    {
+      "id": "fcf7a9e88101",
+      "title": "Fit zu Wëntger",
+      "start": "2027-02-09T18:00",
+      "end": "2027-02-09T19:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/fit-zu-wentger-nRMhA5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Trainingskurs, der Ihre Muskeln herausfordert und dabei hilft , die Kernmuskeln Ihres Körpers wie Bauchmuskeln, Rücken, Gesäß und Oberschenkel zu stärken und aufzubauen. Ein exzellentes Training, das zu einem stärkeren Kern, einer verbesserten Körper"
+    },
+    {
+      "id": "b1902b0f42f2",
+      "title": "Fit zu Wëntger",
+      "start": "2027-02-16T18:00",
+      "end": "2027-02-16T19:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/fit-zu-wentger-nRMhA5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Trainingskurs, der Ihre Muskeln herausfordert und dabei hilft , die Kernmuskeln Ihres Körpers wie Bauchmuskeln, Rücken, Gesäß und Oberschenkel zu stärken und aufzubauen. Ein exzellentes Training, das zu einem stärkeren Kern, einer verbesserten Körper"
+    },
+    {
+      "id": "54d45dce9e0e",
+      "title": "Fit zu Wëntger",
+      "start": "2027-02-23T18:00",
+      "end": "2027-02-23T19:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/fit-zu-wentger-nRMhA5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Trainingskurs, der Ihre Muskeln herausfordert und dabei hilft , die Kernmuskeln Ihres Körpers wie Bauchmuskeln, Rücken, Gesäß und Oberschenkel zu stärken und aufzubauen. Ein exzellentes Training, das zu einem stärkeren Kern, einer verbesserten Körper"
+    },
+    {
+      "id": "5e2fbe93fea8",
+      "title": "Fit zu Wëntger",
+      "start": "2027-03-02T18:00",
+      "end": "2027-03-02T19:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/fit-zu-wentger-nRMhA5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Trainingskurs, der Ihre Muskeln herausfordert und dabei hilft , die Kernmuskeln Ihres Körpers wie Bauchmuskeln, Rücken, Gesäß und Oberschenkel zu stärken und aufzubauen. Ein exzellentes Training, das zu einem stärkeren Kern, einer verbesserten Körper"
+    },
+    {
+      "id": "cf0f7cb178c0",
+      "title": "Fit zu Wëntger",
+      "start": "2027-03-09T18:00",
+      "end": "2027-03-09T19:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/fit-zu-wentger-nRMhA5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Trainingskurs, der Ihre Muskeln herausfordert und dabei hilft , die Kernmuskeln Ihres Körpers wie Bauchmuskeln, Rücken, Gesäß und Oberschenkel zu stärken und aufzubauen. Ein exzellentes Training, das zu einem stärkeren Kern, einer verbesserten Körper"
+    },
+    {
+      "id": "8c04aee103ca",
+      "title": "Fit zu Wëntger",
+      "start": "2027-03-16T18:00",
+      "end": "2027-03-16T19:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/fit-zu-wentger-nRMhA5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Trainingskurs, der Ihre Muskeln herausfordert und dabei hilft , die Kernmuskeln Ihres Körpers wie Bauchmuskeln, Rücken, Gesäß und Oberschenkel zu stärken und aufzubauen. Ein exzellentes Training, das zu einem stärkeren Kern, einer verbesserten Körper"
+    },
+    {
+      "id": "0a40a8d1a355",
+      "title": "Fit zu Wëntger",
+      "start": "2027-03-23T18:00",
+      "end": "2027-03-23T19:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/fit-zu-wentger-nRMhA5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Trainingskurs, der Ihre Muskeln herausfordert und dabei hilft , die Kernmuskeln Ihres Körpers wie Bauchmuskeln, Rücken, Gesäß und Oberschenkel zu stärken und aufzubauen. Ein exzellentes Training, das zu einem stärkeren Kern, einer verbesserten Körper"
+    },
+    {
+      "id": "160e30de58a5",
+      "title": "Klassisches Yoga",
+      "start": "2027-01-12T19:00",
+      "end": "2027-01-12T20:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "77c74a90443c",
+      "title": "Klassisches Yoga",
+      "start": "2027-01-19T19:00",
+      "end": "2027-01-19T20:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "186cf1789fd4",
+      "title": "Klassisches Yoga",
+      "start": "2027-01-26T19:00",
+      "end": "2027-01-26T20:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "15585a989710",
+      "title": "Klassisches Yoga",
+      "start": "2027-02-02T19:00",
+      "end": "2027-02-02T20:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "4a46146db864",
+      "title": "Klassisches Yoga",
+      "start": "2027-02-09T19:00",
+      "end": "2027-02-09T20:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "bef7d1cfe530",
+      "title": "Klassisches Yoga",
+      "start": "2027-02-16T19:00",
+      "end": "2027-02-16T20:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "68743cc9b23a",
+      "title": "Klassisches Yoga",
+      "start": "2027-02-23T19:00",
+      "end": "2027-02-23T20:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "313521235b08",
+      "title": "Klassisches Yoga",
+      "start": "2027-03-02T19:00",
+      "end": "2027-03-02T20:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "b2da0cb19e2b",
+      "title": "Klassisches Yoga",
+      "start": "2027-03-09T19:00",
+      "end": "2027-03-09T20:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "aa683efad28e",
+      "title": "Klassisches Yoga",
+      "start": "2027-03-16T19:00",
+      "end": "2027-03-16T20:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "3745fd9a6a22",
+      "title": "Klassisches Yoga",
+      "start": "2027-03-23T19:00",
+      "end": "2027-03-23T20:00",
+      "venue": "Judo-Saal Wincrange",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "9e49cb30d602",
+      "title": "Klassisches Yoga in Putscheid",
+      "start": "2027-01-14T19:00",
+      "end": "2027-01-14T20:00",
+      "venue": "Centre Culturel Putscheid",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "d469db4c94ae",
+      "title": "Klassisches Yoga in Putscheid",
+      "start": "2027-01-21T19:00",
+      "end": "2027-01-21T20:00",
+      "venue": "Centre Culturel Putscheid",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "491eda350804",
+      "title": "Klassisches Yoga in Putscheid",
+      "start": "2027-01-28T19:00",
+      "end": "2027-01-28T20:00",
+      "venue": "Centre Culturel Putscheid",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "6a1118bbdf42",
+      "title": "Klassisches Yoga in Putscheid",
+      "start": "2027-02-04T19:00",
+      "end": "2027-02-04T20:00",
+      "venue": "Centre Culturel Putscheid",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "2113bef24280",
+      "title": "Klassisches Yoga in Putscheid",
+      "start": "2027-02-11T19:00",
+      "end": "2027-02-11T20:00",
+      "venue": "Centre Culturel Putscheid",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "bd2f3999742f",
+      "title": "Klassisches Yoga in Putscheid",
+      "start": "2027-02-18T19:00",
+      "end": "2027-02-18T20:00",
+      "venue": "Centre Culturel Putscheid",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "34763d34d5e5",
+      "title": "Klassisches Yoga in Putscheid",
+      "start": "2027-02-25T19:00",
+      "end": "2027-02-25T20:00",
+      "venue": "Centre Culturel Putscheid",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "d98703fc9c2f",
+      "title": "Klassisches Yoga in Putscheid",
+      "start": "2027-03-04T19:00",
+      "end": "2027-03-04T20:00",
+      "venue": "Centre Culturel Putscheid",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "fad7d23d1df2",
+      "title": "Klassisches Yoga in Putscheid",
+      "start": "2027-03-11T19:00",
+      "end": "2027-03-11T20:00",
+      "venue": "Centre Culturel Putscheid",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "0d6dd9d3e2cd",
+      "title": "Klassisches Yoga in Putscheid",
+      "start": "2027-03-18T19:00",
+      "end": "2027-03-18T20:00",
+      "venue": "Centre Culturel Putscheid",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "ffc1cf6d2931",
+      "title": "Klassisches Yoga in Putscheid",
+      "start": "2027-03-25T19:00",
+      "end": "2027-03-25T20:00",
+      "venue": "Centre Culturel Putscheid",
+      "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "892282a9101e",
+      "title": "Bournout verstehen",
+      "start": "2027-03-25T19:00",
+      "end": "2027-03-25T21:00",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/comprendre-le-burn-out-g9vzZk",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Warnsignale erkennen, rechtzeitig handeln Stress gehört für viele Menschen zum Alltag. Doch wann wird aus Belastung ein gesundheitliches Risiko? In diesem Vortrag erfahren Sie, wie Burnout entsteht, welche Entwicklungsphasen es durchläuft und welche "
+    },
+    {
       "id": "029974c38070",
       "title": "MASTODON",
       "start": "2027-03-25T20:00",
@@ -200,6 +860,156 @@
       "url": "https://www.echo.lu/fr/experiences/mastodon-R_rFtM",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "[TEMPLE OF METAL] Venue: Rockhal Club Configuration: Standing Promoter: Rockhal Doors: 19:30 About GRAMMY® Award-winning band Mastodon have steadily evolved into one of the most influential, inimitable, andiconic rock bands of the modern era. Since e"
+    },
+    {
+      "id": "7b2fc1548178",
+      "title": "Endlich Gitarre spielen",
+      "start": "2027-01-19T18:30",
+      "end": "2027-01-19T19:30",
+      "venue": "Salle des fêtes Bastendorf",
+      "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die"
+    },
+    {
+      "id": "d1c827410842",
+      "title": "Endlich Gitarre spielen",
+      "start": "2027-01-26T18:30",
+      "end": "2027-01-26T19:30",
+      "venue": "Salle des fêtes Bastendorf",
+      "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die"
+    },
+    {
+      "id": "911bdfb6d4fe",
+      "title": "Endlich Gitarre spielen",
+      "start": "2027-02-02T18:30",
+      "end": "2027-02-02T19:30",
+      "venue": "Salle des fêtes Bastendorf",
+      "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die"
+    },
+    {
+      "id": "b5589f3d001f",
+      "title": "Endlich Gitarre spielen",
+      "start": "2027-02-16T18:30",
+      "end": "2027-02-16T19:30",
+      "venue": "Salle des fêtes Bastendorf",
+      "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die"
+    },
+    {
+      "id": "e19d46e34fb3",
+      "title": "Endlich Gitarre spielen",
+      "start": "2027-02-23T18:30",
+      "end": "2027-02-23T19:30",
+      "venue": "Salle des fêtes Bastendorf",
+      "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die"
+    },
+    {
+      "id": "af19c85a96d0",
+      "title": "Endlich Gitarre spielen",
+      "start": "2027-03-02T18:30",
+      "end": "2027-03-02T19:30",
+      "venue": "Salle des fêtes Bastendorf",
+      "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die"
+    },
+    {
+      "id": "be9b4b5615ec",
+      "title": "Endlich Gitarre spielen",
+      "start": "2027-03-09T18:30",
+      "end": "2027-03-09T19:30",
+      "venue": "Salle des fêtes Bastendorf",
+      "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die"
+    },
+    {
+      "id": "717fbac23778",
+      "title": "Endlich Gitarre spielen",
+      "start": "2027-03-16T18:30",
+      "end": "2027-03-16T19:30",
+      "venue": "Salle des fêtes Bastendorf",
+      "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die"
+    },
+    {
+      "id": "29ac04b236a3",
+      "title": "Endlich Gitarre spielen",
+      "start": "2027-03-23T18:30",
+      "end": "2027-03-23T19:30",
+      "venue": "Salle des fêtes Bastendorf",
+      "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die"
+    },
+    {
+      "id": "4b38ee626ac1",
+      "title": "Endlich Gitarre spielen",
+      "start": "2027-03-30T18:30",
+      "end": "2027-03-30T19:30",
+      "venue": "Salle des fêtes Bastendorf",
+      "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die"
+    },
+    {
+      "id": "f6ec372728b8",
+      "title": "Muerbelsmillen und Petruss-Kasematten",
+      "start": "2027-04-08T07:45",
+      "end": "2027-04-08T18:00",
+      "venue": "Clervaux Gare",
+      "url": "https://www.echo.lu/fr/experiences/visite-de-la-muerbelsmillen-et-des-casemates-de-la-petrusse-yBtS7x",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die Ursprünge der Muerbelsmillen reichen bis ins 11. Jahrhundert zurück. Zuletzt und bis 1985 diente sie als Senfmühle. Heute bewahrt das Gebäude die alte Mühlentechnik, ergänzt durch eine Ausstellung. Im Anschluss an die Besichtigung, wird in einem "
+    },
+    {
+      "id": "c4560aa73b67",
+      "title": "Centre de promesses Aerenzdall - Télévie 2027",
+      "start": "2027-04-16T17:00",
+      "end": "2027-04-16T23:45",
+      "venue": "Medernach - Parc",
+      "url": "https://www.echo.lu/fr/experiences/centre-de-promesses-aerenzdall-televie-2027-madPaL",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "D’Aerenzdallgemeng ass de 16. a 17. Abrëll 2027 ee vun de Centres de Promesses am Kader vum Télévie, domat kann d’Gemeng aktiv un der Lutte géint de Kriibs hëllefen."
+    },
+    {
+      "id": "f873029bedda",
+      "title": "Centre de promesses Aerenzdall - Télévie 2027",
+      "start": "2027-04-17T08:00",
+      "end": "2027-04-17T22:00",
+      "venue": "Medernach - Parc",
+      "url": "https://www.echo.lu/fr/experiences/centre-de-promesses-aerenzdall-televie-2027-madPaL",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "D’Aerenzdallgemeng ass de 16. a 17. Abrëll 2027 ee vun de Centres de Promesses am Kader vum Télévie, domat kann d’Gemeng aktiv un der Lutte géint de Kriibs hëllefen."
+    },
+    {
+      "id": "ca497d43b1d1",
+      "title": "Keramik",
+      "start": "2027-04-24T09:00",
+      "end": "2027-04-24T12:00",
+      "venue": "Atelier \"Am aale Stall\"",
+      "url": "https://www.echo.lu/fr/experiences/ceramique-24pAgh",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kreativ mit Ton In diesem Kurs gestalten Sie Ihr eigenes Kunstwerk ganz nach Ihren Vorstellungen. Jeder Teilnehmer erhält 2 kg Ton aus dem individuelle Werke entstehen dürfen. Wenn Sie bereits eine konkrete Idee haben, können Sie uns vorab ein Foto s"
+    },
+    {
+      "id": "4670ed9e57b7",
+      "title": "Keramik",
+      "start": "2027-05-15T09:00",
+      "end": "2027-05-15T12:00",
+      "venue": "Atelier \"Am aale Stall\"",
+      "url": "https://www.echo.lu/fr/experiences/ceramique-24pAgh",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kreativ mit Ton In diesem Kurs gestalten Sie Ihr eigenes Kunstwerk ganz nach Ihren Vorstellungen. Jeder Teilnehmer erhält 2 kg Ton aus dem individuelle Werke entstehen dürfen. Wenn Sie bereits eine konkrete Idee haben, können Sie uns vorab ein Foto s"
     },
     {
       "id": "ebd582cec3bf",
