@@ -22,16 +22,6 @@
       "snippet": "Kreativwerkstatt In diesem dreiteiligen Kurs gestalten Sie Ihr persönliches Serviertablett oder Beistelltisch aus Holz. Zunächst wird das Tablett / der Tisch zusammengebaut, anschließend können Sie Ihrer Kreativität freien Lauf lassen und es mit bunt"
     },
     {
-      "id": "281267c37edc",
-      "title": "Jährliche Generalversammlung",
-      "start": "2026-12-16T19:00",
-      "end": "2026-12-16T21:00",
-      "venue": "Rainbow Center - Zentrum fir queer Kultur",
-      "url": "https://www.echo.lu/fr/experiences/annual-general-meeting-2026-VQq_YP",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "des Vereins Rosa Lëtzebuerg asbl Die Generalversammlung trifft sich einmal im Jahr, um die Aktivitäten zu bilanzieren, die Konten zu präsentieren und die Projekte für das kommende Jahr zu besprechen. Sie ermöglicht auch die Erneuerung eines Teils des"
-    },
-    {
       "id": "6f5830b5726f",
       "title": "Christmas Karaoke",
       "start": "2026-12-17T19:30",
@@ -340,6 +330,36 @@
       "url": "https://www.echo.lu/fr/experiences/smartphone-cafe-Kc_qcK",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Hilfe bei Smartphone, Tablet, Laptop Haben Sie Fragen zu Ihren digitalen Geräten, möchten Sie mehr über Ihr Smartphone, Tablet, Laptop ... erfahren? Sie brauchen Hilfe bei Ihrem Smartphone, Tablet, PC, Laptop ... und wollen mehr wissen über die Bedie"
+    },
+    {
+      "id": "8f878f961924",
+      "title": "Männerkochkurs",
+      "start": "2027-02-11T18:30",
+      "end": "2027-02-11T21:30",
+      "venue": "Centre Culturel \"Larei\"",
+      "url": "https://www.echo.lu/fr/experiences/cours-de-cuisine-pour-hommes-6oXKPP",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Ran an den Herd, Männer! Drei Abende voller Genuss und guter Laune. Hier wird geschnippelt, gebrutzelt, mit Wein oder etwas Hochprozentigem verfeinert und natürlich probiert. Jedes Mal wird ein alltagstaugliches 2-Gänge-Menü gekocht – unkomplizierte "
+    },
+    {
+      "id": "a3d496d35c1b",
+      "title": "Männerkochkurs",
+      "start": "2027-02-18T18:30",
+      "end": "2027-02-18T21:30",
+      "venue": "Centre Culturel \"Larei\"",
+      "url": "https://www.echo.lu/fr/experiences/cours-de-cuisine-pour-hommes-6oXKPP",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Ran an den Herd, Männer! Drei Abende voller Genuss und guter Laune. Hier wird geschnippelt, gebrutzelt, mit Wein oder etwas Hochprozentigem verfeinert und natürlich probiert. Jedes Mal wird ein alltagstaugliches 2-Gänge-Menü gekocht – unkomplizierte "
+    },
+    {
+      "id": "170451f92960",
+      "title": "Männerkochkurs",
+      "start": "2027-03-03T18:30",
+      "end": "2027-03-03T21:30",
+      "venue": "Centre Culturel \"Larei\"",
+      "url": "https://www.echo.lu/fr/experiences/cours-de-cuisine-pour-hommes-6oXKPP",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Ran an den Herd, Männer! Drei Abende voller Genuss und guter Laune. Hier wird geschnippelt, gebrutzelt, mit Wein oder etwas Hochprozentigem verfeinert und natürlich probiert. Jedes Mal wird ein alltagstaugliches 2-Gänge-Menü gekocht – unkomplizierte "
     },
     {
       "id": "b65ad39c3e77",
@@ -1392,6 +1412,116 @@
       "snippet": "[TEMPLE OF METAL] Venue: Rockhal Main Hall Configuration: Standing Promoter: Rockhal Doors: 18:30 About GRAMMY®-winning progressive music titans Dream Theater are heading back to Europe in late 2027 for a brand new run of headline shows. Following th"
     },
     {
+      "id": "c759b0a741ea",
+      "title": "Monatsmarkt",
+      "start": "2027-01-13T08:00",
+      "end": "2027-01-13T13:00",
+      "venue": "Place du Marché Echternach",
+      "url": "https://www.echo.lu/fr/experiences/marche-mensuel-GZSpmW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Echternach Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "d1d0b315e944",
+      "title": "Monatsmarkt",
+      "start": "2027-02-10T08:00",
+      "end": "2027-02-10T13:00",
+      "venue": "Place du Marché Echternach",
+      "url": "https://www.echo.lu/fr/experiences/marche-mensuel-GZSpmW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Echternach Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "5809e36514ec",
+      "title": "Monatsmarkt",
+      "start": "2027-03-10T08:00",
+      "end": "2027-03-10T13:00",
+      "venue": "Place du Marché Echternach",
+      "url": "https://www.echo.lu/fr/experiences/marche-mensuel-GZSpmW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Echternach Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "00f3ba9a878f",
+      "title": "Monatsmarkt",
+      "start": "2027-04-14T08:00",
+      "end": "2027-04-14T13:00",
+      "venue": "Place du Marché Echternach",
+      "url": "https://www.echo.lu/fr/experiences/marche-mensuel-GZSpmW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Echternach Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "244b50793d33",
+      "title": "Monatsmarkt",
+      "start": "2027-05-12T08:00",
+      "end": "2027-05-12T13:00",
+      "venue": "Place du Marché Echternach",
+      "url": "https://www.echo.lu/fr/experiences/marche-mensuel-GZSpmW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Echternach Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "4ae2e7863686",
+      "title": "Monatsmarkt",
+      "start": "2027-06-09T08:00",
+      "end": "2027-06-09T13:00",
+      "venue": "Place du Marché Echternach",
+      "url": "https://www.echo.lu/fr/experiences/marche-mensuel-GZSpmW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Echternach Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "860c651c8e33",
+      "title": "Monatsmarkt",
+      "start": "2027-07-14T08:00",
+      "end": "2027-07-14T13:00",
+      "venue": "Place du Marché Echternach",
+      "url": "https://www.echo.lu/fr/experiences/marche-mensuel-GZSpmW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Echternach Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "c9b742bd568d",
+      "title": "Monatsmarkt",
+      "start": "2027-08-11T08:00",
+      "end": "2027-08-11T13:00",
+      "venue": "Place du Marché Echternach",
+      "url": "https://www.echo.lu/fr/experiences/marche-mensuel-GZSpmW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Echternach Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "21b7c219eae3",
+      "title": "Monatsmarkt",
+      "start": "2027-09-08T08:00",
+      "end": "2027-09-08T13:00",
+      "venue": "Place du Marché Echternach",
+      "url": "https://www.echo.lu/fr/experiences/marche-mensuel-GZSpmW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Echternach Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "dbea12657b3d",
+      "title": "Monatsmarkt",
+      "start": "2027-10-13T08:00",
+      "end": "2027-10-13T13:00",
+      "venue": "Place du Marché Echternach",
+      "url": "https://www.echo.lu/fr/experiences/marche-mensuel-GZSpmW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Echternach Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "d3e024a4d3f9",
+      "title": "Monatsmarkt",
+      "start": "2027-11-10T08:00",
+      "end": "2027-11-10T13:00",
+      "venue": "Place du Marché Echternach",
+      "url": "https://www.echo.lu/fr/experiences/marche-mensuel-GZSpmW",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Echternach Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
       "id": "9812f1d5e909",
       "title": "PLEYMO",
       "start": "2027-12-01T20:30",
@@ -1400,6 +1530,376 @@
       "url": "https://www.echo.lu/fr/experiences/pleymo-GqTjkZ",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "[TEMPLE OF METAL] Venue: Rockhal Club Configuration: Standing Promoter: Rockhal Doors: 20:00 About Pleymo est un groupe français de nu metal formé en 1997, connu pour son énergie brute et ses influences mêlant rock, métal et hip-hop. 250 000 albums v"
+    },
+    {
+      "id": "0dba950bbe35",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-01-05T08:00",
+      "end": "2027-01-05T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "74b132316303",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-02-02T08:00",
+      "end": "2027-02-02T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "447e2c0377ba",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-03-02T08:00",
+      "end": "2027-03-02T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "edad223e4f9b",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-04-06T08:00",
+      "end": "2027-04-06T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "10892cfe4c2a",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-05-04T08:00",
+      "end": "2027-05-04T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "09d0a792251c",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-06-01T08:00",
+      "end": "2027-06-01T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "e72e102a56e4",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-07-06T08:00",
+      "end": "2027-07-06T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "0a08af5f9512",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-08-03T08:00",
+      "end": "2027-08-03T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "010671c43ef3",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-09-07T08:00",
+      "end": "2027-09-07T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "afe662929f76",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-10-05T08:00",
+      "end": "2027-10-05T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "c76675287f64",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-11-02T08:00",
+      "end": "2027-11-02T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "db2ecdb66fb7",
+      "title": "Monatsmarkt in Ettelbrück",
+      "start": "2027-12-07T08:00",
+      "end": "2027-12-07T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/monthly-market-of-ettelbruck-7BGnWr",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Monatsmarkt findet jeden ersten Dienstag des Monats durch die Fußgängerzone."
+    },
+    {
+      "id": "b5a8fd5a13b2",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-01-08T08:00",
+      "end": "2027-01-08T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "c9f12a776c15",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-01-15T08:00",
+      "end": "2027-01-15T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "9da5f986b4dd",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-01-22T08:00",
+      "end": "2027-01-22T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "8df88f13801f",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-01-29T08:00",
+      "end": "2027-01-29T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "d8f7b9e369c8",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-02-05T08:00",
+      "end": "2027-02-05T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "e4eae8bfc872",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-02-12T08:00",
+      "end": "2027-02-12T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "a7795c32ddfe",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-02-19T08:00",
+      "end": "2027-02-19T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "218372e2ca1d",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-02-26T08:00",
+      "end": "2027-02-26T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "383769d54aa5",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-03-05T08:00",
+      "end": "2027-03-05T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "942c77f06f90",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-03-12T08:00",
+      "end": "2027-03-12T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "7b74a7483b80",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-03-19T08:00",
+      "end": "2027-03-19T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "db1418ae3763",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-03-26T08:00",
+      "end": "2027-03-26T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "23e3ab140f65",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-04-02T08:00",
+      "end": "2027-04-02T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "cbf487e3ab36",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-04-09T08:00",
+      "end": "2027-04-09T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "92ac9b5af7b0",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-04-16T08:00",
+      "end": "2027-04-16T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "61b183ab04e2",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-04-23T08:00",
+      "end": "2027-04-23T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "83c1e3afe25e",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-04-30T08:00",
+      "end": "2027-04-30T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "c226632a9a4f",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-05-07T08:00",
+      "end": "2027-05-07T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "bcb0ab921bca",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-05-14T08:00",
+      "end": "2027-05-14T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "30905d2413cb",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-05-21T08:00",
+      "end": "2027-05-21T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "2dbbc57f4413",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-05-28T08:00",
+      "end": "2027-05-28T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "748fcb7b9da0",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-06-04T08:00",
+      "end": "2027-06-04T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "483f02547781",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-06-11T08:00",
+      "end": "2027-06-11T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "013b1367d8d6",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-06-18T08:00",
+      "end": "2027-06-18T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
+    },
+    {
+      "id": "1b5247d240c0",
+      "title": "Wochenmarkt in Ettelbrück",
+      "start": "2027-06-25T08:00",
+      "end": "2027-06-25T12:00",
+      "venue": "Zone piétonne, Ettelbruck",
+      "url": "https://www.echo.lu/fr/experiences/weekly-market-of-ettelbruck-pfScGJ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der große Wochenmarkt findet jeden Freitag durch die Fußgängerzone und auf der „Place de l’Église“ statt."
     },
     {
       "id": "e01a7435e741",
