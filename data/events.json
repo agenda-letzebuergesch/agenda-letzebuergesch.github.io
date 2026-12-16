@@ -616,6 +616,20 @@
     "reason": "texte en luxembourgeois (14 mots typiques)"
   },
   {
+    "id": "07020c5c0c33",
+    "title": "Yoga Cours zu Fouhren",
+    "start": "2027-01-13T18:30",
+    "end": "2027-01-13T19:30",
+    "venue": "Gemengesall Fouhren",
+    "address": "Kierchestrooss 18, 9461 Bëttel",
+    "description": "Eis Intentioun ass et eng roueg an offen Atmosphär ze schafen an där d’Wuelbefanne gestäerkt ka ginn. Duerch fléissend Beweegungen an eng bewosst Ootmung fanne mir Rou a schafen eng Paus vun eisem Alldag. Fir deelzehuelen braucht dir keng Virkenntnesser. Mir freeën eis! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-a-fouhren-MyGI11",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
     "id": "98104fa83b39",
     "title": "Fit duerch e Wanter mam Vera",
     "start": "2027-01-13T19:00",
@@ -656,6 +670,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "f2528582eb0b",
+    "title": "Réckenturnen",
+    "start": "2027-01-14T09:30",
+    "end": "2027-01-14T10:30",
+    "venue": "Doennange",
+    "address": "Haaptstrooss 10, L-9745",
+    "description": "10 Eenheeten Réckweih ass bei villen Mënschen zum Problem am Alldag ginn. De Réck dréit eis awer duerch ganz d’Liewen. Dofir léiert dir verschidden Übungen a Beweegungen, déi iech hëllefe wäerten an déi och am Alldag ëmzesetze sinn. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/gymnastique-dorsale-k5-69h",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
     "id": "32546d5ada67",
@@ -1006,6 +1034,48 @@
     "echo": true,
     "status": "confirmé",
     "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "79cc373d1904",
+    "title": "Yoga Cours zu Fouhren",
+    "start": "2027-01-20T18:30",
+    "end": "2027-01-20T19:30",
+    "venue": "Gemengesall Fouhren",
+    "address": "Kierchestrooss 18, 9461 Bëttel",
+    "description": "Eis Intentioun ass et eng roueg an offen Atmosphär ze schafen an där d’Wuelbefanne gestäerkt ka ginn. Duerch fléissend Beweegungen an eng bewosst Ootmung fanne mir Rou a schafen eng Paus vun eisem Alldag. Fir deelzehuelen braucht dir keng Virkenntnesser. Mir freeën eis! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-a-fouhren-MyGI11",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "2e59678ca2e4",
+    "title": "Réckenturnen",
+    "start": "2027-01-21T09:30",
+    "end": "2027-01-21T10:30",
+    "venue": "Doennange",
+    "address": "Haaptstrooss 10, L-9745",
+    "description": "10 Eenheeten Réckweih ass bei villen Mënschen zum Problem am Alldag ginn. De Réck dréit eis awer duerch ganz d’Liewen. Dofir léiert dir verschidden Übungen a Beweegungen, déi iech hëllefe wäerten an déi och am Alldag ëmzesetze sinn. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/gymnastique-dorsale-k5-69h",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
+    "id": "8f9ae48e55e3",
+    "title": "Zesummen an de Restaurant",
+    "start": "2027-01-21T12:00",
+    "end": "2027-01-21T15:00",
+    "venue": "Restaurant Reiff",
+    "address": "Hauptstrooss 4, L-9749 FISCHBACH",
+    "description": "Dir huet Loscht iessen ze goen? Eemol de Mount gi mir zesummen an de Restaurant iessen, fir eng flott Zäit mateneen ze verbrengen! Wann dir Interessi huet, Froen oder iech umelle wëllt, da rufft eis un! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/dejeuner-en-commun-au-restaurant-pA3SdM",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (4 mots typiques)"
   },
   {
     "id": "d469db4c94ae",
@@ -1359,6 +1429,34 @@
     "reason": "texte en luxembourgeois (9 mots typiques)"
   },
   {
+    "id": "18dbc0cd56ff",
+    "title": "Yoga Cours zu Fouhren",
+    "start": "2027-01-27T18:30",
+    "end": "2027-01-27T19:30",
+    "venue": "Gemengesall Fouhren",
+    "address": "Kierchestrooss 18, 9461 Bëttel",
+    "description": "Eis Intentioun ass et eng roueg an offen Atmosphär ze schafen an där d’Wuelbefanne gestäerkt ka ginn. Duerch fléissend Beweegungen an eng bewosst Ootmung fanne mir Rou a schafen eng Paus vun eisem Alldag. Fir deelzehuelen braucht dir keng Virkenntnesser. Mir freeën eis! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-a-fouhren-MyGI11",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "212d5f9d2b77",
+    "title": "Réckenturnen",
+    "start": "2027-01-28T09:30",
+    "end": "2027-01-28T10:30",
+    "venue": "Doennange",
+    "address": "Haaptstrooss 10, L-9745",
+    "description": "10 Eenheeten Réckweih ass bei villen Mënschen zum Problem am Alldag ginn. De Réck dréit eis awer duerch ganz d’Liewen. Dofir léiert dir verschidden Übungen a Beweegungen, déi iech hëllefe wäerten an déi och am Alldag ëmzesetze sinn. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/gymnastique-dorsale-k5-69h",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
     "id": "652a9e3b548d",
     "title": "Bicherbus zu Dikrich",
     "start": "2027-01-28T13:00",
@@ -1609,6 +1707,34 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "d54f3b25f818",
+    "title": "Yoga Cours zu Fouhren",
+    "start": "2027-02-03T18:30",
+    "end": "2027-02-03T19:30",
+    "venue": "Gemengesall Fouhren",
+    "address": "Kierchestrooss 18, 9461 Bëttel",
+    "description": "Eis Intentioun ass et eng roueg an offen Atmosphär ze schafen an där d’Wuelbefanne gestäerkt ka ginn. Duerch fléissend Beweegungen an eng bewosst Ootmung fanne mir Rou a schafen eng Paus vun eisem Alldag. Fir deelzehuelen braucht dir keng Virkenntnesser. Mir freeën eis! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-a-fouhren-MyGI11",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "cbcfabf451fa",
+    "title": "Réckenturnen",
+    "start": "2027-02-04T09:30",
+    "end": "2027-02-04T10:30",
+    "venue": "Doennange",
+    "address": "Haaptstrooss 10, L-9745",
+    "description": "10 Eenheeten Réckweih ass bei villen Mënschen zum Problem am Alldag ginn. De Réck dréit eis awer duerch ganz d’Liewen. Dofir léiert dir verschidden Übungen a Beweegungen, déi iech hëllefe wäerten an déi och am Alldag ëmzesetze sinn. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/gymnastique-dorsale-k5-69h",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
     "id": "74c1e07a0f50",
@@ -1947,6 +2073,34 @@
     "reason": "rattrapé manuellement"
   },
   {
+    "id": "db720ac1db49",
+    "title": "Yoga Cours zu Fouhren",
+    "start": "2027-02-17T18:30",
+    "end": "2027-02-17T19:30",
+    "venue": "Gemengesall Fouhren",
+    "address": "Kierchestrooss 18, 9461 Bëttel",
+    "description": "Eis Intentioun ass et eng roueg an offen Atmosphär ze schafen an där d’Wuelbefanne gestäerkt ka ginn. Duerch fléissend Beweegungen an eng bewosst Ootmung fanne mir Rou a schafen eng Paus vun eisem Alldag. Fir deelzehuelen braucht dir keng Virkenntnesser. Mir freeën eis! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-a-fouhren-MyGI11",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "fd714e9dd64b",
+    "title": "Réckenturnen",
+    "start": "2027-02-18T09:30",
+    "end": "2027-02-18T10:30",
+    "venue": "Doennange",
+    "address": "Haaptstrooss 10, L-9745",
+    "description": "10 Eenheeten Réckweih ass bei villen Mënschen zum Problem am Alldag ginn. De Réck dréit eis awer duerch ganz d’Liewen. Dofir léiert dir verschidden Übungen a Beweegungen, déi iech hëllefe wäerten an déi och am Alldag ëmzesetze sinn. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/gymnastique-dorsale-k5-69h",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
     "id": "8444d6beddc1",
     "title": "Bicherbus zu Dikrich",
     "start": "2027-02-18T13:00",
@@ -1987,6 +2141,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "629ebb20659d",
+    "title": "Zesummen an de Restaurant",
+    "start": "2027-02-19T12:00",
+    "end": "2027-02-19T15:00",
+    "venue": "Restaurant A Peitesch",
+    "address": "rue due village 24, 9748 Eselborn",
+    "description": "Dir huet Loscht iessen ze goen? Eemol de Mount gi mir zesummen an de Restaurant iessen, fir eng flott Zäit mateneen ze verbrengen! Wann dir Interessi huet, Froen oder iech umelle wëllt, da rufft eis un! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/gemeinsamer-mittagstisch-kKuoV9",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (4 mots typiques)"
   },
   {
     "id": "3c5a72328bcb",
@@ -2155,6 +2323,34 @@
     "echo": true,
     "status": "confirmé",
     "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "34782b24b622",
+    "title": "Yoga Cours zu Fouhren",
+    "start": "2027-02-24T18:30",
+    "end": "2027-02-24T19:30",
+    "venue": "Gemengesall Fouhren",
+    "address": "Kierchestrooss 18, 9461 Bëttel",
+    "description": "Eis Intentioun ass et eng roueg an offen Atmosphär ze schafen an där d’Wuelbefanne gestäerkt ka ginn. Duerch fléissend Beweegungen an eng bewosst Ootmung fanne mir Rou a schafen eng Paus vun eisem Alldag. Fir deelzehuelen braucht dir keng Virkenntnesser. Mir freeën eis! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-a-fouhren-MyGI11",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "1a0052b29a4d",
+    "title": "Réckenturnen",
+    "start": "2027-02-25T09:30",
+    "end": "2027-02-25T10:30",
+    "venue": "Doennange",
+    "address": "Haaptstrooss 10, L-9745",
+    "description": "10 Eenheeten Réckweih ass bei villen Mënschen zum Problem am Alldag ginn. De Réck dréit eis awer duerch ganz d’Liewen. Dofir léiert dir verschidden Übungen a Beweegungen, déi iech hëllefe wäerten an déi och am Alldag ëmzesetze sinn. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/gymnastique-dorsale-k5-69h",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
     "id": "7b642d505661",
@@ -2395,6 +2591,20 @@
     "reason": "texte en luxembourgeois (14 mots typiques)"
   },
   {
+    "id": "d87b6c0d571c",
+    "title": "Yoga Cours zu Fouhren",
+    "start": "2027-03-03T18:30",
+    "end": "2027-03-03T19:30",
+    "venue": "Gemengesall Fouhren",
+    "address": "Kierchestrooss 18, 9461 Bëttel",
+    "description": "Eis Intentioun ass et eng roueg an offen Atmosphär ze schafen an där d’Wuelbefanne gestäerkt ka ginn. Duerch fléissend Beweegungen an eng bewosst Ootmung fanne mir Rou a schafen eng Paus vun eisem Alldag. Fir deelzehuelen braucht dir keng Virkenntnesser. Mir freeën eis! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-a-fouhren-MyGI11",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
     "id": "c564bb275e0b",
     "title": "MÄCBESS",
     "start": "2027-03-03T20:00",
@@ -2407,6 +2617,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (9 mots typiques)"
+  },
+  {
+    "id": "ba27ed8fa5d8",
+    "title": "Réckenturnen",
+    "start": "2027-03-04T09:30",
+    "end": "2027-03-04T10:30",
+    "venue": "Doennange",
+    "address": "Haaptstrooss 10, L-9745",
+    "description": "10 Eenheeten Réckweih ass bei villen Mënschen zum Problem am Alldag ginn. De Réck dréit eis awer duerch ganz d’Liewen. Dofir léiert dir verschidden Übungen a Beweegungen, déi iech hëllefe wäerten an déi och am Alldag ëmzesetze sinn. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/gymnastique-dorsale-k5-69h",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
     "id": "6a53df9e53a6",
@@ -2633,6 +2857,20 @@
     "reason": "texte en luxembourgeois (8 mots typiques)"
   },
   {
+    "id": "6d806ff3592c",
+    "title": "Yoga Cours zu Fouhren",
+    "start": "2027-03-10T18:30",
+    "end": "2027-03-10T19:30",
+    "venue": "Gemengesall Fouhren",
+    "address": "Kierchestrooss 18, 9461 Bëttel",
+    "description": "Eis Intentioun ass et eng roueg an offen Atmosphär ze schafen an där d’Wuelbefanne gestäerkt ka ginn. Duerch fléissend Beweegungen an eng bewosst Ootmung fanne mir Rou a schafen eng Paus vun eisem Alldag. Fir deelzehuelen braucht dir keng Virkenntnesser. Mir freeën eis! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-a-fouhren-MyGI11",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
     "id": "5745f528ad20",
     "title": "Vistt vum Maître Matelassier STOLL",
     "start": "2027-03-11T08:30",
@@ -2645,6 +2883,34 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "23b871e2db9b",
+    "title": "Réckenturnen",
+    "start": "2027-03-11T09:30",
+    "end": "2027-03-11T10:30",
+    "venue": "Doennange",
+    "address": "Haaptstrooss 10, L-9745",
+    "description": "10 Eenheeten Réckweih ass bei villen Mënschen zum Problem am Alldag ginn. De Réck dréit eis awer duerch ganz d’Liewen. Dofir léiert dir verschidden Übungen a Beweegungen, déi iech hëllefe wäerten an déi och am Alldag ëmzesetze sinn. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/gymnastique-dorsale-k5-69h",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
+    "id": "dc9b562546e8",
+    "title": "Zesummen an de Restaurant",
+    "start": "2027-03-11T12:00",
+    "end": "2027-03-11T15:00",
+    "venue": "Restaurant Reiff",
+    "address": "Hauptstrooss 4, L-9749 FISCHBACH",
+    "description": "Dir huet Loscht iessen ze goen? Eemol de Mount gi mir zesummen an de Restaurant iessen, fir eng flott Zäit mateneen ze verbrengen! Wann dir Interessi huet, Froen oder iech umelle wëllt, da rufft eis un! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/dejeuner-en-commun-au-restaurant-pA3SdM",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (4 mots typiques)"
   },
   {
     "id": "2f1f40e87c96",
@@ -2771,6 +3037,34 @@
     "echo": true,
     "status": "confirmé",
     "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "0b47bea94e61",
+    "title": "Yoga Cours zu Fouhren",
+    "start": "2027-03-17T18:30",
+    "end": "2027-03-17T19:30",
+    "venue": "Gemengesall Fouhren",
+    "address": "Kierchestrooss 18, 9461 Bëttel",
+    "description": "Eis Intentioun ass et eng roueg an offen Atmosphär ze schafen an där d’Wuelbefanne gestäerkt ka ginn. Duerch fléissend Beweegungen an eng bewosst Ootmung fanne mir Rou a schafen eng Paus vun eisem Alldag. Fir deelzehuelen braucht dir keng Virkenntnesser. Mir freeën eis! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-a-fouhren-MyGI11",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "ba78de4974e4",
+    "title": "Réckenturnen",
+    "start": "2027-03-18T09:30",
+    "end": "2027-03-18T10:30",
+    "venue": "Doennange",
+    "address": "Haaptstrooss 10, L-9745",
+    "description": "10 Eenheeten Réckweih ass bei villen Mënschen zum Problem am Alldag ginn. De Réck dréit eis awer duerch ganz d’Liewen. Dofir léiert dir verschidden Übungen a Beweegungen, déi iech hëllefe wäerten an déi och am Alldag ëmzesetze sinn. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/gymnastique-dorsale-k5-69h",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
     "id": "4f9d169e61e8",
@@ -2983,6 +3277,62 @@
     "reason": "texte en luxembourgeois (7 mots typiques)"
   },
   {
+    "id": "d672cd4463a5",
+    "title": "Yoga Cours zu Fouhren",
+    "start": "2027-03-24T18:30",
+    "end": "2027-03-24T19:30",
+    "venue": "Gemengesall Fouhren",
+    "address": "Kierchestrooss 18, 9461 Bëttel",
+    "description": "Eis Intentioun ass et eng roueg an offen Atmosphär ze schafen an där d’Wuelbefanne gestäerkt ka ginn. Duerch fléissend Beweegungen an eng bewosst Ootmung fanne mir Rou a schafen eng Paus vun eisem Alldag. Fir deelzehuelen braucht dir keng Virkenntnesser. Mir freeën eis! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-a-fouhren-MyGI11",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "2d643cfcbc86",
+    "title": "Den elektronesche Gesondheetsdossier",
+    "start": "2027-03-24T19:00",
+    "end": "2027-03-24T21:00",
+    "venue": "Centre Culturel Wilwerwiltz",
+    "address": "Op der Gare 7, L-9776 WILWERWILTZ",
+    "description": "My DSP Wat ass den DSP? Woufir gëtt e gebrauch? Wat sinn d’Virdeeler fir mech an d’Gesondheetsberuffler? Wéi benotzen ech en? A wéi ginn ech mengem Dokter Zougang? Wärend dësem Owend wäerten d’Experte vun der Agence eSanté all dës Froen an nach vill anerer beäntweren. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/le-dossier-de-soins-partage-3tqqY1",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (4 mots typiques)"
+  },
+  {
+    "id": "4ac925c08797",
+    "title": "Réckenturnen",
+    "start": "2027-03-25T09:30",
+    "end": "2027-03-25T10:30",
+    "venue": "Doennange",
+    "address": "Haaptstrooss 10, L-9745",
+    "description": "10 Eenheeten Réckweih ass bei villen Mënschen zum Problem am Alldag ginn. De Réck dréit eis awer duerch ganz d’Liewen. Dofir léiert dir verschidden Übungen a Beweegungen, déi iech hëllefe wäerten an déi och am Alldag ëmzesetze sinn. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/gymnastique-dorsale-k5-69h",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
+    "id": "7a93a310a17c",
+    "title": "Zesummen an de Restaurant",
+    "start": "2027-03-25T12:00",
+    "end": "2027-03-25T15:00",
+    "venue": "Restaurant De Griffel",
+    "address": "Haaptstrooss 15, 9360 Brandenbourg",
+    "description": "Dir huet Loscht iessen ze goen? Eemol de Mount gi mir zesummen an de Restaurant iessen, fir eng flott Zäit mateneen ze verbrengen! Wann dir Interessi huet, Froen oder iech umelle wëllt, da rufft eis un! Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/dejeuner-en-commun-au-restaurant-71DOzU",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (4 mots typiques)"
+  },
+  {
     "id": "278f61aed841",
     "title": "Sprachencafé",
     "start": "2027-03-25T18:00",
@@ -3171,8 +3521,8 @@
     "end": "",
     "venue": "Machera - Centre culturel Grevenmacher",
     "address": "Place du Marché aux Bestiaux 3, L-6731 Grevenmacher",
-    "description": "HMG & Pipers in Concert Legacy of the Celts Ancient Roots. Powerful Sounds. Timeless Emotions. When the Highlands Meet the Moselle! Déi wëll Schéinheet vun de schotteschen Highlands, déi mystesch Legenden aus Irland an déi rau Stëmmung an de Pubs – mat LEGACY OF THE CELTS bréngen d’Maacher Stadmusek an d'Spirit of the Highlands Pipes and Drums de Geescht vun der keltescher Kultur op d’Musel. Ënnert der musikalescher Leedung vum Steve Boehm a vum Sam Pitzen treffen zwou musikalesch Welten openeen: déi villfälteg Klangfaarwe vun enger innovativer Stadmusek an de charakteristesche Sound vun de schottesche Bagpipes an Drums. Vun der epescher Filmmusek aus Far and Away iwwer déi maträissend Rhythme vu Gaelforce bis hin zu de gefillvolle Melodie vun The Parting Glass an de majestéitesche Kläng vun Highland Cathedral – e musikalesche Programm, dee Geschichten erzielt, Landschaften zum Liewen erwächt an Emotiounen ervirrifft. Kommt mat op eng musikalesch Rees duerch déi faszinéierend Welt vun de Kelten, op där Traditioun an Innovatioun matenee verschmëlzen. Loosst Iech vun der Musek matrappe a genéisst en Owend voller Ofwiesslung, un deem de Geescht vun den Highlands duerch d’Wéngerte vun der Musel zitt. Feel the spirit. Experience the legacy.",
-    "url": "https://www.echo.lu/fr/experiences/legacy-of-the-celts-OrcWb4",
+    "description": "Legacy of the Celts Ancient Roots. Powerful Sounds. Timeless Emotions. When the Highlands Meet the Moselle! Déi wëll Schéinheet vun de schotteschen Highlands, déi mystesch Legenden aus Irland an déi rau Stëmmung an de Pubs – mat LEGACY OF THE CELTS bréngen d’Maacher Stadmusek an d’Spirit of the Highlands Pipes & Drums de Geescht vun der keltescher Kultur op d’Musel. Ënnert der musikalescher Leedung vum Steve Boehm a vum Sam Pitzen treffen zwou musikalesch Welten openeen: déi villfälteg Klangfaarwe vun enger innovativer Stadmusek an de charakteristesche Sound vun de schottesche Bagpipes an Drums. Vun der epescher Filmmusek aus Far and Away iwwer déi maträissend Rhythme vu Gaelforce bis hin zu de gefillvolle Melodie vun The Parting Glass an de majestéitesche Kläng vun Highland Cathedral – e musikalesche Programm, dee Geschichten erzielt, Landschaften zum Liewen erwächt an Emotiounen ervirrifft. Kommt mat op eng musikalesch Rees duerch déi faszinéierend Welt vun de Kelten, op där Traditioun an Innovatioun matenee verschmëlzen. Loosst Iech vun der Musek matrappe a genéisst en Owend voller Ofwiesslung, un deem de Geescht vun den Highlands duerch d’Wéngerte vun der Musel zitt. Feel the spirit. Experience the legacy.",
+    "url": "https://www.echo.lu/fr/experiences/legacy-of-the-celts-yS1-D8",
     "source": "ECHO API (officielle)",
     "echo": true,
     "status": "confirmé",

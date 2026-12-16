@@ -2,6 +2,26 @@
   "verifier": [],
   "sauver": [
     {
+      "id": "0293159792df",
+      "title": "Mosaik-Kreatives Serviertablett gestalten",
+      "start": "2027-01-21T15:00",
+      "end": "2027-01-21T17:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/table-en-mosaique-xmO1xt",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kreativwerkstatt In diesem dreiteiligen Kurs gestalten Sie Ihr persönliches Serviertablett oder Beistelltisch aus Holz. Zunächst wird das Tablett / der Tisch zusammengebaut, anschließend können Sie Ihrer Kreativität freien Lauf lassen und es mit bunt"
+    },
+    {
+      "id": "b5f9414c100f",
+      "title": "Mosaik-Kreatives Serviertablett gestalten",
+      "start": "2027-01-28T15:00",
+      "end": "2027-01-28T17:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/table-en-mosaique-xmO1xt",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Kreativwerkstatt In diesem dreiteiligen Kurs gestalten Sie Ihr persönliches Serviertablett oder Beistelltisch aus Holz. Zunächst wird das Tablett / der Tisch zusammengebaut, anschließend können Sie Ihrer Kreativität freien Lauf lassen und es mit bunt"
+    },
+    {
       "id": "281267c37edc",
       "title": "Jährliche Generalversammlung",
       "start": "2026-12-16T19:00",
@@ -112,6 +132,46 @@
       "snippet": "🎉 Großes Hüpfburgen-Event für Kinder! 🎉 Freut euch auf viele tolle Hüpfburgen für Kinder jeden Alters! 🤩 Für Essen und Getränke ist bestens gesorgt. 🍔🥤 🚫 Das Mitbringen von eigenem Picknick ist nicht erlaubt. 👨‍👩‍👧 Kinder dürfen nur in Begleitung und"
     },
     {
+      "id": "addeb0cf5aed",
+      "title": "Wandern (12km)",
+      "start": "2027-01-06T09:30",
+      "end": "2027-12-15T12:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/wandern-12km-BsJecZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Unsere Wandergruppe trifft sich jeden Mittwoch zur gemeinsamen Wanderung. Bei den Wanderungen können Sie sich der Gruppe morgens (10km) anschließen. Zum Mittagessen kehrt die Gruppe in ein Restaurant in der Gegend ein."
+    },
+    {
+      "id": "0954c7253ada",
+      "title": "Wandern (6-8km)",
+      "start": "2027-01-07T14:00",
+      "end": "2027-12-16T16:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/groupe-de-marche-12km-vWigYx",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Jeden Donnerstag treffen wir uns zu einer Wandertour von 6-8km. Gerne können Sie sich der Gruppe anschließen."
+    },
+    {
+      "id": "5b936d9b9c31",
+      "title": "PULSE - Cirque & Danse",
+      "start": "2027-01-21T18:30",
+      "end": "",
+      "venue": "Lycée Ermesinde",
+      "url": "https://www.echo.lu/fr/experiences/pulse-cirque-danse-AGxzkz",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Circles - Lycée Ermesinde PULSE – Zirkus & Tanz Ein Herzschlag, ein Impuls, eine Bewegung ... PULSE ist die Energie, die uns antreibt, verbindet und in Bewegung bringt. Der traditionelle Cirque intergalactique des Lycée Ermesinde, eine moderne Zirkus"
+    },
+    {
+      "id": "cb17b0252741",
+      "title": "PULSE - Cirque & Danse",
+      "start": "2027-01-22T18:30",
+      "end": "",
+      "venue": "Lycée Ermesinde",
+      "url": "https://www.echo.lu/fr/experiences/pulse-cirque-danse-AGxzkz",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Circles - Lycée Ermesinde PULSE – Zirkus & Tanz Ein Herzschlag, ein Impuls, eine Bewegung ... PULSE ist die Energie, die uns antreibt, verbindet und in Bewegung bringt. Der traditionelle Cirque intergalactique des Lycée Ermesinde, eine moderne Zirkus"
+    },
+    {
       "id": "3564519f9459",
       "title": "GALA-KONZERT 2027",
       "start": "2027-01-23T20:00",
@@ -132,6 +192,16 @@
       "snippet": "Der Kursleiter zeigt Ihnen Schritt für Schritt wie Sie später zuhause ein Fotobuch entwerfen und dieses dann bei CEWE bestellen können. Mit dem Fotobuch-Anbieter CEWE, der bekannt ist für seine hervorragende Qualität, werden die digitalen Bilder einf"
     },
     {
+      "id": "4250adcaef76",
+      "title": "Smartphone-Café",
+      "start": "2027-01-26T14:00",
+      "end": "2027-01-26T17:00",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/smartphone-cafe-Uh-PxH",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Hilfe bei Smartphone, Tablet, Laptop Haben Sie Fragen zu Ihren digitalen Geräten, möchten Sie mehr über Ihr Smartphone, Tablet, Laptop ... erfahren? Sie brauchen Hilfe bei Ihrem Smartphone, Tablet, PC, Laptop ... und wollen mehr wissen über die Bedie"
+    },
+    {
       "id": "5a59cdc7c466",
       "title": "Abstrakte, expressive Acrylmalerei",
       "start": "2027-01-30T10:00",
@@ -140,6 +210,16 @@
       "url": "https://www.echo.lu/fr/experiences/peinture-acrylique-abstraite-hXiZsY",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "\"Von der kreativen Unordnung zur gelungenen Komposition\" In diesem Workshop liegt der Fokus auf spontaner und intuitiver Malerei. Wir experimentieren mit verschiedenen Farben und Techniken, ohne vorher festgelegte Vorstellungen zu haben. Erst nach de"
+    },
+    {
+      "id": "6e9f48428415",
+      "title": "Workshop MyGuichet.lu & Guichet.lu",
+      "start": "2027-02-02T19:00",
+      "end": "2027-02-02T21:00",
+      "venue": "Centre Culturel Wilwerwiltz",
+      "url": "https://www.echo.lu/fr/experiences/workshop-myguichet-lu-guichet-lu-LCR_hz",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "„Behördengänge online erledigen“ Die digitale Transformation wirkt sich auf viele Bereiche aus. Mit den Plattformen Guichet.lu bzw. MyGuichet.lu soll dieser Entwicklung Rechnung getragen werden. Doch um was handelt es sich hierbei? Welche Funktionen "
     },
     {
       "id": "6d17eddec267",
@@ -160,6 +240,16 @@
       "url": "https://www.echo.lu/fr/experiences/wine-cheese-enjoy-mureV4",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Weinerlebnisse an der Luxemburger Mosel Ein genussvoller Abend \"Wine Cheese Enjoy* auf dem Weingut Mathis Bastian – Luxemburgische Mosel Erleben Sie einen genussvollen Abend auf unserem Familienweingut! Freuen Sie sich auf ein Glas Luxemburger Créman"
+    },
+    {
+      "id": "2e024b7f408a",
+      "title": "Schneekönigin - das Musical",
+      "start": "2027-02-19T17:00",
+      "end": "",
+      "venue": "TRIFOLION Echternach",
+      "url": "https://www.echo.lu/fr/experiences/schneekonigin-das-musical-7xckSl",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zwischen Traumwelt und Wirklichkeit: Im Musical-Highlight „Schneekönigin“ wird das Publikum Teil eines spannenden Abenteuers mit zauberhaften Wesen und unbegrenzten Möglichkeiten. Eigens komponierte Musicalsongs, jede Menge Humor und ganz viel Herz s"
     },
     {
       "id": "4faea5080f57",
@@ -242,6 +332,126 @@
       "snippet": "Probe 🌈🎤 Feiert die Vielfalt und werdet Teil des Queer Choir Luxembourg! Du singst gerne und/oder spielst ein Instrument und möchtest dabei helfen, den Queer Choir in Luxemburg wieder zum Leben zu erwecken? Du träumst davon, auf der Bühne zu stehen? "
     },
     {
+      "id": "bb56623738ce",
+      "title": "Smartphone-Café",
+      "start": "2027-02-26T14:00",
+      "end": "2027-02-26T17:00",
+      "venue": "Centre Culturel \"Plaz fir all\"",
+      "url": "https://www.echo.lu/fr/experiences/smartphone-cafe-Kc_qcK",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Hilfe bei Smartphone, Tablet, Laptop Haben Sie Fragen zu Ihren digitalen Geräten, möchten Sie mehr über Ihr Smartphone, Tablet, Laptop ... erfahren? Sie brauchen Hilfe bei Ihrem Smartphone, Tablet, PC, Laptop ... und wollen mehr wissen über die Bedie"
+    },
+    {
+      "id": "b65ad39c3e77",
+      "title": "Meditation - ein Weg der inneren Freiheit",
+      "start": "2027-01-11T19:15",
+      "end": "2027-01-11T20:45",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
+    },
+    {
+      "id": "d1e4ae83b354",
+      "title": "Meditation - ein Weg der inneren Freiheit",
+      "start": "2027-01-18T19:15",
+      "end": "2027-01-18T20:45",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
+    },
+    {
+      "id": "d39153409529",
+      "title": "Meditation - ein Weg der inneren Freiheit",
+      "start": "2027-01-25T19:15",
+      "end": "2027-01-25T20:45",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
+    },
+    {
+      "id": "58330f64c982",
+      "title": "Meditation - ein Weg der inneren Freiheit",
+      "start": "2027-02-01T19:15",
+      "end": "2027-02-01T20:45",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
+    },
+    {
+      "id": "4c5ff3618450",
+      "title": "Meditation - ein Weg der inneren Freiheit",
+      "start": "2027-02-15T19:15",
+      "end": "2027-02-15T20:45",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
+    },
+    {
+      "id": "f31f3ccbcddf",
+      "title": "Meditation - ein Weg der inneren Freiheit",
+      "start": "2027-02-22T19:15",
+      "end": "2027-02-22T20:45",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
+    },
+    {
+      "id": "c5d5f416a33c",
+      "title": "Meditation - ein Weg der inneren Freiheit",
+      "start": "2027-03-01T19:15",
+      "end": "2027-03-01T20:45",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
+    },
+    {
+      "id": "cf5519f1b92c",
+      "title": "Meditation - ein Weg der inneren Freiheit",
+      "start": "2027-03-08T19:15",
+      "end": "2027-03-08T20:45",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
+    },
+    {
+      "id": "abe0dd2d06c1",
+      "title": "Meditation - ein Weg der inneren Freiheit",
+      "start": "2027-03-15T19:15",
+      "end": "2027-03-15T20:45",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
+    },
+    {
+      "id": "7a4556de6cda",
+      "title": "Entspannung in der Salzgrotte \"Harmony\" in St. Vith",
+      "start": "2027-03-16T10:00",
+      "end": "2027-03-16T11:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/session-de-relaxation-dans-la-saline-harmony-a-st-vith-1mNNV4",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die Salzgrotte in St. Vith bietet eine wohltuende Atmosphäre und eine erholsame Auszeit vom Alltag. Besonders in den kalten Wintermonaten lädt sie dazu ein, der Kälte zu entfliehen und in eine angenehme, entspannende Umgebung einzutauchen. Die salzha"
+    },
+    {
+      "id": "3db829a1e0d4",
+      "title": "Osterdekoration mit Monique",
+      "start": "2027-03-17T19:00",
+      "end": "2027-03-17T21:00",
+      "venue": "Centre Culturel Hosingen",
+      "url": "https://www.echo.lu/fr/experiences/osterdekoration-mit-monique-8XD6OY",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Mit Blumen, frischem Grün, Federn und kleinen Ostereiern gestaltest du ein fröhliches Frühlingsarrangement. Komm vorbei, lass deiner Kreativität freien Lauf und kreiere dein ganz persönliches Osterkunstwerk! Umeldung / Anmeldung / Inscription Club Ha"
+    },
+    {
       "id": "debb7a739bf5",
       "title": "Keramikatelier für den Frühling",
       "start": "2027-03-20T10:00",
@@ -250,6 +460,106 @@
       "url": "https://www.echo.lu/fr/experiences/atelier-de-ceramique-pour-noel-SsAWuJ",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "1. Datum: Unter fachlicher Anleitung modellieren Sie hier aus Ton Ihr persönliches Kunstwerk für den Frühling. Anschließend wird das Werk getrocknet und gebrannt. 2. Datum: Beim zweiten Termin verleihen Sie Ihrem gebrannten Keramikstück mit verschied"
+    },
+    {
+      "id": "dbde136d23c2",
+      "title": "Zumba",
+      "start": "2027-01-11T19:00",
+      "end": "2027-01-11T20:00",
+      "venue": "Gemeindesaal Fouhren",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-Ssj0bI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mam Mike ZUMBA GOLD bietet ein ganzheitliches Training zum Rhythmus latein-amerikanischer Musik. Zumba Gold kann in jedem Alter erlernt werden. Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. "
+    },
+    {
+      "id": "9463b2145c51",
+      "title": "Zumba",
+      "start": "2027-01-18T19:00",
+      "end": "2027-01-18T20:00",
+      "venue": "Gemeindesaal Fouhren",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-Ssj0bI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mam Mike ZUMBA GOLD bietet ein ganzheitliches Training zum Rhythmus latein-amerikanischer Musik. Zumba Gold kann in jedem Alter erlernt werden. Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. "
+    },
+    {
+      "id": "99c095db102c",
+      "title": "Zumba",
+      "start": "2027-01-25T19:00",
+      "end": "2027-01-25T20:00",
+      "venue": "Gemeindesaal Fouhren",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-Ssj0bI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mam Mike ZUMBA GOLD bietet ein ganzheitliches Training zum Rhythmus latein-amerikanischer Musik. Zumba Gold kann in jedem Alter erlernt werden. Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. "
+    },
+    {
+      "id": "1a2858963bee",
+      "title": "Zumba",
+      "start": "2027-02-01T19:00",
+      "end": "2027-02-01T20:00",
+      "venue": "Gemeindesaal Fouhren",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-Ssj0bI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mam Mike ZUMBA GOLD bietet ein ganzheitliches Training zum Rhythmus latein-amerikanischer Musik. Zumba Gold kann in jedem Alter erlernt werden. Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. "
+    },
+    {
+      "id": "f49eedd8364b",
+      "title": "Zumba",
+      "start": "2027-02-15T19:00",
+      "end": "2027-02-15T20:00",
+      "venue": "Gemeindesaal Fouhren",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-Ssj0bI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mam Mike ZUMBA GOLD bietet ein ganzheitliches Training zum Rhythmus latein-amerikanischer Musik. Zumba Gold kann in jedem Alter erlernt werden. Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. "
+    },
+    {
+      "id": "f9122f186677",
+      "title": "Zumba",
+      "start": "2027-02-22T19:00",
+      "end": "2027-02-22T20:00",
+      "venue": "Gemeindesaal Fouhren",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-Ssj0bI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mam Mike ZUMBA GOLD bietet ein ganzheitliches Training zum Rhythmus latein-amerikanischer Musik. Zumba Gold kann in jedem Alter erlernt werden. Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. "
+    },
+    {
+      "id": "79bd8c71ccd6",
+      "title": "Zumba",
+      "start": "2027-03-01T19:00",
+      "end": "2027-03-01T20:00",
+      "venue": "Gemeindesaal Fouhren",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-Ssj0bI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mam Mike ZUMBA GOLD bietet ein ganzheitliches Training zum Rhythmus latein-amerikanischer Musik. Zumba Gold kann in jedem Alter erlernt werden. Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. "
+    },
+    {
+      "id": "a97e598d62bc",
+      "title": "Zumba",
+      "start": "2027-03-08T19:00",
+      "end": "2027-03-08T20:00",
+      "venue": "Gemeindesaal Fouhren",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-Ssj0bI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mam Mike ZUMBA GOLD bietet ein ganzheitliches Training zum Rhythmus latein-amerikanischer Musik. Zumba Gold kann in jedem Alter erlernt werden. Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. "
+    },
+    {
+      "id": "232f693ea5e5",
+      "title": "Zumba",
+      "start": "2027-03-15T19:00",
+      "end": "2027-03-15T20:00",
+      "venue": "Gemeindesaal Fouhren",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-Ssj0bI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mam Mike ZUMBA GOLD bietet ein ganzheitliches Training zum Rhythmus latein-amerikanischer Musik. Zumba Gold kann in jedem Alter erlernt werden. Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. "
+    },
+    {
+      "id": "dfb0dbb259c3",
+      "title": "Zumba",
+      "start": "2027-03-22T19:00",
+      "end": "2027-03-22T20:00",
+      "venue": "Gemeindesaal Fouhren",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-Ssj0bI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "mam Mike ZUMBA GOLD bietet ein ganzheitliches Training zum Rhythmus latein-amerikanischer Musik. Zumba Gold kann in jedem Alter erlernt werden. Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. "
     },
     {
       "id": "630baedadc01",
@@ -492,6 +802,206 @@
       "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
     },
     {
+      "id": "73dd6131b049",
+      "title": "Nähkurs",
+      "start": "2027-01-12T19:00",
+      "end": "2027-01-12T21:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
+    },
+    {
+      "id": "fd9d6be0c553",
+      "title": "Nähkurs",
+      "start": "2027-01-19T19:00",
+      "end": "2027-01-19T21:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
+    },
+    {
+      "id": "e68e964320e7",
+      "title": "Nähkurs",
+      "start": "2027-01-26T19:00",
+      "end": "2027-01-26T21:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
+    },
+    {
+      "id": "7005853b4326",
+      "title": "Nähkurs",
+      "start": "2027-02-02T19:00",
+      "end": "2027-02-02T21:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
+    },
+    {
+      "id": "bcc68463c659",
+      "title": "Nähkurs",
+      "start": "2027-02-16T19:00",
+      "end": "2027-02-16T21:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
+    },
+    {
+      "id": "48d172766a22",
+      "title": "Nähkurs",
+      "start": "2027-02-23T19:00",
+      "end": "2027-02-23T21:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
+    },
+    {
+      "id": "1169e27852d6",
+      "title": "Nähkurs",
+      "start": "2027-03-02T19:00",
+      "end": "2027-03-02T21:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
+    },
+    {
+      "id": "1678ddc4b4a2",
+      "title": "Nähkurs",
+      "start": "2027-03-09T19:00",
+      "end": "2027-03-09T21:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
+    },
+    {
+      "id": "a1a7994b06e6",
+      "title": "Nähkurs",
+      "start": "2027-03-16T19:00",
+      "end": "2027-03-16T21:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
+    },
+    {
+      "id": "9ad2e0b79a75",
+      "title": "Nähkurs",
+      "start": "2027-03-23T19:00",
+      "end": "2027-03-23T21:00",
+      "venue": "Club Haus op der Heed",
+      "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
+    },
+    {
+      "id": "aee310fa092c",
+      "title": "Pilates Vianden",
+      "start": "2027-01-14T18:30",
+      "end": "2027-01-14T19:30",
+      "venue": "Centre Culturel Larei Vianden",
+      "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anme"
+    },
+    {
+      "id": "a80bfed39b8a",
+      "title": "Pilates Vianden",
+      "start": "2027-01-21T18:30",
+      "end": "2027-01-21T19:30",
+      "venue": "Centre Culturel Larei Vianden",
+      "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anme"
+    },
+    {
+      "id": "cfa9a9326c28",
+      "title": "Pilates Vianden",
+      "start": "2027-01-28T18:30",
+      "end": "2027-01-28T19:30",
+      "venue": "Centre Culturel Larei Vianden",
+      "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anme"
+    },
+    {
+      "id": "efa1957155aa",
+      "title": "Pilates Vianden",
+      "start": "2027-02-04T18:30",
+      "end": "2027-02-04T19:30",
+      "venue": "Centre Culturel Larei Vianden",
+      "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anme"
+    },
+    {
+      "id": "0f7135c5e4e0",
+      "title": "Pilates Vianden",
+      "start": "2027-02-18T18:30",
+      "end": "2027-02-18T19:30",
+      "venue": "Centre Culturel Larei Vianden",
+      "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anme"
+    },
+    {
+      "id": "82237607bfa6",
+      "title": "Pilates Vianden",
+      "start": "2027-02-25T18:30",
+      "end": "2027-02-25T19:30",
+      "venue": "Centre Culturel Larei Vianden",
+      "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anme"
+    },
+    {
+      "id": "bfa191274d1f",
+      "title": "Pilates Vianden",
+      "start": "2027-03-04T18:30",
+      "end": "2027-03-04T19:30",
+      "venue": "Centre Culturel Larei Vianden",
+      "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anme"
+    },
+    {
+      "id": "3930d611083e",
+      "title": "Pilates Vianden",
+      "start": "2027-03-11T18:30",
+      "end": "2027-03-11T19:30",
+      "venue": "Centre Culturel Larei Vianden",
+      "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anme"
+    },
+    {
+      "id": "0f9c05de18c5",
+      "title": "Pilates Vianden",
+      "start": "2027-03-18T18:30",
+      "end": "2027-03-18T19:30",
+      "venue": "Centre Culturel Larei Vianden",
+      "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anme"
+    },
+    {
+      "id": "66c0397b575c",
+      "title": "Pilates Vianden",
+      "start": "2027-03-25T18:30",
+      "end": "2027-03-25T19:30",
+      "venue": "Centre Culturel Larei Vianden",
+      "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anme"
+    },
+    {
       "id": "fad7d23d1df2",
       "title": "Klassisches Yoga in Putscheid",
       "start": "2027-03-11T19:00",
@@ -520,6 +1030,106 @@
       "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
+    },
+    {
+      "id": "2ba9b841f8ce",
+      "title": "Weniger Stress - Mehr Lebensqualität",
+      "start": "2027-01-14T19:00",
+      "end": "2027-01-14T20:00",
+      "venue": "16, op der Strooss",
+      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
+    },
+    {
+      "id": "bd96cb8a4171",
+      "title": "Weniger Stress - Mehr Lebensqualität",
+      "start": "2027-01-21T19:00",
+      "end": "2027-01-21T20:00",
+      "venue": "16, op der Strooss",
+      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
+    },
+    {
+      "id": "2b1ddd1b4d4f",
+      "title": "Weniger Stress - Mehr Lebensqualität",
+      "start": "2027-01-28T19:00",
+      "end": "2027-01-28T20:00",
+      "venue": "16, op der Strooss",
+      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
+    },
+    {
+      "id": "7d83d80f54ac",
+      "title": "Weniger Stress - Mehr Lebensqualität",
+      "start": "2027-02-04T19:00",
+      "end": "2027-02-04T20:00",
+      "venue": "16, op der Strooss",
+      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
+    },
+    {
+      "id": "d3e1daa0ee93",
+      "title": "Weniger Stress - Mehr Lebensqualität",
+      "start": "2027-02-18T19:00",
+      "end": "2027-02-18T20:00",
+      "venue": "16, op der Strooss",
+      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
+    },
+    {
+      "id": "2b7fcb3c5fdb",
+      "title": "Weniger Stress - Mehr Lebensqualität",
+      "start": "2027-02-25T19:00",
+      "end": "2027-02-25T20:00",
+      "venue": "16, op der Strooss",
+      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
+    },
+    {
+      "id": "50abaaef3d39",
+      "title": "Weniger Stress - Mehr Lebensqualität",
+      "start": "2027-03-04T19:00",
+      "end": "2027-03-04T20:00",
+      "venue": "16, op der Strooss",
+      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
+    },
+    {
+      "id": "b2660325885b",
+      "title": "Weniger Stress - Mehr Lebensqualität",
+      "start": "2027-03-11T19:00",
+      "end": "2027-03-11T20:00",
+      "venue": "16, op der Strooss",
+      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
+    },
+    {
+      "id": "c9429ca8518e",
+      "title": "Weniger Stress - Mehr Lebensqualität",
+      "start": "2027-03-18T19:00",
+      "end": "2027-03-18T20:00",
+      "venue": "16, op der Strooss",
+      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
+    },
+    {
+      "id": "1d4f23cb435d",
+      "title": "Weniger Stress - Mehr Lebensqualität",
+      "start": "2027-03-25T19:00",
+      "end": "2027-03-25T20:00",
+      "venue": "16, op der Strooss",
+      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
     },
     {
       "id": "892282a9101e",
@@ -590,6 +1200,106 @@
       "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die"
+    },
+    {
+      "id": "d3d86b352e70",
+      "title": "Zumba",
+      "start": "2027-01-19T19:30",
+      "end": "2027-01-19T20:30",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-DXjHER",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. Es stärkt das Herz-Kreislauf-System, verbessert die Koordination und macht dabei richtig Spaß! Ideal für alle Fitnesslevel, bietet Zumba ein eff"
+    },
+    {
+      "id": "d8c4d8f16b12",
+      "title": "Zumba",
+      "start": "2027-01-26T19:30",
+      "end": "2027-01-26T20:30",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-DXjHER",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. Es stärkt das Herz-Kreislauf-System, verbessert die Koordination und macht dabei richtig Spaß! Ideal für alle Fitnesslevel, bietet Zumba ein eff"
+    },
+    {
+      "id": "ae6dd602bd9c",
+      "title": "Zumba",
+      "start": "2027-02-02T19:30",
+      "end": "2027-02-02T20:30",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-DXjHER",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. Es stärkt das Herz-Kreislauf-System, verbessert die Koordination und macht dabei richtig Spaß! Ideal für alle Fitnesslevel, bietet Zumba ein eff"
+    },
+    {
+      "id": "28fbff4fddd2",
+      "title": "Zumba",
+      "start": "2027-02-16T19:30",
+      "end": "2027-02-16T20:30",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-DXjHER",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. Es stärkt das Herz-Kreislauf-System, verbessert die Koordination und macht dabei richtig Spaß! Ideal für alle Fitnesslevel, bietet Zumba ein eff"
+    },
+    {
+      "id": "3e79789eb23c",
+      "title": "Zumba",
+      "start": "2027-02-23T19:30",
+      "end": "2027-02-23T20:30",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-DXjHER",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. Es stärkt das Herz-Kreislauf-System, verbessert die Koordination und macht dabei richtig Spaß! Ideal für alle Fitnesslevel, bietet Zumba ein eff"
+    },
+    {
+      "id": "5b7eb33b871b",
+      "title": "Zumba",
+      "start": "2027-03-02T19:30",
+      "end": "2027-03-02T20:30",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-DXjHER",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. Es stärkt das Herz-Kreislauf-System, verbessert die Koordination und macht dabei richtig Spaß! Ideal für alle Fitnesslevel, bietet Zumba ein eff"
+    },
+    {
+      "id": "3e9d38a49432",
+      "title": "Zumba",
+      "start": "2027-03-09T19:30",
+      "end": "2027-03-09T20:30",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-DXjHER",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. Es stärkt das Herz-Kreislauf-System, verbessert die Koordination und macht dabei richtig Spaß! Ideal für alle Fitnesslevel, bietet Zumba ein eff"
+    },
+    {
+      "id": "2adfed49f3b5",
+      "title": "Zumba",
+      "start": "2027-03-16T19:30",
+      "end": "2027-03-16T20:30",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-DXjHER",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. Es stärkt das Herz-Kreislauf-System, verbessert die Koordination und macht dabei richtig Spaß! Ideal für alle Fitnesslevel, bietet Zumba ein eff"
+    },
+    {
+      "id": "e2d5ea98c6b3",
+      "title": "Zumba",
+      "start": "2027-03-23T19:30",
+      "end": "2027-03-23T20:30",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-DXjHER",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. Es stärkt das Herz-Kreislauf-System, verbessert die Koordination und macht dabei richtig Spaß! Ideal für alle Fitnesslevel, bietet Zumba ein eff"
+    },
+    {
+      "id": "c46e7be5fbed",
+      "title": "Zumba",
+      "start": "2027-03-30T19:30",
+      "end": "2027-03-30T20:30",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/zumba-gold-DXjHER",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zumba ist ein Tanz-Fitness-Programm, das lateinamerikanische Rhythmen mit einfachen Schritten kombiniert. Es stärkt das Herz-Kreislauf-System, verbessert die Koordination und macht dabei richtig Spaß! Ideal für alle Fitnesslevel, bietet Zumba ein eff"
     },
     {
       "id": "f6ec372728b8",
@@ -690,6 +1400,16 @@
       "url": "https://www.echo.lu/fr/experiences/pleymo-GqTjkZ",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "[TEMPLE OF METAL] Venue: Rockhal Club Configuration: Standing Promoter: Rockhal Doors: 20:00 About Pleymo est un groupe français de nu metal formé en 1997, connu pour son énergie brute et ses influences mêlant rock, métal et hip-hop. 250 000 albums v"
+    },
+    {
+      "id": "e01a7435e741",
+      "title": "SKY FULL OF STARS",
+      "start": "2028-02-05T20:30",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/sky-full-of-stars-ts4Chn",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Stadionhymnen, gefühlvolle Balladen, eingängige Ohrwurm-Melodien. All das beschreibt die grenzenlose und farbenfrohe Welt von COLDPLAY, einer der erfolgreichsten Bands des 21. Jahrhunderts. Als erfahrene Livemusiker aus den verschiedensten Genres ver"
     },
     {
       "id": "00ca3a16b304",
