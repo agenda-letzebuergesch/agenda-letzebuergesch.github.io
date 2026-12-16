@@ -2213,6 +2213,20 @@
     "reason": "texte en luxembourgeois (5 mots typiques)"
   },
   {
+    "id": "cb6bcc0c8efa",
+    "title": "Aromatherapie",
+    "start": "2027-02-26T19:00",
+    "end": "2027-02-26T21:00",
+    "venue": "Centre Médical Wincrange",
+    "address": "Haaptstrooss 43, 9780",
+    "description": "Boost your System with essential oils Mir genéissen ee Gesiichtsdampfbad, eng Gesiichtsmask, Übunge vir eis Hormoner a Schwong an a Balance ze bréngen …..., eng kleng Meditatioun a kucken einfach mol no eisem Wuelbefannen ! Hei gees du mat dengem eegnen, personaliséierte Gesiichtsserum heem de mir zesummen am „Do it yourself“ Deel maachen. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/aromatherapie-pz4DP8",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "f19eb72d5cbd",
     "title": "Kabaret Sténkdéier",
     "start": "2027-02-26T20:00",
@@ -2325,6 +2339,48 @@
     "reason": "texte en luxembourgeois (9 mots typiques)"
   },
   {
+    "id": "85983ffc3b5e",
+    "title": "Visitt vun der Hotelschoul zu Dikkrich",
+    "start": "2027-03-02T12:00",
+    "end": "2027-03-02T14:00",
+    "venue": "École d'Hôtellerie et de Tourisme du Luxembourg, Campus Diekirch",
+    "address": "Joseph Merten 19, 9257 Diekirch",
+    "description": "Lassen Sie sich zum Mittagessen in der École d’Hôtellerie et de Tourisme du Luxembourg (EHTL) in Diekirch kulinarisch verwöhnen und erkunden Sie danach, was sich hinter den Türen des Hauses abspielt. Hier werden angehende Köche, Restaurantfachleute, Hotelmanager und Tourismusprofis ausgebildet. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/visite-de-l-ecole-hoteliere-de-diekirch-XncupI",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "af19c85a96d0",
+    "title": "Endlich Gitarre spielen",
+    "start": "2027-03-02T18:30",
+    "end": "2027-03-02T19:30",
+    "venue": "Salle des fêtes Bastendorf",
+    "address": "Haaptstrooss 6, L-9350 BASTENDORF",
+    "description": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die wichtigsten Grundlagen, um schon bald deine ersten Songs spielen zu können. Kursinhalte: • Die wichtigsten Akkorde – Aufbau, Grifftechnik und Anwendung • Rhythmus verstehen, lesen und in Strumming-Patterns umsetzen • Gängige Akkordfolgen bekannter Songs • Kleine Gruppe mit maximal 6 Teilnehmenden für eine individuelle Betreuung • Lehrmaterial inklusive Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "313521235b08",
+    "title": "Klassisches Yoga",
+    "start": "2027-03-02T19:00",
+    "end": "2027-03-02T20:00",
+    "venue": "Judo-Saal Wincrange",
+    "address": "Haaptstrooss 27, L-9780",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "f74998ed437e",
     "title": "Är Passioun, Äre Wee an d'Selbststännegkeet",
     "start": "2027-03-03T18:00",
@@ -2365,6 +2421,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (7 mots typiques)"
+  },
+  {
+    "id": "d98703fc9c2f",
+    "title": "Klassisches Yoga in Putscheid",
+    "start": "2027-03-04T19:00",
+    "end": "2027-03-04T20:00",
+    "venue": "Centre Culturel Putscheid",
+    "address": "Neit Wunnen 1, 9462",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "658009bebf40",
@@ -2449,6 +2519,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "8355b0e79943",
+    "title": "Keramikatelier für den Frühling",
+    "start": "2027-03-06T10:00",
+    "end": "2027-03-06T13:00",
+    "venue": "atelier mol-mol",
+    "address": "Haapstrooss 7b, L-9360 BRANDENBOURG",
+    "description": "1. Datum: Unter fachlicher Anleitung modellieren Sie hier aus Ton Ihr persönliches Kunstwerk für den Frühling. Anschließend wird das Werk getrocknet und gebrannt. 2. Datum: Beim zweiten Termin verleihen Sie Ihrem gebrannten Keramikstück mit verschiedenen Glasuren den letzten Schliff. Nach dem Glasieren wird das Werk erneut gebrannt. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/atelier-de-ceramique-pour-noel-SsAWuJ",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "1c01fa327a7a",
