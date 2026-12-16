@@ -1064,6 +1064,20 @@
     "reason": "texte en luxembourgeois (3 mots typiques)"
   },
   {
+    "id": "8462c56572c8",
+    "title": "TORTÜ",
+    "start": "2027-01-22T20:00",
+    "end": "2027-01-22T23:00",
+    "venue": "Ancien Cinéma Vianden",
+    "address": "Grand-rue 23, L-9410 Vianden",
+    "description": "LIVE CONCERT Tortü , Marie Weis (Gesang, Klavier, Bariton-Ukulele) und Pascal Burbach (Schlagzeug, Glockenspiel), spielen akustische und ehrliche Musik. Durch Ritterkämpfe, in denen es um schwere Entscheidungen geht, demütig geschriebene Briefe an das Zukunfts-Ich und die völlige Bewunderung für die Naturgesetze nehmen sie durch Klang und Text in vier Sprachen das Publikum mit auf ihren abwechslungsreichen Weg. Mal zart und leise, mal kindlich verspielt, mal ernst, mal laut und gesellschaftskritisch; Tortü schreitet langsam aber sicher durch die klanglichen Kunstwerke, in denen sie ihre eigene und die äußere Welt verbinden. Nach Auftritten mit BETWEEN SHELVES, stellt Marie Weis ihr neues Projekt TORTÜ wieder im Ancien Cinéma vor.",
+    "url": "https://www.echo.lu/fr/experiences/tortu-dfzqVt",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "75b56a4e8321",
     "title": "'t ass net ze gleewen",
     "start": "2027-01-22T20:00",
@@ -1086,6 +1100,20 @@
     "address": "rue St. Joseph 1, L-1838 LUXEMBOURG",
     "description": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt.",
     "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "99b9a8d89e4d",
+    "title": "Schoulfoire vun de Lycéeën aus der Nordstad",
+    "start": "2027-01-23T09:00",
+    "end": "2027-01-23T12:30",
+    "venue": "Däichhal Ettelbruck",
+    "address": "rue du Deich 6, L-9012 ETTELBRUCK",
+    "description": "Foire des lycées de la Nordstad pour les élèves du cycle 4 Destinée aux élèves du cycle 4 et à leurs parents, la Foire des lycées de la Nordstad offre la possibilité de découvrir les établissements scolaires de la région, d’échanger avec leurs équipes et de s’informer sur les parcours proposés ainsi que sur le passage de l’enseignement fondamental à l’enseignement secondaire. Sont présents : le Lycée classique de Diekirch, le Nordstad-Lycée, le Lycée technique d’Ettelbruck, le Lycée technique agricole et l’École privée Sainte-Anne , ainsi que les internats de Diekirch et d’Ettelbruck.",
+    "url": "https://www.echo.lu/fr/experiences/schoulfoire-vun-de-lyceeen-aus-der-nordstad-EOrfC5",
     "source": "ECHO API (officielle)",
     "echo": true,
     "status": "confirmé",
@@ -1275,6 +1303,20 @@
     "reason": "lb déclaré + mention explicite dans le texte"
   },
   {
+    "id": "d1c827410842",
+    "title": "Endlich Gitarre spielen",
+    "start": "2027-01-26T18:30",
+    "end": "2027-01-26T19:30",
+    "venue": "Salle des fêtes Bastendorf",
+    "address": "Haaptstrooss 6, L-9350 BASTENDORF",
+    "description": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die wichtigsten Grundlagen, um schon bald deine ersten Songs spielen zu können. Kursinhalte: • Die wichtigsten Akkorde – Aufbau, Grifftechnik und Anwendung • Rhythmus verstehen, lesen und in Strumming-Patterns umsetzen • Gängige Akkordfolgen bekannter Songs • Kleine Gruppe mit maximal 6 Teilnehmenden für eine individuelle Betreuung • Lehrmaterial inklusive Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "4fca2d4e40ab",
     "title": "Informatiounsowend",
     "start": "2027-01-26T19:00",
@@ -1287,6 +1329,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "lb déclaré + mention explicite dans le texte"
+  },
+  {
+    "id": "186cf1789fd4",
+    "title": "Klassisches Yoga",
+    "start": "2027-01-26T19:00",
+    "end": "2027-01-26T20:00",
+    "venue": "Judo-Saal Wincrange",
+    "address": "Haaptstrooss 27, L-9780",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "4c29513569ae",
@@ -1357,6 +1413,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (3 mots typiques)"
+  },
+  {
+    "id": "491eda350804",
+    "title": "Klassisches Yoga in Putscheid",
+    "start": "2027-01-28T19:00",
+    "end": "2027-01-28T20:00",
+    "venue": "Centre Culturel Putscheid",
+    "address": "Neit Wunnen 1, 9462",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "dc27fadee137",
