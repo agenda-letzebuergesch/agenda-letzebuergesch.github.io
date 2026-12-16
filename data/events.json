@@ -1639,6 +1639,20 @@
     "reason": "texte en luxembourgeois (7 mots typiques)"
   },
   {
+    "id": "6a1118bbdf42",
+    "title": "Klassisches Yoga in Putscheid",
+    "start": "2027-02-04T19:00",
+    "end": "2027-02-04T20:00",
+    "venue": "Centre Culturel Putscheid",
+    "address": "Neit Wunnen 1, 9462",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "e433f8f2ace2",
     "title": "Hesper Altweiberbal 2027",
     "start": "2027-02-04T21:00",
@@ -1751,6 +1765,20 @@
     "reason": "texte en luxembourgeois (11 mots typiques)"
   },
   {
+    "id": "4a46146db864",
+    "title": "Klassisches Yoga",
+    "start": "2027-02-09T19:00",
+    "end": "2027-02-09T20:00",
+    "venue": "Judo-Saal Wincrange",
+    "address": "Haaptstrooss 27, L-9780",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "f5dbd0e0e420",
     "title": "Zeechenworkshop: Muffin und Tört",
     "start": "2027-02-10T10:00",
@@ -1791,6 +1819,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (4 mots typiques)"
+  },
+  {
+    "id": "2113bef24280",
+    "title": "Klassisches Yoga in Putscheid",
+    "start": "2027-02-11T19:00",
+    "end": "2027-02-11T20:00",
+    "venue": "Centre Culturel Putscheid",
+    "address": "Neit Wunnen 1, 9462",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "a4b63f349eb0",
@@ -1863,6 +1905,48 @@
     "reason": "lb déclaré + mention explicite dans le texte"
   },
   {
+    "id": "15987adb4a38",
+    "title": "Einstieg in Instagram",
+    "start": "2027-02-16T09:30",
+    "end": "2027-02-16T12:00",
+    "venue": "Gemengesall Fouhren",
+    "address": "Kierchestrooss 18, 9461 Bëttel",
+    "description": "verstehen, entdecken, ausprobieren Instagram ist längst mehr als nur eine Plattform für Fotos – es ist ein Ort zum Entdecken, Informieren und Kommunizieren. In diesem Workshop erhalten Sie einen Einblick in die Welt von Instagram: Wie funktioniert die App? Was bedeuten die Symbole und Begriffe? Welche Funktionen und Sicherheitseinstellungen es gibt? Was sind Stories, Reels und Beiträge? Danach können wir noch bei der Installation und ersten Nutzung auf Ihrem Smartphone behilflich sein. Natürlich bleibt auch Zeit für Ihre individuellen Fragen. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/instagram-A7bLIJ",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "b5589f3d001f",
+    "title": "Endlich Gitarre spielen",
+    "start": "2027-02-16T18:30",
+    "end": "2027-02-16T19:30",
+    "venue": "Salle des fêtes Bastendorf",
+    "address": "Haaptstrooss 6, L-9350 BASTENDORF",
+    "description": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die wichtigsten Grundlagen, um schon bald deine ersten Songs spielen zu können. Kursinhalte: • Die wichtigsten Akkorde – Aufbau, Grifftechnik und Anwendung • Rhythmus verstehen, lesen und in Strumming-Patterns umsetzen • Gängige Akkordfolgen bekannter Songs • Kleine Gruppe mit maximal 6 Teilnehmenden für eine individuelle Betreuung • Lehrmaterial inklusive Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "bef7d1cfe530",
+    "title": "Klassisches Yoga",
+    "start": "2027-02-16T19:00",
+    "end": "2027-02-16T20:00",
+    "venue": "Judo-Saal Wincrange",
+    "address": "Haaptstrooss 27, L-9780",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "8444d6beddc1",
     "title": "Bicherbus zu Dikrich",
     "start": "2027-02-18T13:00",
@@ -1891,6 +1975,20 @@
     "reason": "texte en luxembourgeois (5 mots typiques)"
   },
   {
+    "id": "bd2f3999742f",
+    "title": "Klassisches Yoga in Putscheid",
+    "start": "2027-02-18T19:00",
+    "end": "2027-02-18T20:00",
+    "venue": "Centre Culturel Putscheid",
+    "address": "Neit Wunnen 1, 9462",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "3c5a72328bcb",
     "title": "Kabaret Sténkdéier",
     "start": "2027-02-19T20:00",
@@ -1903,6 +2001,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (19 mots typiques)"
+  },
+  {
+    "id": "4683d00fc11b",
+    "title": "Ungeduld vs. Geduld im Alter",
+    "start": "2027-02-20T10:00",
+    "end": "2027-02-20T17:00",
+    "venue": "Bibliothèque Tony Bourg",
+    "address": "rue de Binsfeld 18, L-9912 TROISVIERGES",
+    "description": "Was Achtsamkeit dabei bewirken kann Ein Tages-Workshop über das Verhältnis zur Zeit und die Kunst der Gelassenheit. Mit steigender Lebenserfahrung verändert sich unser Blick auf die Zeit: Sie wird kostbarer, während Prozesse im Alltag oder im eigenen Körper oft langsamer ablaufen. Dass sich dabei neben der vielzitierten Altersweisheit auch eine ganz neue Form der Ungeduld einstellt, ist ein spannendes – und völlig normales – Phänomen. In diesem Workshop beleuchten wir das Zusammenspiel von Geduld und Ungeduld fernab gängiger Klischees. Wir fragen uns: Wann ist Ungeduld ein sinnvolles inneres Korrektiv, und wann kostet sie uns unnötig Energie? Als fundiertes Werkzeug dient uns dabei die Achtsamkeit – verstanden als die bewusste Fähigkeit, zwischen einem äußeren Reiz und unserer eigenen Reaktion einen kleinen Raum des Innehaltens zu schaffen. Das erwartet Sie: • Reflexion & Dialog: Ein anregender Austausch über unser persönliches Zeitempfinden, eigene Ansprüche und den Umgang mit Reibungspunkten im Alltag. • Praxisnahe Methoden: Unkomplizierte, wissenschaftlich fundierte Achtsamkeitsund Wahrnehmungsübungen im Sitzen, die sich mühelos in den Alltag integrieren lassen. • Entspannte Atmosphäre: Genügend Raum für vertiefende Gespräche und gemeinsame Pausen. Vorkenntnisse sind nicht erforderlich – lediglich Neugier und Freude am gemeinsamen Denken und Ausprobieren. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/la-pleine-conscience-o_0C9B",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "ec33f19eab0f",
@@ -2003,6 +2115,34 @@
     "reason": "texte en luxembourgeois (8 mots typiques)"
   },
   {
+    "id": "e19d46e34fb3",
+    "title": "Endlich Gitarre spielen",
+    "start": "2027-02-23T18:30",
+    "end": "2027-02-23T19:30",
+    "venue": "Salle des fêtes Bastendorf",
+    "address": "Haaptstrooss 6, L-9350 BASTENDORF",
+    "description": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die wichtigsten Grundlagen, um schon bald deine ersten Songs spielen zu können. Kursinhalte: • Die wichtigsten Akkorde – Aufbau, Grifftechnik und Anwendung • Rhythmus verstehen, lesen und in Strumming-Patterns umsetzen • Gängige Akkordfolgen bekannter Songs • Kleine Gruppe mit maximal 6 Teilnehmenden für eine individuelle Betreuung • Lehrmaterial inklusive Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "68743cc9b23a",
+    "title": "Klassisches Yoga",
+    "start": "2027-02-23T19:00",
+    "end": "2027-02-23T20:00",
+    "venue": "Judo-Saal Wincrange",
+    "address": "Haaptstrooss 27, L-9780",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "2a05475231c2",
     "title": "Philo-Café",
     "start": "2027-02-24T17:30",
@@ -2025,6 +2165,34 @@
     "address": "Route de Luxembourg 20, L-6910 ROODT-SUR-SYRE",
     "description": "Sprachen-Café verschiedene Tische mit verschiedenen Sprachen (deutsch, französisch, luxemburgisch, italienisch, spanisch, englisch usw.) Freiwillige bieten ihre Sprachkenntnisse an Lernen Sie Ihre Nachbarn kennen :)",
     "url": "https://www.echo.lu/fr/experiences/language-cafe-Tlutre",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "f519b0e24069",
+    "title": "Workshop „Geoportail.lu“",
+    "start": "2027-02-25T19:00",
+    "end": "2027-02-25T21:00",
+    "venue": "Centre Communal Consthum",
+    "address": "Millewee 2, L-9831 CONSTHUM",
+    "description": "Die Internetseite Geoportail.lu ist eine offizielle Plattform für geographische Daten und Dienstleistungen. Hier finden Sie Informationen zu Kataster-Plänen, Topografie, Infrastruktur und zu vielen andere Daten. Auch Wanderwege, Radtouren und touristische Attraktionen werden angezeigt. In diesem Workshop wird Ihnen gezeigt, wie die Benutzeroberfläche aufgebaut ist und wie Sie gezielt nach Informationen suchen. Erfahren Sie, wie Sie verschiedene Kartenansichten abrufen als topographische Darstellung oder als Luftbild und wie Sie praktische Funktionen nutzen können. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/workshop-geoportail-lu-KxSy33",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "34763d34d5e5",
+    "title": "Klassisches Yoga in Putscheid",
+    "start": "2027-02-25T19:00",
+    "end": "2027-02-25T20:00",
+    "venue": "Centre Culturel Putscheid",
+    "address": "Neit Wunnen 1, 9462",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
     "source": "ECHO API (officielle)",
     "echo": true,
     "status": "confirmé",
