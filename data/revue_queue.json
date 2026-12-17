@@ -1,4 +1,45 @@
 {
   "verifier": [],
-  "sauver": []
+  "sauver": [
+    {
+      "id": "9c604cef2f1b",
+      "title": "Wantertrëppeldeeg am Éislek",
+      "start": "2026-12-27T09:30",
+      "end": "2026-12-27T15:30",
+      "venue": "Parking Gare Drauffelt",
+      "url": "https://www.echo.lu/fr/experiences/wantertreppeldeeg-am-eislek-v3YUf1",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Geführte Winterwanderung & traditionelles Mittagessen Raus aus dem Alltag, rein in die Winterlandschaft! Schon mit den ersten Schritten lassen Sie die Hektik hinter sich. Am Sonntag, 27. Dezember 2026, laden wir Sie herzlich zu einer geführten Winter"
+    },
+    {
+      "id": "6c58c2352034",
+      "title": "Lions in the City",
+      "start": "2027-01-08T14:00",
+      "end": "2027-01-17T19:00",
+      "venue": "Galerie CAW",
+      "url": "https://www.echo.lu/fr/experiences/lions-in-the-city-jxCgm1",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Exposition du Lions Club Luxembourg-Country Der Lions Club Country hat die Ehre, Sie zur Ausstellung „Lions in the City“ („Die Lions in der Stadt“) in Walferdange einzuladen. Dieser Club hat gerade den 60. Jahrestag der Unterzeichnung seiner Gründung"
+    },
+    {
+      "id": "de85be605e10",
+      "title": "Backstage: research",
+      "start": "2027-01-26T16:00",
+      "end": "2027-01-26T19:00",
+      "venue": "SnT - University of Luxembourg",
+      "url": "https://www.echo.lu/fr/experiences/backstage-research-MDgqUY",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Interaktive Tech-Workshops für Jugendliche und spannende Geschichten von Forschenden, die Luxemburgs Zukunft mitgestalten Interaktive Tech-Workshops für Jugendliche und spannende Geschichten von Forschenden, die Luxemburgs Zukunft mitgestalten Hast d"
+    },
+    {
+      "id": "a5e183112b9a",
+      "title": "Ouschtereeër Sich",
+      "start": "2027-03-12T08:00",
+      "end": "2027-03-29T19:30",
+      "venue": "Nordstrooss Shopping Mile Marnach",
+      "url": "https://www.echo.lu/fr/experiences/chasse-aux-ufs-de-paques-au-nordstrooss-Do0NIf",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "OSTEREIERSUCHE IN DER NORDSTROOSS OSTEREIERSUCHE IN MARNACH Machen Sie sich bereit: Zu Ostern versteckt der Osterhase vier große bunte Eier im Einkaufszentrum Nordstrooss Shopping Mile Marnach. Begeben Sie sich vom 12. bis zum 29. März auf die Suche!"
+    }
+  ]
 }
