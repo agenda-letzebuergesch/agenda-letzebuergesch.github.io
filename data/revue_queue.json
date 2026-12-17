@@ -2,16 +2,6 @@
   "verifier": [],
   "sauver": [
     {
-      "id": "b5f9414c100f",
-      "title": "Mosaik-Kreatives Serviertablett gestalten",
-      "start": "2027-01-28T15:00",
-      "end": "2027-01-28T17:00",
-      "venue": "Club Haus op der Heed",
-      "url": "https://www.echo.lu/fr/experiences/table-en-mosaique-xmO1xt",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Kreativwerkstatt In diesem dreiteiligen Kurs gestalten Sie Ihr persönliches Serviertablett oder Beistelltisch aus Holz. Zunächst wird das Tablett / der Tisch zusammengebaut, anschließend können Sie Ihrer Kreativität freien Lauf lassen und es mit bunt"
-    },
-    {
       "id": "6f5830b5726f",
       "title": "Christmas Karaoke",
       "start": "2026-12-17T19:30",
@@ -150,26 +140,6 @@
       "url": "https://www.echo.lu/fr/experiences/pulse-cirque-danse-AGxzkz",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Circles - Lycée Ermesinde PULSE – Zirkus & Tanz Ein Herzschlag, ein Impuls, eine Bewegung ... PULSE ist die Energie, die uns antreibt, verbindet und in Bewegung bringt. Der traditionelle Cirque intergalactique des Lycée Ermesinde, eine moderne Zirkus"
-    },
-    {
-      "id": "3564519f9459",
-      "title": "GALA-KONZERT 2027",
-      "start": "2027-01-23T20:00",
-      "end": "",
-      "venue": "Centre Culturel Heinerscheid",
-      "url": "https://www.echo.lu/fr/experiences/gala-conzert-2027-t5G_vP",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Es ist unser Jährliches Gala-Konzert 2027. Eine musikalische Reise durch verschiedene Eben. Mit verschieden spektakulärischen Sout, schon etwas speciles. Für Essen und Trinken ist auch gesorgt und eine schone Tombola ist auch da.."
-    },
-    {
-      "id": "e7c4ab8856b9",
-      "title": "Fotobuch am Computer erstellen",
-      "start": "2027-01-25T09:00",
-      "end": "2027-01-25T12:00",
-      "venue": "Club Haus op der Heed",
-      "url": "https://www.echo.lu/fr/experiences/creez-votre-album-photo-avec-cewe-RQgM7p",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Der Kursleiter zeigt Ihnen Schritt für Schritt wie Sie später zuhause ein Fotobuch entwerfen und dieses dann bei CEWE bestellen können. Mit dem Fotobuch-Anbieter CEWE, der bekannt ist für seine hervorragende Qualität, werden die digitalen Bilder einf"
     },
     {
       "id": "4250adcaef76",
@@ -350,26 +320,6 @@
       "url": "https://www.echo.lu/fr/experiences/cours-de-cuisine-pour-hommes-6oXKPP",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Ran an den Herd, Männer! Drei Abende voller Genuss und guter Laune. Hier wird geschnippelt, gebrutzelt, mit Wein oder etwas Hochprozentigem verfeinert und natürlich probiert. Jedes Mal wird ein alltagstaugliches 2-Gänge-Menü gekocht – unkomplizierte "
-    },
-    {
-      "id": "d39153409529",
-      "title": "Meditation - ein Weg der inneren Freiheit",
-      "start": "2027-01-25T19:15",
-      "end": "2027-01-25T20:45",
-      "venue": "Club Haus op der Heed",
-      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
-    },
-    {
-      "id": "58330f64c982",
-      "title": "Meditation - ein Weg der inneren Freiheit",
-      "start": "2027-02-01T19:15",
-      "end": "2027-02-01T20:45",
-      "venue": "Club Haus op der Heed",
-      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
     },
     {
       "id": "4c5ff3618450",
@@ -792,16 +742,6 @@
       "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
     },
     {
-      "id": "e68e964320e7",
-      "title": "Nähkurs",
-      "start": "2027-01-26T19:00",
-      "end": "2027-01-26T21:00",
-      "venue": "Club Haus op der Heed",
-      "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
-    },
-    {
       "id": "7005853b4326",
       "title": "Nähkurs",
       "start": "2027-02-02T19:00",
@@ -870,16 +810,6 @@
       "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nä"
-    },
-    {
-      "id": "cfa9a9326c28",
-      "title": "Pilates Vianden",
-      "start": "2027-01-28T18:30",
-      "end": "2027-01-28T19:30",
-      "venue": "Centre Culturel Larei Vianden",
-      "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anme"
     },
     {
       "id": "efa1957155aa",
@@ -980,26 +910,6 @@
       "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus o"
-    },
-    {
-      "id": "bd96cb8a4171",
-      "title": "Weniger Stress - Mehr Lebensqualität",
-      "start": "2027-01-21T19:00",
-      "end": "2027-01-21T20:00",
-      "venue": "16, op der Strooss",
-      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
-    },
-    {
-      "id": "2b1ddd1b4d4f",
-      "title": "Weniger Stress - Mehr Lebensqualität",
-      "start": "2027-01-28T19:00",
-      "end": "2027-01-28T20:00",
-      "venue": "16, op der Strooss",
-      "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwer"
     },
     {
       "id": "7d83d80f54ac",
