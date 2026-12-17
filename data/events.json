@@ -406,6 +406,20 @@
     "reason": "texte en luxembourgeois (4 mots typiques)"
   },
   {
+    "id": "b65ad39c3e77",
+    "title": "Meditation - ein Weg der inneren Freiheit",
+    "start": "2027-01-11T19:15",
+    "end": "2027-01-11T20:45",
+    "venue": "Club Haus op der Heed",
+    "address": "Kaesfurterstrooss 2, L-9755 Hupperdange",
+    "description": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "aac1c1911f2b",
     "title": "Funktionelles Training",
     "start": "2027-01-11T20:00",

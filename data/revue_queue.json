@@ -362,16 +362,6 @@
       "snippet": "Ran an den Herd, Männer! Drei Abende voller Genuss und guter Laune. Hier wird geschnippelt, gebrutzelt, mit Wein oder etwas Hochprozentigem verfeinert und natürlich probiert. Jedes Mal wird ein alltagstaugliches 2-Gänge-Menü gekocht – unkomplizierte "
     },
     {
-      "id": "b65ad39c3e77",
-      "title": "Meditation - ein Weg der inneren Freiheit",
-      "start": "2027-01-11T19:15",
-      "end": "2027-01-11T20:45",
-      "venue": "Club Haus op der Heed",
-      "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldun"
-    },
-    {
       "id": "d1e4ae83b354",
       "title": "Meditation - ein Weg der inneren Freiheit",
       "start": "2027-01-18T19:15",
@@ -1440,6 +1430,26 @@
       "url": "https://www.echo.lu/fr/experiences/dream-theater-w0_f6O",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "[TEMPLE OF METAL] Venue: Rockhal Main Hall Configuration: Standing Promoter: Rockhal Doors: 18:30 About GRAMMY®-winning progressive music titans Dream Theater are heading back to Europe in late 2027 for a brand new run of headline shows. Following th"
+    },
+    {
+      "id": "61b6a377e787",
+      "title": "CANNIBAL CORPSE + DEICIDE + KATAKLYSM",
+      "start": "2027-10-12T19:00",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/cannibal-corpse-deicide-kataklysm-KkDdL8",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Venue: Rockhal Main Hall Configuration: Standing Promoter: Rockhal Support: DEICIDE + KATAKLYSM Doors: 18:00 About CANNIBAL CORPSE Formed in 1988, Cannibal Corpse are one of the most influential and iconic bands in death metal. Pioneers of the genre,"
+    },
+    {
+      "id": "7dd6ffc5b626",
+      "title": "ROGER WATERS PRESENTS LEGACY",
+      "start": "2027-11-02T20:30",
+      "end": "",
+      "venue": "Rockhal - Etablissement public Centre de Musiques Amplifiées",
+      "url": "https://www.echo.lu/fr/experiences/roger-waters-presents-legacy-yxQKg5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Practical Info Venue: Rockhal Main Hall Configuration: Seated Promoter: Rockhal Doors: 19:00 The father’s legacy. The son’s band. Roger Waters Presents LEGACY – A Pink Floyd Tribute Show is an all-new live production celebrating the defining music an"
     },
     {
       "id": "c759b0a741ea",
