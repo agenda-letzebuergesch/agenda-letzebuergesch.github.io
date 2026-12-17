@@ -2269,6 +2269,20 @@
     "reason": "lb déclaré + mention explicite dans le texte"
   },
   {
+    "id": "4c5ff3618450",
+    "title": "Meditation - ein Weg der inneren Freiheit",
+    "start": "2027-02-15T19:15",
+    "end": "2027-02-15T20:45",
+    "venue": "Club Haus op der Heed",
+    "address": "Kaesfurterstrooss 2, L-9755 Hupperdange",
+    "description": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "15987adb4a38",
     "title": "Einstieg in Instagram",
     "start": "2027-02-16T09:30",
@@ -2305,6 +2319,20 @@
     "address": "Haaptstrooss 27, L-9780",
     "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
     "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "bcc68463c659",
+    "title": "Nähkurs",
+    "start": "2027-02-16T19:00",
+    "end": "2027-02-16T21:00",
+    "venue": "Club Haus op der Heed",
+    "address": "Kaesfurterstrooss 2, L-9755 Hupperdange",
+    "description": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nähmaschine, vollständiges Nähzubehör, eigene Ideen und Schnittmuster sowie die benötigten Stoffe. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
     "source": "ECHO API (officielle)",
     "echo": true,
     "status": "confirmé",
@@ -2367,6 +2395,34 @@
     "reason": "texte en luxembourgeois (5 mots typiques)"
   },
   {
+    "id": "a3d496d35c1b",
+    "title": "Männerkochkurs",
+    "start": "2027-02-18T18:30",
+    "end": "2027-02-18T21:30",
+    "venue": "Centre Culturel \"Larei\"",
+    "address": "rue du Vieux Marché, L-9419 VIANDEN",
+    "description": "Ran an den Herd, Männer! Drei Abende voller Genuss und guter Laune. Hier wird geschnippelt, gebrutzelt, mit Wein oder etwas Hochprozentigem verfeinert und natürlich probiert. Jedes Mal wird ein alltagstaugliches 2-Gänge-Menü gekocht – unkomplizierte Rezepte, die sich leicht zu Hause nachkochen lassen. Ob Sie zum ersten Mal den Kochlöffel schwingen oder schon Erfahrung am Herd haben: Entdecken Sie Neues, tauschen Sie sich aus und genießen Sie das gesellige Miteinander. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/cours-de-cuisine-pour-hommes-6oXKPP",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "0f7135c5e4e0",
+    "title": "Pilates Vianden",
+    "start": "2027-02-18T18:30",
+    "end": "2027-02-18T19:30",
+    "venue": "Centre Culturel Larei Vianden",
+    "address": "rue du Sanatorium 1, L-9419 VIANDEN",
+    "description": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "bd2f3999742f",
     "title": "Klassisches Yoga in Putscheid",
     "start": "2027-02-18T19:00",
@@ -2375,6 +2431,20 @@
     "address": "Neit Wunnen 1, 9462",
     "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
     "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "d3e1daa0ee93",
+    "title": "Weniger Stress - Mehr Lebensqualität",
+    "start": "2027-02-18T19:00",
+    "end": "2027-02-18T20:00",
+    "venue": "16, op der Strooss",
+    "address": "op der Strooss 16, 9940 Clervaux",
+    "description": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwerden: Schlafstörungen, Rückenschmerzen, Kopfschmerzen, Bluthochdruck, Verdauungsprobleme und sogar Herz-Kreislauf-Erkrankungen können direkte Folgen von anhaltender Anspannung sein. Regelmäßige Entspannung ist deshalb keine Luxus-Auszeit – sondern aktive Gesundheitsvorsorge. In einem geschützten Raum der Ruhe lernen Sie bewährte Methoden kennen, um Körper und Geist nachhaltig zu entspannen. Neben der sanften Kraft der Klang-Meditation erleben Sie auch Elemente aus der Progressiven Muskelentspannung und gezielte Atemtechniken , die helfen, innere Unruhe zu lösen, wieder in Balance zu kommen und das Nervensystem zu stärken. Bitte bringen Sie eine Yogamatte, eine Decke und ein Kissen mit, damit Sie es sich während der Entspannungsphasen so bequem wie möglich machen können. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
     "source": "ECHO API (officielle)",
     "echo": true,
     "status": "confirmé",
@@ -2479,6 +2549,20 @@
     "reason": "lb déclaré + mention explicite dans le texte"
   },
   {
+    "id": "f31f3ccbcddf",
+    "title": "Meditation - ein Weg der inneren Freiheit",
+    "start": "2027-02-22T19:15",
+    "end": "2027-02-22T20:45",
+    "venue": "Club Haus op der Heed",
+    "address": "Kaesfurterstrooss 2, L-9755 Hupperdange",
+    "description": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "131dea44ab80",
     "title": "NO HATE SPEECH: Strategien fir jiddereen géingt Haass am Internet",
     "start": "2027-02-23T15:00",
@@ -2549,6 +2633,20 @@
     "reason": "rattrapé manuellement"
   },
   {
+    "id": "48d172766a22",
+    "title": "Nähkurs",
+    "start": "2027-02-23T19:00",
+    "end": "2027-02-23T21:00",
+    "venue": "Club Haus op der Heed",
+    "address": "Kaesfurterstrooss 2, L-9755 Hupperdange",
+    "description": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nähmaschine, vollständiges Nähzubehör, eigene Ideen und Schnittmuster sowie die benötigten Stoffe. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "2a05475231c2",
     "title": "Philo-Café",
     "start": "2027-02-24T17:30",
@@ -2605,6 +2703,20 @@
     "reason": "rattrapé manuellement"
   },
   {
+    "id": "82237607bfa6",
+    "title": "Pilates Vianden",
+    "start": "2027-02-25T18:30",
+    "end": "2027-02-25T19:30",
+    "venue": "Centre Culturel Larei Vianden",
+    "address": "rue du Sanatorium 1, L-9419 VIANDEN",
+    "description": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "f519b0e24069",
     "title": "Workshop „Geoportail.lu“",
     "start": "2027-02-25T19:00",
@@ -2627,6 +2739,20 @@
     "address": "Neit Wunnen 1, 9462",
     "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
     "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "2b7fcb3c5fdb",
+    "title": "Weniger Stress - Mehr Lebensqualität",
+    "start": "2027-02-25T19:00",
+    "end": "2027-02-25T20:00",
+    "venue": "16, op der Strooss",
+    "address": "op der Strooss 16, 9940 Clervaux",
+    "description": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwerden: Schlafstörungen, Rückenschmerzen, Kopfschmerzen, Bluthochdruck, Verdauungsprobleme und sogar Herz-Kreislauf-Erkrankungen können direkte Folgen von anhaltender Anspannung sein. Regelmäßige Entspannung ist deshalb keine Luxus-Auszeit – sondern aktive Gesundheitsvorsorge. In einem geschützten Raum der Ruhe lernen Sie bewährte Methoden kennen, um Körper und Geist nachhaltig zu entspannen. Neben der sanften Kraft der Klang-Meditation erleben Sie auch Elemente aus der Progressiven Muskelentspannung und gezielte Atemtechniken , die helfen, innere Unruhe zu lösen, wieder in Balance zu kommen und das Nervensystem zu stärken. Bitte bringen Sie eine Yogamatte, eine Decke und ein Kissen mit, damit Sie es sich während der Entspannungsphasen so bequem wie möglich machen können. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
     "source": "ECHO API (officielle)",
     "echo": true,
     "status": "confirmé",
@@ -2759,6 +2885,20 @@
     "reason": "texte en luxembourgeois (5 mots typiques)"
   },
   {
+    "id": "c5d5f416a33c",
+    "title": "Meditation - ein Weg der inneren Freiheit",
+    "start": "2027-03-01T19:15",
+    "end": "2027-03-01T20:45",
+    "venue": "Club Haus op der Heed",
+    "address": "Kaesfurterstrooss 2, L-9755 Hupperdange",
+    "description": "10 Einheiten Lernen Sie die Grundübungen der Achtsamkeits-Meditation kennen und wie Sie im täglichen Leben davon profitieren. Offenheit, Entdeckerfreude und Verständnis sind die einzig erforderlichen Vorkenntnisse für diesen Kurs. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/meditation-iO2OMZ",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "607eea42abf4",
     "title": "Jemp Schuster",
     "start": "2027-03-01T19:30",
@@ -2815,6 +2955,20 @@
     "reason": "rattrapé manuellement"
   },
   {
+    "id": "1169e27852d6",
+    "title": "Nähkurs",
+    "start": "2027-03-02T19:00",
+    "end": "2027-03-02T21:00",
+    "venue": "Club Haus op der Heed",
+    "address": "Kaesfurterstrooss 2, L-9755 Hupperdange",
+    "description": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nähmaschine, vollständiges Nähzubehör, eigene Ideen und Schnittmuster sowie die benötigten Stoffe. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "f74998ed437e",
     "title": "Är Passioun, Äre Wee an d'Selbststännegkeet",
     "start": "2027-03-03T18:00",
@@ -2827,6 +2981,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (14 mots typiques)"
+  },
+  {
+    "id": "170451f92960",
+    "title": "Männerkochkurs",
+    "start": "2027-03-03T18:30",
+    "end": "2027-03-03T21:30",
+    "venue": "Centre Culturel \"Larei\"",
+    "address": "rue du Vieux Marché, L-9419 VIANDEN",
+    "description": "Ran an den Herd, Männer! Drei Abende voller Genuss und guter Laune. Hier wird geschnippelt, gebrutzelt, mit Wein oder etwas Hochprozentigem verfeinert und natürlich probiert. Jedes Mal wird ein alltagstaugliches 2-Gänge-Menü gekocht – unkomplizierte Rezepte, die sich leicht zu Hause nachkochen lassen. Ob Sie zum ersten Mal den Kochlöffel schwingen oder schon Erfahrung am Herd haben: Entdecken Sie Neues, tauschen Sie sich aus und genießen Sie das gesellige Miteinander. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/cours-de-cuisine-pour-hommes-6oXKPP",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "d87b6c0d571c",
@@ -2871,6 +3039,20 @@
     "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
+    "id": "bfa191274d1f",
+    "title": "Pilates Vianden",
+    "start": "2027-03-04T18:30",
+    "end": "2027-03-04T19:30",
+    "venue": "Centre Culturel Larei Vianden",
+    "address": "rue du Sanatorium 1, L-9419 VIANDEN",
+    "description": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "6a53df9e53a6",
     "title": "Nikki Ninja & d’Wibbeldidubs",
     "start": "2027-03-04T19:00",
@@ -2893,6 +3075,20 @@
     "address": "Neit Wunnen 1, 9462",
     "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
     "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "50abaaef3d39",
+    "title": "Weniger Stress - Mehr Lebensqualität",
+    "start": "2027-03-04T19:00",
+    "end": "2027-03-04T20:00",
+    "venue": "16, op der Strooss",
+    "address": "op der Strooss 16, 9940 Clervaux",
+    "description": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwerden: Schlafstörungen, Rückenschmerzen, Kopfschmerzen, Bluthochdruck, Verdauungsprobleme und sogar Herz-Kreislauf-Erkrankungen können direkte Folgen von anhaltender Anspannung sein. Regelmäßige Entspannung ist deshalb keine Luxus-Auszeit – sondern aktive Gesundheitsvorsorge. In einem geschützten Raum der Ruhe lernen Sie bewährte Methoden kennen, um Körper und Geist nachhaltig zu entspannen. Neben der sanften Kraft der Klang-Meditation erleben Sie auch Elemente aus der Progressiven Muskelentspannung und gezielte Atemtechniken , die helfen, innere Unruhe zu lösen, wieder in Balance zu kommen und das Nervensystem zu stärken. Bitte bringen Sie eine Yogamatte, eine Decke und ein Kissen mit, damit Sie es sich während der Entspannungsphasen so bequem wie möglich machen können. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
     "source": "ECHO API (officielle)",
     "echo": true,
     "status": "confirmé",
