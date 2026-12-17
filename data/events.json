@@ -1667,6 +1667,20 @@
     "reason": "texte en luxembourgeois (4 mots typiques)"
   },
   {
+    "id": "5a59cdc7c466",
+    "title": "Abstrakte, expressive Acrylmalerei",
+    "start": "2027-01-30T10:00",
+    "end": "2027-01-30T17:00",
+    "venue": "Festsall Merscheid",
+    "address": "rue du Puits 1, 9380 Vianden",
+    "description": "\"Von der kreativen Unordnung zur gelungenen Komposition\" In diesem Workshop liegt der Fokus auf spontaner und intuitiver Malerei. Wir experimentieren mit verschiedenen Farben und Techniken, ohne vorher festgelegte Vorstellungen zu haben. Erst nach dem ersten Farbauftrag, machen wir uns Gedanken um die Komposition. Von Farbverläufen über Spachteltechniken bis hin zu experimentellen Methoden gibt es viel zu entdecken. Mit Farben, Verläufe, Formen und Flächen entstehen ausdrucksstarke Kunstwerke. Zum Abschluss werden die Kunstwerke versiegelt, um die Farben noch mehr hervorzuheben. Gearbeitet wird mit Acrylfarben, Pinsel und Spachtel. Die Farben werden zur Verfügung gestellt! Bitte mitbringen: Alte Kleider, Schürze 1 Leinwand (wahlweise): 80 x 80 cm, 90 x 90 cm oder 100 x 100cm Verschiedene Pinselgrößen (25, 50, 60, 75mm) Farben wenn möglich Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/peinture-acrylique-abstraite-hXiZsY",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "8fb014aec066",
     "title": "Féierungen vun der Nationalbibliothéik – Op Lëtzebuergesch",
     "start": "2027-01-30T11:00",
@@ -1821,6 +1835,62 @@
     "reason": "rattrapé manuellement"
   },
   {
+    "id": "911bdfb6d4fe",
+    "title": "Endlich Gitarre spielen",
+    "start": "2027-02-02T18:30",
+    "end": "2027-02-02T19:30",
+    "venue": "Salle des fêtes Bastendorf",
+    "address": "Haaptstrooss 6, L-9350 BASTENDORF",
+    "description": "Du möchtest Gitarre spielen lernen? In diesem 12-stündigen Einsteigerkurs für Akustik-Gitarre, begleite ich dich Schritt für Schritt. Mit viel Praxis, leicht verständlicher Theorie und zahlreichen Tipps aus meiner langjährigen Erfahrung lernst du die wichtigsten Grundlagen, um schon bald deine ersten Songs spielen zu können. Kursinhalte: • Die wichtigsten Akkorde – Aufbau, Grifftechnik und Anwendung • Rhythmus verstehen, lesen und in Strumming-Patterns umsetzen • Gängige Akkordfolgen bekannter Songs • Kleine Gruppe mit maximal 6 Teilnehmenden für eine individuelle Betreuung • Lehrmaterial inklusive Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/guitare-pour-debutants-0oJRz4",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "6e9f48428415",
+    "title": "Workshop MyGuichet.lu & Guichet.lu",
+    "start": "2027-02-02T19:00",
+    "end": "2027-02-02T21:00",
+    "venue": "Centre Culturel Wilwerwiltz",
+    "address": "Op der Gare 7, L-9776 WILWERWILTZ",
+    "description": "„Behördengänge online erledigen“ Die digitale Transformation wirkt sich auf viele Bereiche aus. Mit den Plattformen Guichet.lu bzw. MyGuichet.lu soll dieser Entwicklung Rechnung getragen werden. Doch um was handelt es sich hierbei? Welche Funktionen bietet MyGuichet.lu und was ist der Unterschied zu Guichet.lu? In diesem Workshop erhalten Sie die nötigen Erklärungen von der Registrierung bis zum Vorgangsschluss. (Quelle: EwB) Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/workshop-myguichet-lu-guichet-lu-LCR_hz",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "15585a989710",
+    "title": "Klassisches Yoga",
+    "start": "2027-02-02T19:00",
+    "end": "2027-02-02T20:00",
+    "venue": "Judo-Saal Wincrange",
+    "address": "Haaptstrooss 27, L-9780",
+    "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/yoga-classique-q5sUsG",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "7005853b4326",
+    "title": "Nähkurs",
+    "start": "2027-02-02T19:00",
+    "end": "2027-02-02T21:00",
+    "venue": "Club Haus op der Heed",
+    "address": "Kaesfurterstrooss 2, L-9755 Hupperdange",
+    "description": "10 Einheiten Eigene, einfache Nähprojekte wie Taschen, Schürzen, schlichte Oberteile oder Kinderkleidung werden mithilfe von Schnittmustern angefertigt. Grundlegende Erfahrungen im Umgang mit der Nähmaschine werden vorausgesetzt. Bitte mitbringen: Nähmaschine, vollständiges Nähzubehör, eigene Ideen und Schnittmuster sowie die benötigten Stoffe. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/initiation-a-la-couture-ZESgNO",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "d54f3b25f818",
     "title": "Yoga Cours zu Fouhren",
     "start": "2027-02-03T18:30",
@@ -1833,6 +1903,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "6d17eddec267",
+    "title": "Besichtigung Moulin Dieschbourg und geführte Besichtigung Echternach",
+    "start": "2027-02-04T08:00",
+    "end": "2027-02-04T18:00",
+    "venue": "Moulin Dieschbourg",
+    "address": "Lauterborn-Halte 1, 6562",
+    "description": "Bei einer geführten Besichtigung der Moulin Dieschbourg in Echternach entdecken die Besucher die Geschichte der Mühle, ihre Funktionsweise und entdecken wie früher Getreide mithilfe der Wasserkraft gemahlen wurde. Sie erfahren Wissenswertes über die einzelnen Schritte der Mehlherstellung und lernen auch die Kaffeerösterei der Mühle sowie die traditionelle Kunst des Kaffeeröstens kennen. Nach dem Mittagessen entdecken Sie die wichtigsten Sehenswürdigkeiten von Echternach bei einer Führung durch die älteste Stadt Luxemburgs. Die Führung umfasst die Basilika mit ihrer Krypta, die Außenanlagen der ehemaligen Benediktinerabtei, den Marktplatz mit dem „Dënzelt“ und dem „Kreuz der Gerechtigkeit“ sowie einen Blick von außen auf das Trifolion. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/visite-moulin-dieschbourg-et-visite-guidee-echternach-classique-brPE0L",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "cbcfabf451fa",
@@ -1877,6 +1961,20 @@
     "reason": "texte en luxembourgeois (7 mots typiques)"
   },
   {
+    "id": "efa1957155aa",
+    "title": "Pilates Vianden",
+    "start": "2027-02-04T18:30",
+    "end": "2027-02-04T19:30",
+    "venue": "Centre Culturel Larei Vianden",
+    "address": "rue du Sanatorium 1, L-9419 VIANDEN",
+    "description": "Pilates ist ein Ganzkörpertraining mit dem Schwerpunkt der Stärkung von Bauch, Rücken und Beckenboden Muskulatur, genannt das “ Powerhouse”. Bewegung und Atmung werden synchronisiert, was zur Harmonisierung von Körper und Geist führt. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/pilates-putscheid-fltQ4J",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "6a1118bbdf42",
     "title": "Klassisches Yoga in Putscheid",
     "start": "2027-02-04T19:00",
@@ -1885,6 +1983,20 @@
     "address": "Neit Wunnen 1, 9462",
     "description": "mit Clarinda Yoga vermittelt eine ganzheitliche Sicht des Lebens und schafft eine Verbindung zwischen Körper, Geist und Seele. Jeder kann Yoga praktizieren, unabhängig von Alter und körperlicher Fitness. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
     "url": "https://www.echo.lu/fr/experiences/yoga-classique-a-putscheid-xyblMR",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "7d83d80f54ac",
+    "title": "Weniger Stress - Mehr Lebensqualität",
+    "start": "2027-02-04T19:00",
+    "end": "2027-02-04T20:00",
+    "venue": "16, op der Strooss",
+    "address": "op der Strooss 16, 9940 Clervaux",
+    "description": "10 Einheiten Dieses Entspannungsangebot richtet sich an alle, die dem Stress des Alltags etwas entgegensetzen möchten – für mehr Gesundheit, Ruhe und Lebensqualität. Chronischer Stress zählt heute zu den Hauptursachen vieler gesundheitlicher Beschwerden: Schlafstörungen, Rückenschmerzen, Kopfschmerzen, Bluthochdruck, Verdauungsprobleme und sogar Herz-Kreislauf-Erkrankungen können direkte Folgen von anhaltender Anspannung sein. Regelmäßige Entspannung ist deshalb keine Luxus-Auszeit – sondern aktive Gesundheitsvorsorge. In einem geschützten Raum der Ruhe lernen Sie bewährte Methoden kennen, um Körper und Geist nachhaltig zu entspannen. Neben der sanften Kraft der Klang-Meditation erleben Sie auch Elemente aus der Progressiven Muskelentspannung und gezielte Atemtechniken , die helfen, innere Unruhe zu lösen, wieder in Balance zu kommen und das Nervensystem zu stärken. Bitte bringen Sie eine Yogamatte, eine Decke und ein Kissen mit, damit Sie es sich während der Entspannungsphasen so bequem wie möglich machen können. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/moins-de-stress-qualite-de-vie-elever-tHgJhM",
     "source": "ECHO API (officielle)",
     "echo": true,
     "status": "confirmé",
@@ -2057,6 +2169,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (4 mots typiques)"
+  },
+  {
+    "id": "8f878f961924",
+    "title": "Männerkochkurs",
+    "start": "2027-02-11T18:30",
+    "end": "2027-02-11T21:30",
+    "venue": "Centre Culturel \"Larei\"",
+    "address": "rue du Vieux Marché, L-9419 VIANDEN",
+    "description": "Ran an den Herd, Männer! Drei Abende voller Genuss und guter Laune. Hier wird geschnippelt, gebrutzelt, mit Wein oder etwas Hochprozentigem verfeinert und natürlich probiert. Jedes Mal wird ein alltagstaugliches 2-Gänge-Menü gekocht – unkomplizierte Rezepte, die sich leicht zu Hause nachkochen lassen. Ob Sie zum ersten Mal den Kochlöffel schwingen oder schon Erfahrung am Herd haben: Entdecken Sie Neues, tauschen Sie sich aus und genießen Sie das gesellige Miteinander. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/cours-de-cuisine-pour-hommes-6oXKPP",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "2113bef24280",
