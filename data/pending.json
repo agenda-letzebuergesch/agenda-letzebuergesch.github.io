@@ -1,5 +1,19 @@
 [
   {
+    "id": "89e4429be1c3",
+    "title": "Ballet National Folklorique du Luxembourg",
+    "start": "2026-12-19T19:30",
+    "end": "",
+    "venue": "Grand Théâtre de la Ville de Luxembourg",
+    "address": "1, Rond-point Schuman, L-2525 Luxembourg",
+    "description": "EN In 1976, Josiane Bal, then director of the Ballet National Folklorique du Luxembourg, created La Danse du Pigeon , an operatic ballet centred on a pigeon’s fantasies of being crushed by a goat. Daughter of the Luxembourgish cult figure and founder Josephine Bal, she brought forth one of the company’s most singular and legendary works. Its legacy remains inseparable from the tragic circumstances",
+    "url": "https://www.visitluxembourg.com/fr/evenement/ballet-national-folklorique-du-luxembourg",
+    "source": "Visit Luxembourg (ECHO)",
+    "status": "probable",
+    "reason": "mention de la langue/du pays dans le texte",
+    "decision": null
+  },
+  {
     "id": "688c21ee71c7",
     "title": "MyDSP on Tour",
     "start": "2027-01-20T14:00",

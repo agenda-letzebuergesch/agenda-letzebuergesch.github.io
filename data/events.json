@@ -42,48 +42,6 @@
     "reason": "rattrapé manuellement"
   },
   {
-    "id": "b967181cdf67",
-    "title": "Molcoursen Grupp B",
-    "start": "2026-12-17T14:30",
-    "end": "2026-12-17T17:00",
-    "venue": "ManuKultura",
-    "address": "am Millenhaff 1, L-8706 Useldange",
-    "description": "Traut Iech ze molen! 2007 hunn ech meng éischt Schrëtter an der Molerei gewot, an hunn och reegel\u0002méisseg u Mol-Coursen deelgeholl esou wéi och u Stagë fir Gravuren. Et ass mir deemno eng grouss Freed fir mäi Wësse mat Iech ze deelen. Ech kann Iech ënnerstëtze bei der Realisatioun vun Äre Bil\u0002ler, bei der Kompositioun a bei der Mëschung vun de Faarwen.",
-    "url": "https://www.echo.lu/fr/experiences/cours-de-peinture-groupe-b-HBy4ve",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (8 mots typiques)"
-  },
-  {
-    "id": "911b324ebab7",
-    "title": "Hiren Hipp",
-    "start": "2026-12-17T19:30",
-    "end": "2026-12-17T21:00",
-    "venue": "TNL Atelier",
-    "address": "AVENUE DU DIX SEPTEMBRE 166, L-2550 LUXEMBOURG",
-    "description": "De 15. Februar 2026 huet de Pol Greisch eis verlooss. Säi Numm steet stellvertriend fir d’Renaissance vum Theater op Lëtzebuergesch vun de 60er Joer un bis bal haut. Mat dësem Owend wëllt den TNL him eng kleng Reverenz erweisen. Nom Pol sengem Doud huet säi Jong Cary an engem Tirang e komplett onbekannt Stéck fonnt. Hiren Hipp ass en Text vun 1993, also entstaan kuerz no sengem Wierk E Stéck Streisel, wat deemols e grousse Succès war. Hiren Hipp ass souzesoën en typesche Greisch: kloer gezeechent Figuren mat enger déiwer Mënschlechkeet, engem wonnerbaren Humor, enger präziser Sprooch a – mir näischt, dir näischt – enger sozialer Analys vun der Lëtzebuerger Gesellschaft, déi sengesgläiche sicht.",
-    "url": "https://www.echo.lu/fr/experiences/hiren-hipp-iiIXJU",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (5 mots typiques)"
-  },
-  {
-    "id": "6c34a1689022",
-    "title": "Cabaret Illusiounen",
-    "start": "2026-12-17T20:00",
-    "end": "2026-12-17T22:30",
-    "venue": "Centre culturel CELO Hesperange",
-    "address": "route de Thionville 476, L-5886 HESPERANGE",
-    "description": "Eng gesongen a gespillte Satir fir eng Fra an e Mann voller Léift an Haass ..... Emotiounen.....Verlaangeren.....vu grousse Gefiller, Dreem an Illusiounen …… oder awer en Drama D’Geschicht erzielt vun enger Fra, déi hire Mann verléisst, an dovunner wéi déi Zwee mat der Situatioun an hiren Emotiounen ëmginn. Dës Geschicht, eng gesonge Satir, gëtt op eng lëschteg awer och emol nodenklech Manéier mat Lidder vum Josy Christen opgefouert. Interessant ass et fir ze gesinn, datt ee mat Lidder, déi virun allem fir Revue a Cabaret bestëmmt waren, eng komplett aner Richtung aschloe kann. D’Texter vum Josy Christen goufen deelweils vum Erny Delosch vertount oder sinn op bekannte Melodien opgebaut. Vill vun dëse Lidder sinn haut «al Schanken», anerer dogéint sinn och haut nach klassesch Evergreens a wäerten et och bleiwen. Awer fir eis Geschicht, e Konzept vum Guy Geimer, passe se alleguerten ewéi d’Fauscht op d’A. Et spillen a sangen d’Susy Lentz an den Al Ginter Musikalesch gi si begleet vum Jeff Schmidt D’Bünebild ass vum Marc Maas D’Regie mécht de Guy Geimer Dauer: ronn 70 Minutten + Paus",
-    "url": "https://www.echo.lu/fr/experiences/cabaret-illusiounen-YfWHuv",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (17 mots typiques)"
-  },
-  {
     "id": "6e56617de555",
     "title": "Hänsel a Gréidel",
     "start": "2026-12-19T18:30",
