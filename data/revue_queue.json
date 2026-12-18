@@ -1,6 +1,37 @@
 {
-  "verifier": [],
+  "verifier": [
+    {
+      "id": "c20b87c80252",
+      "title": "Atelier danse et théâtre",
+      "start": "2027-03-14T14:00",
+      "end": "",
+      "venue": "Aalt Stadhaus",
+      "url": "https://www.echo.lu/fr/experiences/atelier-danse-et-theatre-fujdwn",
+      "reason": "mention « en luxembourgeois » dans le texte, lb non déclaré",
+      "snippet": "Dans l’univers de Glittergirl Et si les objets du quotidien devenaient les accessoires d’une aventure extraordinaire? En écho au spectacle Glittergirl , les enfants sont invités à plonger dans un univers imaginaire où le mouvement, le jeu et la créat"
+    }
+  ],
   "sauver": [
+    {
+      "id": "32c7625c6a5c",
+      "title": "INTERNATIONAL CONTEST OF CARICATURE AND CARTOON",
+      "start": "2023-05-06T10:00",
+      "end": "2027-05-17T18:00",
+      "venue": "Château de Vianden",
+      "url": "https://www.echo.lu/fr/experiences/international-contest-of-caricature-and-cartoon-YH8Oke",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Thema der Ausstellung: Der königliche Hofnarr INTERNATIONAL CONTEST OF CARICATURE AND CARTOON Ausstellung vom 17. April bis 17. Mai 2027 im Saal Jemmy Koltz 20. Jubiläum des INTERNATIONAL CONTEST OF CARICATURE AND CARTOON Thema der Ausstellung: Der k"
+    },
+    {
+      "id": "6832c2dec146",
+      "title": "DIALOGUE & COMBAT SOCIAL",
+      "start": "2026-03-28T10:00",
+      "end": "2027-06-27T18:00",
+      "venue": "Château de Vianden",
+      "url": "https://www.echo.lu/fr/experiences/the-artistry-of-easter-eggs-in-romania-Jiiabp",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "projet Développement Athénée de Luxembourg Ausstellung vom 22.05.2027 – 27.06.2027 im Saal Jemmy Koltz „Sapere aude.“ – „Wage es, selbst zu denken.“ (Horaz, Episteln I, 2, 40) lautet der Leitspruch des Projekts „Développement“ des Athénée de Luxembou"
+    },
     {
       "id": "9c604cef2f1b",
       "title": "Wantertrëppeldeeg am Éislek",
@@ -12,6 +43,16 @@
       "snippet": "Geführte Winterwanderung & traditionelles Mittagessen Raus aus dem Alltag, rein in die Winterlandschaft! Schon mit den ersten Schritten lassen Sie die Hektik hinter sich. Am Sonntag, 27. Dezember 2026, laden wir Sie herzlich zu einer geführten Winter"
     },
     {
+      "id": "a12428d5c536",
+      "title": "Wine, Cheese, Enjoy",
+      "start": "2027-01-08T12:00",
+      "end": "2027-02-12T21:00",
+      "venue": "Hotel Restaurant Ecluse",
+      "url": "https://www.echo.lu/fr/experiences/wine-cheese-enjoy-1NS71a",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Entdecken Sie unsere Käsegerichte begleitet von lokalen Weinen. Reservieren Sie Ihren Tisch : +(352) 23619191 / hotel@ecluse.lu Vorspeisen Knuspriger Ziegenkäse mit Birne und karamellisierten Walnüssen 16,50 € Hausgemachte Käsekroketten auf Salatbouq"
+    },
+    {
       "id": "6c58c2352034",
       "title": "Lions in the City",
       "start": "2027-01-08T14:00",
@@ -20,6 +61,26 @@
       "url": "https://www.echo.lu/fr/experiences/lions-in-the-city-jxCgm1",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Exposition du Lions Club Luxembourg-Country Der Lions Club Country hat die Ehre, Sie zur Ausstellung „Lions in the City“ („Die Lions in der Stadt“) in Walferdange einzuladen. Dieser Club hat gerade den 60. Jahrestag der Unterzeichnung seiner Gründung"
+    },
+    {
+      "id": "d4911bc9efa5",
+      "title": "Café des langues à la MESA",
+      "start": "2027-01-13T18:30",
+      "end": "2027-01-13T20:30",
+      "venue": "MESA maison de la transition",
+      "url": "https://www.echo.lu/fr/experiences/language-cafe-at-mesa-lbQ8cZ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Envie d'apprendre ou d'améliorer votre luxembourgeois ? Moien ! Et si vous commenciez l’année en apprenant le luxembourgeois ? En janvier, retrouvez notre très attendu « Café des Langues » à la MESA ! Un moment sympa pour apprendre une langue et disc"
+    },
+    {
+      "id": "54631beb51c5",
+      "title": "Anna Tonie Weber",
+      "start": "2027-01-24T11:00",
+      "end": "2027-01-24T13:00",
+      "venue": "Valentiny Foundation",
+      "url": "https://www.echo.lu/fr/experiences/anna-tonie-weber-DsWVGQ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die luxemburgische Konzertpianistin Anna Tonie Weber präsentiert ein farbenvolles Solokonzert mit Werken von Schumann, Debussy, Kodály, Bartók und Lyapunov. Sie zeichnet sich durch die Aussagekraft und Authentizität ihres Spiels, sowie durch die Orig"
     },
     {
       "id": "de85be605e10",
@@ -40,6 +101,16 @@
       "url": "https://www.echo.lu/fr/experiences/richie-campbell-lKGefp",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Venue: Rockhal Box Configuration: Standing Promoter: Rockhal Doors: 19:30 About Multi-platinum singer-songwriter Richie Campbell is one of Portugal’s leading musical artists and one of the country’s biggest musical exports. His distinctive sound blen"
+    },
+    {
+      "id": "9fc12b4fecaa",
+      "title": "Short Films Made in Luxembourg: The Lovers Edition (Valentine Screenings)",
+      "start": "2027-02-14T17:15",
+      "end": "2027-02-14T19:00",
+      "venue": "Théâtre des Capucins",
+      "url": "https://www.echo.lu/fr/experiences/short-films-made-in-luxembourg-the-lovers-edition-valentine-screenings-vEgAIL",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Cinémathèque @Théâtre des Capucins Kuerz & knackeg Short Films Made in Luxembourg: The Lovers Edition Programme de courts-métrages | vostEN | 90‘ + Q&A In collaboration with LARS and Cinextdoor Five Luxembourg short films from the last decade all cen"
     },
     {
       "id": "a5e183112b9a",
@@ -70,6 +141,126 @@
       "url": "https://www.echo.lu/fr/experiences/northlane-tJjZJd",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "[TEMPLE OF METAL] Venue: Rockhal Club Configuration: Standing Promoter: Rockhal Support: VANA + CENOBIA + RELIQA Doors: 18:30 About Hailing from Sydney, Australia, Northlane have established themselves as one of the most innovative and forward-thinki"
+    },
+    {
+      "id": "20d1a3193e1d",
+      "title": "Shibori",
+      "start": "2027-05-05T18:00",
+      "end": "2027-05-05T19:45",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/shibori-Ws_KoI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "die zeitlose japanische Färbekunst Entdecken Sie Shibori – eine uralte japanische Textilkunst, bei der einfache Stoffe durch Falt-, Knoten-, Press- und Nähtechniken in einzigartige Kreationen verwandelt werden. In vier praktischen Workshops lernen Si"
+    },
+    {
+      "id": "3969c9df96fb",
+      "title": "Shibori",
+      "start": "2027-05-12T18:00",
+      "end": "2027-05-12T19:45",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/shibori-Ws_KoI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "die zeitlose japanische Färbekunst Entdecken Sie Shibori – eine uralte japanische Textilkunst, bei der einfache Stoffe durch Falt-, Knoten-, Press- und Nähtechniken in einzigartige Kreationen verwandelt werden. In vier praktischen Workshops lernen Si"
+    },
+    {
+      "id": "fd490af1d4ac",
+      "title": "Shibori",
+      "start": "2027-05-19T18:00",
+      "end": "2027-05-19T19:45",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/shibori-Ws_KoI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "die zeitlose japanische Färbekunst Entdecken Sie Shibori – eine uralte japanische Textilkunst, bei der einfache Stoffe durch Falt-, Knoten-, Press- und Nähtechniken in einzigartige Kreationen verwandelt werden. In vier praktischen Workshops lernen Si"
+    },
+    {
+      "id": "a0089b834d15",
+      "title": "Shibori",
+      "start": "2027-05-26T18:00",
+      "end": "2027-05-26T19:45",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/shibori-Ws_KoI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "die zeitlose japanische Färbekunst Entdecken Sie Shibori – eine uralte japanische Textilkunst, bei der einfache Stoffe durch Falt-, Knoten-, Press- und Nähtechniken in einzigartige Kreationen verwandelt werden. In vier praktischen Workshops lernen Si"
+    },
+    {
+      "id": "ec3aac69e4ea",
+      "title": "Kreativheft",
+      "start": "2027-05-13T18:00",
+      "end": "2027-05-13T19:00",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/creative-journal-HANOB5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die innere Welt durch Kunst erkunden Dieser Workshop lädt dazu ein, Kreativität als Mittel des Ausdrucks, der persönlichen Erkundung und der Reflexion zu entdecken. In acht thematischen Einheiten erkunden wir verschiedene künstlerische Ansätze, die u"
+    },
+    {
+      "id": "0596638fa4de",
+      "title": "Kreativheft",
+      "start": "2027-05-20T18:00",
+      "end": "2027-05-20T19:00",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/creative-journal-HANOB5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die innere Welt durch Kunst erkunden Dieser Workshop lädt dazu ein, Kreativität als Mittel des Ausdrucks, der persönlichen Erkundung und der Reflexion zu entdecken. In acht thematischen Einheiten erkunden wir verschiedene künstlerische Ansätze, die u"
+    },
+    {
+      "id": "73da46735651",
+      "title": "Kreativheft",
+      "start": "2027-05-27T18:00",
+      "end": "2027-05-27T19:00",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/creative-journal-HANOB5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die innere Welt durch Kunst erkunden Dieser Workshop lädt dazu ein, Kreativität als Mittel des Ausdrucks, der persönlichen Erkundung und der Reflexion zu entdecken. In acht thematischen Einheiten erkunden wir verschiedene künstlerische Ansätze, die u"
+    },
+    {
+      "id": "11a3385b0ebe",
+      "title": "Kreativheft",
+      "start": "2027-06-10T18:00",
+      "end": "2027-06-10T19:00",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/creative-journal-HANOB5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die innere Welt durch Kunst erkunden Dieser Workshop lädt dazu ein, Kreativität als Mittel des Ausdrucks, der persönlichen Erkundung und der Reflexion zu entdecken. In acht thematischen Einheiten erkunden wir verschiedene künstlerische Ansätze, die u"
+    },
+    {
+      "id": "7d1859c8af69",
+      "title": "Kreativheft",
+      "start": "2027-06-17T18:00",
+      "end": "2027-06-17T19:00",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/creative-journal-HANOB5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die innere Welt durch Kunst erkunden Dieser Workshop lädt dazu ein, Kreativität als Mittel des Ausdrucks, der persönlichen Erkundung und der Reflexion zu entdecken. In acht thematischen Einheiten erkunden wir verschiedene künstlerische Ansätze, die u"
+    },
+    {
+      "id": "2f1ed4ff93bf",
+      "title": "Kreativheft",
+      "start": "2027-06-24T18:00",
+      "end": "2027-06-24T19:00",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/creative-journal-HANOB5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die innere Welt durch Kunst erkunden Dieser Workshop lädt dazu ein, Kreativität als Mittel des Ausdrucks, der persönlichen Erkundung und der Reflexion zu entdecken. In acht thematischen Einheiten erkunden wir verschiedene künstlerische Ansätze, die u"
+    },
+    {
+      "id": "4bcbf8fd5771",
+      "title": "Kreativheft",
+      "start": "2027-07-01T18:00",
+      "end": "2027-07-01T19:00",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/creative-journal-HANOB5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die innere Welt durch Kunst erkunden Dieser Workshop lädt dazu ein, Kreativität als Mittel des Ausdrucks, der persönlichen Erkundung und der Reflexion zu entdecken. In acht thematischen Einheiten erkunden wir verschiedene künstlerische Ansätze, die u"
+    },
+    {
+      "id": "5e4276fc90eb",
+      "title": "Kreativheft",
+      "start": "2027-07-08T18:00",
+      "end": "2027-07-08T19:00",
+      "venue": "Université populaire, Auditoire (Esch-Belval)",
+      "url": "https://www.echo.lu/fr/experiences/creative-journal-HANOB5",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die innere Welt durch Kunst erkunden Dieser Workshop lädt dazu ein, Kreativität als Mittel des Ausdrucks, der persönlichen Erkundung und der Reflexion zu entdecken. In acht thematischen Einheiten erkunden wir verschiedene künstlerische Ansätze, die u"
     },
     {
       "id": "b3cac3f12b64",
