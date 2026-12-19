@@ -28,20 +28,6 @@
     "reason": "texte en luxembourgeois (15 mots typiques)"
   },
   {
-    "id": "6fea08545d9d",
-    "title": "Lëtzebuergesch schwätzen a sangen - sangen a schwätzen",
-    "start": "2026-10-16T18:00",
-    "end": "2026-12-18T19:40",
-    "venue": "Esch-Belval - IFEN (Bâtiment E)",
-    "address": "3, avenue de la Fonte, L-4364 Esch-sur-Alzette",
-    "description": "Dëse Cours kombinéiert déi zwee Elementer: schwätzen a sangen. D'Lëtzebuergescht gëllt als Ausgangssprooch. D'Texter gi gelies an analyséiert, mam Fokus op d'Schwätzen. E puer Texter gi gesongen. D'Zil ass et, datt d'Participanten d'Sprooch an d'Lidder esou vermëttelt kréien, datt si hiert Lëtzebuergescht op eng dynamesch Aart a Weis léieren a weiderentwéckele kënnen. 9 Coursen en Presentiel, déi de 16.10.2026 ufänken. Si si freides ab 18.00 Auer an daueren 1 Stonn a 40 Minutten. Obligatoresch Umeldung op https://www.unipop.lu/formations/letzebuergesch-schwatzen-a-sangen-sangen-a-schwatzen-debutant-ar-mu-6-2026-2027/ Ce cours associe deux aspects : l'expression orale et le chant. Le luxembourgeois sert de langue de départ. Les textes sont lus et analysés, l'accent étant mis sur l'expression orale. Certains textes sont chantés. L'objectif est de faire découvrir aux participants la langue et les chansons de manière à ce qu'ils puissent apprendre et perfectionner leur luxembourgeois de façon dynamique. 9 cours en présentiel débutant le 16/10/2026. Ils ont lieu les vendredis à partir de 18h et durent 1 heure et 40 minutes. Inscription obligatoire auprès de https://www.unipop.lu/formations/letzebuergesch-schwatzen-a-sangen-sangen-a-schwatzen-debutant-ar-mu-6-2026-2027/ This course combines the two elements: speaking and singing. Luxembourgish is used as the starting language. The texts are read and analysed, with a focus on speaking. Some texts are sung. The aim is for participants to be introduced to the language and songs in such a way that they can learn and further develop their Luxembourgish in a dynamic manner. 9 courses starting on 16/10/2026. They take place on Fridays from 6pm and last for 1 hour and 40 minutes. Mandatory registration at https://www.unipop.lu/formations/letzebuergesch-schwatzen-a-sangen-sangen-a-schwatzen-debutant-ar-mu-6-2026-2027/",
-    "url": "https://www.echo.lu/fr/experiences/letzebuergesch-schwatzen-a-sangen-sangen-a-schwatzen-DExlH5",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "rattrapé manuellement"
-  },
-  {
     "id": "6e56617de555",
     "title": "Hänsel a Gréidel",
     "start": "2026-12-19T18:30",
@@ -3165,20 +3151,6 @@
     "reason": "texte en luxembourgeois (9 mots typiques)"
   },
   {
-    "id": "8355b0e79943",
-    "title": "Keramikatelier für den Frühling",
-    "start": "2027-03-06T10:00",
-    "end": "2027-03-06T13:00",
-    "venue": "atelier mol-mol",
-    "address": "Haapstrooss 7b, L-9360 BRANDENBOURG",
-    "description": "1. Datum: Unter fachlicher Anleitung modellieren Sie hier aus Ton Ihr persönliches Kunstwerk für den Frühling. Anschließend wird das Werk getrocknet und gebrannt. 2. Datum: Beim zweiten Termin verleihen Sie Ihrem gebrannten Keramikstück mit verschiedenen Glasuren den letzten Schliff. Nach dem Glasieren wird das Werk erneut gebrannt. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
-    "url": "https://www.echo.lu/fr/experiences/atelier-de-ceramique-pour-noel-SsAWuJ",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "rattrapé manuellement"
-  },
-  {
     "id": "b09d008f1045",
     "title": "Qui est-ce ?",
     "start": "2027-03-06T10:00",
@@ -3191,6 +3163,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (5 mots typiques)"
+  },
+  {
+    "id": "8355b0e79943",
+    "title": "Keramikatelier für den Frühling",
+    "start": "2027-03-06T10:00",
+    "end": "2027-03-06T13:00",
+    "venue": "atelier mol-mol",
+    "address": "Haapstrooss 7b, L-9360 BRANDENBOURG",
+    "description": "1. Datum: Unter fachlicher Anleitung modellieren Sie hier aus Ton Ihr persönliches Kunstwerk für den Frühling. Anschließend wird das Werk getrocknet und gebrannt. 2. Datum: Beim zweiten Termin verleihen Sie Ihrem gebrannten Keramikstück mit verschiedenen Glasuren den letzten Schliff. Nach dem Glasieren wird das Werk erneut gebrannt. Umeldung / Anmeldung / Inscription Club Haus op der Heed Tel: 998236 Mail: heed@clubhaiser.lu",
+    "url": "https://www.echo.lu/fr/experiences/atelier-de-ceramique-pour-noel-SsAWuJ",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "1c01fa327a7a",
