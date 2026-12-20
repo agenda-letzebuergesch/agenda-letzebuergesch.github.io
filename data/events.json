@@ -28,34 +28,6 @@
     "reason": "texte en luxembourgeois (15 mots typiques)"
   },
   {
-    "id": "6e56617de555",
-    "title": "Hänsel a Gréidel",
-    "start": "2026-12-19T18:30",
-    "end": "2026-12-19T20:00",
-    "venue": "Grand Théâtre de la Ville de Luxembourg",
-    "address": "Rond-point Schuman 1, L-2525 Luxembourg",
-    "description": "LU Nom groussen Erfolleg vu leschter Saison kënnt Hänsel a Gréidel , e Chrëschtdagsmärchen aus der Fieder vum Cosimo Suglia an ënnert der Regie vum Daliah Kentges, zeréck op déi verzaubert Bün vum Groussen Theater. Wie kennt se net, d’Geschicht vun de Geschwëster Hänsel a Gréidel, déi sech am Zauberbësch verieren, an an eng bedrolech Welt andauchen, wou d’Hex Baba an engem Knusperhäischen probéiert deenen zwee hiert Vertrauen ze gewannen. Mat enger Choreografie vum Piera Jovic, Musek vum Arthur Possing an engem spektakuläre Bünebild vum Anouk Schiltz, erzielt dëst Märchen vum Mutt, dem Zesummenhalt an der Geschwësterléift, a stellt zwou Kannerfiguren an de Mëttelpunkt, déi sech an all Situatioun géigesäiteg ënnerstëtzen, an dat net zulescht, wa si ganz op sech eleng gestallt sinn. FR Après le succès de la saison dernière, Hänsel a Gréidel , le conte de Noël revisité par Cosimo Suglia et mis en scène par Daliah Kentges, revient au Grand Théâtre. Qui ne connaît pas l’histoire des frère et sœur Hänsel et Gretel, qui se perdent dans la forêt enchantée où la sorcière Baba, dans une maison en pain d’épice, tente de gagner leur confiance. Avec une chorégraphie de Piera Jovic, une musique d'Arthur Possing et une scénographie spectaculaire d'Anouk Schiltz, ce conte de fées parle de courage, de solidarité et d'amour fraternel. EN Following the Grand Théâtre’s winter fairy-tale tradition, Daliah Kentges and Cosimo Suglia’s successful Luxembourgish take on the Grimm brothers’ Hänsel a Gréidel returns. The 2025 Kanner- a Jugendtheaterpräis recipients replace Grimm’s fixed archetypes with nuanced characters: a struggling single father, an ambiguous witch inspired by Baba Yaga. Within a spectacular enchanted forest set, animated by dance and music, the two siblings learn that staying together matters most.",
-    "url": "https://www.echo.lu/fr/experiences/hansel-a-greidel-8pz-6a",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (3 mots typiques)"
-  },
-  {
-    "id": "a6e3ad5282db",
-    "title": "WANTERCONCERT",
-    "start": "2026-12-19T20:00",
-    "end": "",
-    "venue": "Mierscher Theater",
-    "address": "rue Grande-Duchesse Charlotte 53, L-7520 Mersch",
-    "description": "D’Mierscher Musek invitéiert iech häerzlech op hiren traditionelle Wanterconcert. Fir op déi gemittlech Joreszäit anzestëmmen, bitt d’Musek an hire Jugendensembel e stëmmungsvolle Programm: vu klassescher Marschmusek iwwer Solostécker, bei deenen de Fagottist Fränz Schroeder déi wonnerbar Kläng vu sengem Instrument zum Beschte gëtt, bis hin zu enger musikalesch ënnerluechter Erzielung vun The Night Before Christmas, virgedroe vum Claude Haubrich. Originalkompositioune wéi The Cry of the Last Unicorn an exzellent Transkriptioune wéi dem Edvard Grieg säi March of the Trolls däerfen dobäi natierlech net feelen. Den zweeten Deel vum Owend gëtt dëst Joer vun eisem Éieregaascht, der Harmonie Gemeng Mamer, presentéiert. Si bidden iech e spannende Programm aus der Harmonieorchester-Literatur an entloossen iech uschléissend wonnerbar agestëmmt an d’Chrëschtdeeg.",
-    "url": "https://www.echo.lu/fr/experiences/wanterconcert-dVd8va",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (8 mots typiques)"
-  },
-  {
     "id": "b7713b5b8685",
     "title": "Hänsel a Gréidel",
     "start": "2026-12-20T15:00",

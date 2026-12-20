@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19T19:51:55+00:00",
+  "updated": "2026-12-20T10:12:50+00:00",
   "sources": [
     {
       "name": "Visit Luxembourg (ECHO)",
       "ok": true,
-      "found": 1930,
-      "kept": 2,
+      "found": 1898,
+      "kept": 1,
       "error": ""
     },
     {
@@ -18,8 +18,8 @@
     {
       "name": "ECHO API (officielle)",
       "ok": true,
-      "found": 3962,
-      "kept": 368,
+      "found": 3913,
+      "kept": 366,
       "error": ""
     }
   ]

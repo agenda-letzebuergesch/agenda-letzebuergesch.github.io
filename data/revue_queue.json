@@ -33,6 +33,16 @@
       "snippet": "projet Développement Athénée de Luxembourg Ausstellung vom 22.05.2027 – 27.06.2027 im Saal Jemmy Koltz „Sapere aude.“ – „Wage es, selbst zu denken.“ (Horaz, Episteln I, 2, 40) lautet der Leitspruch des Projekts „Développement“ des Athénée de Luxembou"
     },
     {
+      "id": "753dd5a31f8d",
+      "title": "Traktor Tour Landjugend",
+      "start": "2026-12-26T16:00",
+      "end": "2026-12-26T20:00",
+      "venue": "Vianden",
+      "url": "https://www.echo.lu/fr/experiences/traktor-tour-landjugend-479x32",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Stand Veiner Battien Am 26. Dezember bringen die festlich mit Weihnachtslichtern geschmückten Traktoren der Landjugend Fuhren und Diekirch erneut weihnachtliche Stimmung nach Vianden . Zwischen 16:30 und 17:30 Uhr werden die leuchtenden Traktoren dur"
+    },
+    {
       "id": "9c604cef2f1b",
       "title": "Wantertrëppeldeeg am Éislek",
       "start": "2026-12-27T09:30",
@@ -141,6 +151,16 @@
       "url": "https://www.echo.lu/fr/experiences/northlane-tJjZJd",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "[TEMPLE OF METAL] Venue: Rockhal Club Configuration: Standing Promoter: Rockhal Support: VANA + CENOBIA + RELIQA Doors: 18:30 About Hailing from Sydney, Australia, Northlane have established themselves as one of the most innovative and forward-thinki"
+    },
+    {
+      "id": "0ecf269ee3e7",
+      "title": "Art'Lënster 2027",
+      "start": "2027-04-10T10:00",
+      "end": "2027-04-11T18:00",
+      "venue": "Junglinster - Centre Polyvalent Gaston Stein",
+      "url": "https://www.echo.lu/fr/experiences/art-lenster-2027-uGJUyb",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Internationales Festival des Beaux-Arts Das Art'Lënster Festival findet alle 2 Jahre in Junglinster statt. Künstler folgender Kunstarten stellen ihre Werke aus: Malerei, Zeichnungen, Keramik, Holz-und Steinskulpturen, Collagen, Glaskunst, Tiffany, Me"
     },
     {
       "id": "20d1a3193e1d",
@@ -261,6 +281,36 @@
       "url": "https://www.echo.lu/fr/experiences/creative-journal-HANOB5",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Die innere Welt durch Kunst erkunden Dieser Workshop lädt dazu ein, Kreativität als Mittel des Ausdrucks, der persönlichen Erkundung und der Reflexion zu entdecken. In acht thematischen Einheiten erkunden wir verschiedene künstlerische Ansätze, die u"
+    },
+    {
+      "id": "14d5e45955c6",
+      "title": "Mittelalterfest",
+      "start": "2027-07-31T10:00",
+      "end": "2027-08-08T19:00",
+      "venue": "Château de Vianden",
+      "url": "https://www.echo.lu/fr/experiences/medieval-festival-cDH8pq",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "GRÖSSTES MITTELALTER-SPEKTAKEL IN LUXEMBURG und Großregion, vor einer spektakulären Kulisse, mit Ritter-Romantik, Mittelalter-Musik und Gaukler-Gaudi. Das Ritter-Fest hat sich mittlerweile zu einem jährlichen Fixpunkt auf Burg Vianden etabliert. Die "
+    },
+    {
+      "id": "6b5c223379b1",
+      "title": "10. Veiner Pabeier- a Béicherdeeg",
+      "start": "2027-09-11T10:00",
+      "end": "2027-09-12T18:00",
+      "venue": "Château de Vianden",
+      "url": "https://www.echo.lu/fr/experiences/4-veiner-pabeier-a-beicherdeeg-uKmAjM",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "11. & 12. September 2027 von 10 bis 18 Uhr An diesem Wochenende dreht sich auf Schloss Vianden alles um das Thema „Papier“. Der beliebte Werkstoff steht im Mittelpunkt zahlreicher Vorführungen. Neben dem Verkauf von wertvollen und antiken Büchern war"
+    },
+    {
+      "id": "a2881b58c75e",
+      "title": "MagnifiCello",
+      "start": "2027-10-03T17:00",
+      "end": "2027-10-03T18:15",
+      "venue": "Château de Vianden",
+      "url": "https://www.echo.lu/fr/experiences/cello-al-castello-hH4Jzk",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Concert, dimanche le 3 octobre 2027 à 17h00 en la salle Vic. Abens Une vingtaine de jeunes violoncellistes de la classe de Raju Vidali du Conservatoire de Musique du Nord, accompagnés de percussions, s’en donnent à coeur joie dans un programme varié "
     },
     {
       "id": "b3cac3f12b64",
