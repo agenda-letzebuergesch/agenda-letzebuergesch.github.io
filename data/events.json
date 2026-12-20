@@ -3375,20 +3375,6 @@
     "reason": "texte en luxembourgeois (18 mots typiques)"
   },
   {
-    "id": "509981b0151a",
-    "title": "Queesch duerch de Gaart",
-    "start": "2027-03-13T14:00",
-    "end": "",
-    "venue": "Aalt Stadhaus",
-    "address": "Avenue Charlotte 38, L-4530 Differdange",
-    "description": "Erzielkonscht a Musek Eng Erzielerin trëff t op en Akkordeonist. Zesumme jongléiere si mat Kläng, Wierder, Emotiounen, mat Hänn a mat Féiss, mat Läif a Séil, queesch duerch hir Liblingsgeschichten a –melodien. Queesch duerch de Gaart ass ee ganz einfache Büneprogramm, bei deem et ëm déi ganz einfach Loscht um Erzielen, un der Musek an natierlech um Nolauschtere geet … souwuel fi r déi kleng ewéi och fi r déi grouss Oueren. Zousätzlech Informatiounen Erzielkonscht: Betsy Dentzer (13.03.27) Luisa Bevilacqua (14.03.27) Akkordeon: Frin Wolter Produktioun: Erzielkonscht a.s.b.l. www.erzielkonscht.lu Alter: ab 5 Joer Sprooch: Lëtzebuergesch Dauer: 50 Minutten Mehr Infos",
-    "url": "https://www.echo.lu/fr/experiences/queesch-duerch-de-gaart-DBjqYX",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (8 mots typiques)"
-  },
-  {
     "id": "03daa6ecbfae",
     "title": "Sound Effect",
     "start": "2027-03-13T14:00",
@@ -3401,6 +3387,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
+    "id": "509981b0151a",
+    "title": "Queesch duerch de Gaart",
+    "start": "2027-03-13T14:00",
+    "end": "",
+    "venue": "Aalt Stadhaus",
+    "address": "Avenue Charlotte 38, L-4530 Differdange",
+    "description": "Erzielkonscht a Musek Eng Erzielerin trëff t op en Akkordeonist. Zesumme jongléiere si mat Kläng, Wierder, Emotiounen, mat Hänn a mat Féiss, mat Läif a Séil, queesch duerch hir Liblingsgeschichten a –melodien. Queesch duerch de Gaart ass ee ganz einfache Büneprogramm, bei deem et ëm déi ganz einfach Loscht um Erzielen, un der Musek an natierlech um Nolauschtere geet … souwuel fi r déi kleng ewéi och fi r déi grouss Oueren. Zousätzlech Informatiounen Erzielkonscht: Betsy Dentzer (13.03.27) Luisa Bevilacqua (14.03.27) Akkordeon: Frin Wolter Produktioun: Erzielkonscht a.s.b.l. www.erzielkonscht.lu Alter: ab 5 Joer Sprooch: Lëtzebuergesch Dauer: 50 Minutten Mehr Infos",
+    "url": "https://www.echo.lu/fr/experiences/queesch-duerch-de-gaart-DBjqYX",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (8 mots typiques)"
   },
   {
     "id": "d66b672d0da6",
