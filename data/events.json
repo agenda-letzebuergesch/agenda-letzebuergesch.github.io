@@ -28,20 +28,6 @@
     "reason": "texte en luxembourgeois (15 mots typiques)"
   },
   {
-    "id": "fb891d37ef1a",
-    "title": "TRIKO am MIKO",
-    "start": "2026-12-21T17:00",
-    "end": "2026-12-21T20:00",
-    "venue": "Miseler Kollektiv - MiKo",
-    "address": "rue de Trèves 23, 6793 Grevenmacher",
-    "description": "De reegelméissegen Tricot-Treff fir all Wollbegeeschtert! De reegelméissegen Tricot-Treff fir all Wollbegeeschtert! All zweete Méinden am Mount. En oppenen, entspaanten a faarwegen Handarbechtstreff fir jiddereen, dee gäre mat Woll a Fiedem schafft –oder et vläicht vun anere léiere wëll. Kommt laanscht matt ärer Stréck, Heekel oder Spannrad fir e puer gemeinsam Stonnen an engem flotte Kader, gären och mat äre Kanner! Loosst eis kucke wat sech draus entwéckelt… well Fiedem verbannen. Material fir Ufänger ass (a begrenztem Mooss) do. Kaffi an Téi ginn et op der Plaz.",
-    "url": "https://www.echo.lu/fr/experiences/triko-at-miko-eiIo7U",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (6 mots typiques)"
-  },
-  {
     "id": "6ff53dab7cc9",
     "title": "Hänsel a Gréidel",
     "start": "2026-12-22T18:30",
@@ -3389,20 +3375,6 @@
     "reason": "texte en luxembourgeois (18 mots typiques)"
   },
   {
-    "id": "03daa6ecbfae",
-    "title": "Sound Effect",
-    "start": "2027-03-13T14:00",
-    "end": "",
-    "venue": "Rotondes",
-    "address": "Place des Rotondes 3, L-2448 Luxembourg",
-    "description": "Quand on pense aux débuts du cinéma, on imagine toujours des films complètement muets. Et pourtant, ils étaient souvent accompagnés de musique live ou d’un bruitage réalisé avec les moyens du bord. Le Labo Sound Effect va ressusciter cette amusante tradition ! En deux heures, les participant·e·s (re)créeront une bande-son pour quelques extraits de films. Pour cela, ils/elles utiliseront leurs mains, leurs bouches et les objets les plus divers. Tout sera permis pour donner un supplément de vie aux images ! Traduction luxembourgeoise : Wann een un d’Ufäng vum Kino denkt, da stellt een sech ëmmer Filmer vir, déi komplett stomm sinn. Dobäi goufe Filmer fréier oft vu Live-Musek begleet oder vun aneren Téin a Kläng, déi mat allem Méigleche gemaach goufen, wat ee grad zur Hand hat. De Labo Sound Effect wëll des Traditioun rëm opliewe loossen! An zwou Stonne kreéieren d’Participant(e)ën e Soundtrack fir e puer kuerz Filmer ouni Toun. Dofir benotzen si hier Hänn, hire Mond an och soss alles wat se fannen. Et gëtt keng Grenzen, wann et drëm geet, Biller zum Liewen ze bréngen. Genre: Soundeffekte Veranstalter / Zusammenarbeit: Veranstaltet von Rotondes In Zusammenarbeit mit Luxembourg City Film Festival Alter: Ab 9 Jahren Bis 14 Jahre Dauer: 120’ Ort: Co:Work Sprache: Auf Luxemburgisch Preis: 16€ Kulturpass: 3€ ( kontaktieren Sie uns ) Links: Luxembourg City Film Festival (04 - 14.03.27) - Website",
-    "url": "https://www.echo.lu/fr/experiences/sound-effect-85Rgca",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "texte en luxembourgeois (6 mots typiques)"
-  },
-  {
     "id": "509981b0151a",
     "title": "Queesch duerch de Gaart",
     "start": "2027-03-13T14:00",
@@ -3415,6 +3387,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (8 mots typiques)"
+  },
+  {
+    "id": "03daa6ecbfae",
+    "title": "Sound Effect",
+    "start": "2027-03-13T14:00",
+    "end": "",
+    "venue": "Rotondes",
+    "address": "Place des Rotondes 3, L-2448 Luxembourg",
+    "description": "Quand on pense aux débuts du cinéma, on imagine toujours des films complètement muets. Et pourtant, ils étaient souvent accompagnés de musique live ou d’un bruitage réalisé avec les moyens du bord. Le Labo Sound Effect va ressusciter cette amusante tradition ! En deux heures, les participant·e·s (re)créeront une bande-son pour quelques extraits de films. Pour cela, ils/elles utiliseront leurs mains, leurs bouches et les objets les plus divers. Tout sera permis pour donner un supplément de vie aux images ! Traduction luxembourgeoise : Wann een un d’Ufäng vum Kino denkt, da stellt een sech ëmmer Filmer vir, déi komplett stomm sinn. Dobäi goufe Filmer fréier oft vu Live-Musek begleet oder vun aneren Téin a Kläng, déi mat allem Méigleche gemaach goufen, wat ee grad zur Hand hat. De Labo Sound Effect wëll des Traditioun rëm opliewe loossen! An zwou Stonne kreéieren d’Participant(e)ën e Soundtrack fir e puer kuerz Filmer ouni Toun. Dofir benotzen si hier Hänn, hire Mond an och soss alles wat se fannen. Et gëtt keng Grenzen, wann et drëm geet, Biller zum Liewen ze bréngen. Genre: Soundeffekte Veranstalter / Zusammenarbeit: Veranstaltet von Rotondes In Zusammenarbeit mit Luxembourg City Film Festival Alter: Ab 9 Jahren Bis 14 Jahre Dauer: 120’ Ort: Co:Work Sprache: Auf Luxemburgisch Preis: 16€ Kulturpass: 3€ ( kontaktieren Sie uns ) Links: Luxembourg City Film Festival (04 - 14.03.27) - Website",
+    "url": "https://www.echo.lu/fr/experiences/sound-effect-85Rgca",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
     "id": "d66b672d0da6",
@@ -3473,20 +3459,6 @@
     "reason": "texte en luxembourgeois (6 mots typiques)"
   },
   {
-    "id": "8540f3ed82ca",
-    "title": "Visites guidées de l'exposition \"La vie secrète du Naturmusée\"",
-    "start": "2027-03-14T16:00",
-    "end": "2027-03-14T17:00",
-    "venue": "Musée national d'histoire naturelle – Naturmusée",
-    "address": "Rue Münster 25, L-2160 Luxembourg",
-    "description": "Que peut révéler l’ADN présent dans l’air d’une pièce ? Comment un spécimen oublié pendant des décennies dans un tiroir peut-il devenir une découverte scientifique ? Et que peut nous apprendre un fossile vieux de millions d’années ? À l’occasion des 30 ans du Naturmusée dans le Grund, cette nouvelle exposition vous emmène dans les coulisses du musée. Loin des seules vitrines, découvrez le travail qui se cache derrière les collections : comment les spécimens sont collectés, conservés, étudiés et numérisés — et comment les nouvelles technologies permettent aujourd’hui de leur faire raconter des histoires que personne ne pouvait encore lire au moment de leur découverte. Suggéré à partir de 10 ans. 15.11.2026 : en luxembourgeois 29.11.2026 : en français 06.12.2026 : en luxembourgeois 27.12.2026 : en français (avec Patrick Michaely, directeur du musée) 03.01.2027 : en anglais 14.02.2027 : en luxembourgeois (avec Patrick Michaely, directeur du musée) 28.02.2027 : en français 14.03.2027 : en luxembourgeois (avec Patrick Michaely, directeur du musée)",
-    "url": "https://www.echo.lu/fr/experiences/visites-guidees-de-l-exposition-la-vie-secrete-du-naturmusee-uLuwcG",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "lb déclaré + mention explicite dans le texte"
-  },
-  {
     "id": "c12550628773",
     "title": "Stamps & Stories",
     "start": "2027-03-14T16:00",
@@ -3495,6 +3467,20 @@
     "address": "Avenue Charlotte 38, L-4530 Differdange",
     "description": "E Stempelgeschichtenatelier vum Luisa Bevilacqua Mat e puer Stempelen entstinn déi flottste Geschichten! An dësem kreativen Atelier entdecken d’Kanner, wéi si mat verschiddene Stempelen hir eege Geschichten erfannen an illustréiere kënnen. Ënnert der kënschtlerescher a pedagogescher Leedung vum Luisa Bevilacqua (Erzielkonscht asbl) gestalte si hiert eegent Bichelchen a loossen hirer Fantasie fräie Laf. Um Enn vum Atelier hëlt all Kand säin eegent, selwer illustréiert Bichelche mat heem a geet mat engem Kapp voller Geschichten fort. Zousätzlech Informatiounen Alter: 6 bis 10 Joer Sprooch: Lëtzebuergesch Dauer: 60 Minutten Mehr Infos",
     "url": "https://www.echo.lu/fr/experiences/stamps-stories-r9kJQu",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "lb déclaré + mention explicite dans le texte"
+  },
+  {
+    "id": "8540f3ed82ca",
+    "title": "Visites guidées de l'exposition \"La vie secrète du Naturmusée\"",
+    "start": "2027-03-14T16:00",
+    "end": "2027-03-14T17:00",
+    "venue": "Musée national d'histoire naturelle – Naturmusée",
+    "address": "Rue Münster 25, L-2160 Luxembourg",
+    "description": "Que peut révéler l’ADN présent dans l’air d’une pièce ? Comment un spécimen oublié pendant des décennies dans un tiroir peut-il devenir une découverte scientifique ? Et que peut nous apprendre un fossile vieux de millions d’années ? À l’occasion des 30 ans du Naturmusée dans le Grund, cette nouvelle exposition vous emmène dans les coulisses du musée. Loin des seules vitrines, découvrez le travail qui se cache derrière les collections : comment les spécimens sont collectés, conservés, étudiés et numérisés — et comment les nouvelles technologies permettent aujourd’hui de leur faire raconter des histoires que personne ne pouvait encore lire au moment de leur découverte. Suggéré à partir de 10 ans. 15.11.2026 : en luxembourgeois 29.11.2026 : en français 06.12.2026 : en luxembourgeois 27.12.2026 : en français (avec Patrick Michaely, directeur du musée) 03.01.2027 : en anglais 14.02.2027 : en luxembourgeois (avec Patrick Michaely, directeur du musée) 28.02.2027 : en français 14.03.2027 : en luxembourgeois (avec Patrick Michaely, directeur du musée)",
+    "url": "https://www.echo.lu/fr/experiences/visites-guidees-de-l-exposition-la-vie-secrete-du-naturmusee-uLuwcG",
     "source": "ECHO API (officielle)",
     "echo": true,
     "status": "confirmé",
