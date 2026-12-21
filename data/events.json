@@ -420,6 +420,20 @@
     "reason": "rattrapé manuellement"
   },
   {
+    "id": "d4911bc9efa5",
+    "title": "Café des langues à la MESA",
+    "start": "2027-01-13T18:30",
+    "end": "2027-01-13T20:30",
+    "venue": "MESA maison de la transition",
+    "address": "du Moulin 1, L-4251 ESCH-SUR-ALZETTE",
+    "description": "Envie d'apprendre ou d'améliorer votre luxembourgeois ? Moien ! Et si vous commenciez l’année en apprenant le luxembourgeois ? En janvier, retrouvez notre très attendu « Café des Langues » à la MESA ! Un moment sympa pour apprendre une langue et discuter dans une ambiance détendue, proposé par le CCC Manger bio, local et végan , en collaboration avec l'asbl Cohésion 📅 Prochaine session : mercredi 13 janvier à 18h30 📍 À La MESA – Maison de la Transition C'est gratuit, mais l’ inscription est obligatoire . 📩 Pour vous inscrire : adriana@transition-minett.lu Nous espérons vous voir nombreux.ses ! n À bientôt",
+    "url": "https://www.echo.lu/fr/experiences/language-cafe-at-mesa-lbQ8cZ",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "3daf18b0bf9a",
     "title": "Chronesch Entzündungen an Infektiounen",
     "start": "2027-01-13T18:30",
@@ -2197,6 +2211,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "lb déclaré + mention explicite dans le texte"
+  },
+  {
+    "id": "9fc12b4fecaa",
+    "title": "Short Films Made in Luxembourg: The Lovers Edition (Valentine Screenings)",
+    "start": "2027-02-14T17:15",
+    "end": "2027-02-14T19:00",
+    "venue": "Théâtre des Capucins",
+    "address": "Place du Théâtre 9, L-2613 Luxembourg",
+    "description": "Cinémathèque @Théâtre des Capucins Kuerz & knackeg Short Films Made in Luxembourg: The Lovers Edition Programme de courts-métrages | vostEN | 90‘ + Q&A In collaboration with LARS and Cinextdoor Five Luxembourg short films from the last decade all centred around love, followed by a Q&A with the directors present. Programme: Superhero Luxembourg-Deutschland 2020 | Emile V. Schlesser | vostEN | 12’ | digital | Cast : Nico Randel, Maria Dragus, Jannik Schümann, Charlotte Woolfe And He Said Yes! Luxembourg 2022 | Gintare Parulyte | vostEN | 21’ | digital | Cast : Elisabet Johannesdottir, Grégoire Colin, Philippe Caroit Nucléaire Luxembourg 2022 | Roxanne Peguet | vostEN | 27’ | digital | Cast : Konstantin Rommelfangen, Jules Waringo, Magaly Teixeira, Jacqueline Pluche Toi aussi ça te chatouille? Do You Also Feel a Tingle ? Luxembourg 2019 | Lucía Valverde | vostEN | 19’ | digital | Cast : Milla Kuentz, Calixte Broisin-Doutaz, Malonn Lévana, Laure Roldan Wat deng Aen mir soen What Your Eyes Are Telling Me Luxembourg 2024 | Alexandra Kurt, Joshua Thil | vostEN | 6’ | digital | Cast : Noémie Ney, Giulia Pagliarini ► Screening and Q&A followed by a Valentine’s drink after the screening Special rate: 6€ (drink included in the ticket price) Org. Cinémathèque",
+    "url": "https://www.echo.lu/fr/experiences/short-films-made-in-luxembourg-the-lovers-edition-valentine-screenings-vEgAIL",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "4c5ff3618450",
