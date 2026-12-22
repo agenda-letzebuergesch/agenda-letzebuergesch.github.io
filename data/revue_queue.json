@@ -13,94 +13,604 @@
   ],
   "sauver": [
     {
-      "id": "862a8eca8102",
-      "title": "Semaine Thaïlandaise",
-      "start": "2027-01-05T12:00",
+      "id": "218ed3c3d15f",
+      "title": "Generalversammlung 2026",
+      "start": "2026-12-27T18:00",
+      "end": "2026-12-27T21:00",
+      "venue": "Centre Culturel Härenhaus",
+      "url": "https://www.echo.lu/fr/experiences/generalversammlung-2026-GkDpy3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Der Vorstand der Eppelduerfer lädt herzlich zur Generalversammlung 2026 um 18:00 Uhr im Härenhaus in Eppeldorf ein. Hier rekapitulieren wir das letzte Jahr und gestalten gemeinsam die Zukunft des Vereins. Im Anschluss startet ab 21:00 Uhr eine Afterp"
+    },
+    {
+      "id": "a613fda22a2b",
+      "title": "Wanter Soldefest",
+      "start": "2027-01-03T14:00",
+      "end": "2027-01-03T18:00",
+      "venue": "Centre-Ville Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/wanter-soldefest-VUOIee",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Winterschlussverkauf in der Fussgängerzone von Grevenmacher."
+    },
+    {
+      "id": "edaa50d7a905",
+      "title": "Körper und Raum zeichnen",
+      "start": "2027-01-07T17:30",
       "end": "",
-      "venue": "Am Clubhaus Op der spora",
-      "url": "https://www.echo.lu/fr/experiences/semaine-thailandaise-RvZETE",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/drawing-the-body-and-space-EvhGej",
       "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "5 spécialités à découvrir ! Semaine Thaïlandaise ! 🇹🇭 Du 05 au 10 Janvier, embarquez pour un voyage gourmand au cœur de la Thaïlande ! 🌶️🥢 Pendant toute une semaine, nous vous invitons à découvrir 5 spécialités Thaïlandaises, préparées avec passion p"
+      "snippet": "Workshop für Erwachsene Workshop mit Julien Fallesen Inspiriert von Berthe BrincourDieser Workshop bietet Aktzeichenübungen, inspiriert von Berthe Brincours Arbeit am Körper. Er ist für alle Niveaus offen. Die Teilnehmenden erproben verschiedene Wege"
     },
     {
-      "id": "b2aa86356eeb",
-      "title": "Semaine Thaïlandaise",
-      "start": "2027-01-06T12:00",
+      "id": "d2647c428734",
+      "title": "De Schräiner Biver",
+      "start": "2027-01-10T11:00",
       "end": "",
-      "venue": "Am Clubhaus Op der spora",
-      "url": "https://www.echo.lu/fr/experiences/semaine-thailandaise-RvZETE",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/de-schrainer-biwer-CofyWG",
       "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "5 spécialités à découvrir ! Semaine Thaïlandaise ! 🇹🇭 Du 05 au 10 Janvier, embarquez pour un voyage gourmand au cœur de la Thaïlande ! 🌶️🥢 Pendant toute une semaine, nous vous invitons à découvrir 5 spécialités Thaïlandaises, préparées avec passion p"
+      "snippet": "Theater-Tour Führung, Theatralische Führung Die Führung mit Theateranimation bietet einen Überblick über das Wohnen in Luxemburg von der Renaissance bis zum 21. Jahrhundert. Alle Termine : - 23/11/2025, 11:00, LU - 10/01/2027, 11:00, LU Preis : Frei "
     },
     {
-      "id": "951588d7fbef",
-      "title": "Semaine Thaïlandaise",
-      "start": "2027-01-07T12:00",
+      "id": "1f1f62059249",
+      "title": "Berthe Brincour (1879-1947)",
+      "start": "2027-01-10T16:00",
       "end": "",
-      "venue": "Am Clubhaus Op der spora",
-      "url": "https://www.echo.lu/fr/experiences/semaine-thailandaise-RvZETE",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/berthe-brincour-1879-1947-MVF12U",
       "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "5 spécialités à découvrir ! Semaine Thaïlandaise ! 🇹🇭 Du 05 au 10 Janvier, embarquez pour un voyage gourmand au cœur de la Thaïlande ! 🌶️🥢 Pendant toute une semaine, nous vous invitons à découvrir 5 spécialités Thaïlandaises, préparées avec passion p"
+      "snippet": "Führung Führung Eine außergewöhnliche und zeitlose Künstlerin In diesem Sommer präsentiert das Nationalmusée um Fëschmaart die erste große Retrospektive der luxemburgischen Malerin (1879-1947), einer Pionierin, die noch weitgehend unbekannt ist. Fast"
     },
     {
-      "id": "1a6be5fb3e57",
-      "title": "Semaine Thaïlandaise",
-      "start": "2027-01-08T12:00",
+      "id": "24ad26ff63a2",
+      "title": "Hot MESA Noche",
+      "start": "2027-01-12T20:00",
+      "end": "2027-01-12T22:00",
+      "venue": "MESA maison de la transition",
+      "url": "https://www.echo.lu/fr/experiences/hot-mesa-noche-TcOuOG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "spicy quizz sur l'alimentation 🌶️ SAVE THE DATE – Première MESA Noche de 2027 ! 🔥 On commence l’année très spicy avec un Hot Quiz ! Au programme : testez vos connaissances sur l’alimentation… et surtout votre niveau de tolérance au piment ! 🌶️ Les sa"
+    },
+    {
+      "id": "6daf08d0198f",
+      "title": "Jahreskonzert",
+      "start": "2027-01-16T20:00",
       "end": "",
-      "venue": "Am Clubhaus Op der spora",
-      "url": "https://www.echo.lu/fr/experiences/semaine-thailandaise-RvZETE",
+      "venue": "Centre Culturel Weiswampach",
+      "url": "https://www.echo.lu/fr/experiences/concert-de-gala-U-0Yuu",
       "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "5 spécialités à découvrir ! Semaine Thaïlandaise ! 🇹🇭 Du 05 au 10 Janvier, embarquez pour un voyage gourmand au cœur de la Thaïlande ! 🌶️🥢 Pendant toute une semaine, nous vous invitons à découvrir 5 spécialités Thaïlandaises, préparées avec passion p"
+      "snippet": "Jahreskonzert"
     },
     {
-      "id": "a0c77a9919e0",
-      "title": "Semaine Thaïlandaise",
-      "start": "2027-01-09T12:00",
+      "id": "d3a543d8fff8",
+      "title": "Repair Café et Linux Install Party",
+      "start": "2027-01-30T13:30",
+      "end": "2027-01-30T17:30",
+      "venue": "Facilitec",
+      "url": "https://www.echo.lu/fr/experiences/repair-cafe-linux-install-party-kweD8p",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Les bénévoles vous accompagnent dans la réparation de vos objets et l’installation de Linux sur vos ordinateurs. Un objet à réparer ? Envie de passer à Linux - libre et open source ? Retrouvez-nous à Facilitec, en collaboration avec le CELL et Repair"
+    },
+    {
+      "id": "c619eeb34586",
+      "title": "Visite guidée - Théâtre gallo-romain de Dalheim",
+      "start": "2026-12-27T10:30",
       "end": "",
-      "venue": "Am Clubhaus Op der spora",
-      "url": "https://www.echo.lu/fr/experiences/semaine-thailandaise-RvZETE",
+      "venue": "Théâtre gallo-romain de Dalheim",
+      "url": "https://www.echo.lu/fr/experiences/visite-guidee-theatre-gallo-romain-de-dalheim-_CGODB",
       "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "5 spécialités à découvrir ! Semaine Thaïlandaise ! 🇹🇭 Du 05 au 10 Janvier, embarquez pour un voyage gourmand au cœur de la Thaïlande ! 🌶️🥢 Pendant toute une semaine, nous vous invitons à découvrir 5 spécialités Thaïlandaises, préparées avec passion p"
+      "snippet": ""
     },
     {
-      "id": "997d65ee777f",
-      "title": "Semaine Thaïlandaise",
-      "start": "2027-01-10T12:00",
+      "id": "f86aa8a84449",
+      "title": "Visite guidée - Théâtre gallo-romain de Dalheim",
+      "start": "2026-12-28T10:30",
+      "end": "2027-01-30T10:30",
+      "venue": "Théâtre gallo-romain de Dalheim",
+      "url": "https://www.echo.lu/fr/experiences/visite-guidee-theatre-gallo-romain-de-dalheim-_CGODB",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": ""
+    },
+    {
+      "id": "a2666adfe87b",
+      "title": "Visite guidée - Théâtre gallo-romain de Dalheim",
+      "start": "2027-01-31T10:30",
       "end": "",
-      "venue": "Am Clubhaus Op der spora",
-      "url": "https://www.echo.lu/fr/experiences/semaine-thailandaise-RvZETE",
+      "venue": "Théâtre gallo-romain de Dalheim",
+      "url": "https://www.echo.lu/fr/experiences/visite-guidee-theatre-gallo-romain-de-dalheim-_CGODB",
       "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "5 spécialités à découvrir ! Semaine Thaïlandaise ! 🇹🇭 Du 05 au 10 Janvier, embarquez pour un voyage gourmand au cœur de la Thaïlande ! 🌶️🥢 Pendant toute une semaine, nous vous invitons à découvrir 5 spécialités Thaïlandaises, préparées avec passion p"
+      "snippet": ""
     },
     {
-      "id": "ed6e9f30b92f",
-      "title": "Tour & Tasting",
-      "start": "2027-01-21T10:00",
-      "end": "2027-12-18T20:00",
-      "venue": "Domaine Henri Ruppert",
-      "url": "https://www.echo.lu/fr/experiences/tour-tasting-vWZcOZ",
+      "id": "eda49231070e",
+      "title": "Visite guidée - Théâtre gallo-romain de Dalheim",
+      "start": "2027-02-01T10:30",
+      "end": "2027-02-27T10:30",
+      "venue": "Théâtre gallo-romain de Dalheim",
+      "url": "https://www.echo.lu/fr/experiences/visite-guidee-theatre-gallo-romain-de-dalheim-_CGODB",
       "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Führung & Verkostung Wir entführen Sie in die Tiefen unseres Weinkellers und zeigen wie wir arbeiten. Im Anschluss verkosten Sie vier unserer Weine & Crémants. Gerne können Sie danach individuell in unserer Weinstube verweilen. Donnerstags 18:30 Sams"
+      "snippet": ""
     },
     {
-      "id": "fa2767106c78",
-      "title": "Dust and Earth",
-      "start": "2027-01-22T14:00",
-      "end": "2027-01-31T19:00",
-      "venue": "Galerie CAW",
-      "url": "https://www.echo.lu/fr/experiences/dust-and-earth-3xobnU",
+      "id": "0a42168e4b66",
+      "title": "Visite guidée - Théâtre gallo-romain de Dalheim",
+      "start": "2027-02-28T10:30",
+      "end": "",
+      "venue": "Théâtre gallo-romain de Dalheim",
+      "url": "https://www.echo.lu/fr/experiences/visite-guidee-theatre-gallo-romain-de-dalheim-_CGODB",
       "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Stella Radicati Der Schöffenrat der Gemeindeverwaltung von Walferdingen freut sich, Sie zur Vernissage der Ausstellung von Stella Radicati am Donnerstag, den 21. Januar 2027, um 18:30 Uhr einzuladen. Bei dieser Gelegenheit können Sie „Dust and Earth“"
+      "snippet": ""
     },
     {
-      "id": "d5571ce3d915",
-      "title": "WINE CHEESE ENJOY - Domaine Mathis Bastian",
-      "start": "2027-02-04T19:00",
-      "end": "2027-02-04T22:00",
-      "venue": "Domaine viticole Mathis Bastian",
-      "url": "https://www.echo.lu/fr/experiences/wine-cheese-enjoy-mureV4",
+      "id": "a83ea34251e7",
+      "title": "Den impressionistischen Blick einfangen",
+      "start": "2027-01-16T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/capturing-the-impressionist-gaze-UANoE3",
       "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Weinerlebnisse an der Luxemburger Mosel Ein genussvoller Abend \"Wine Cheese Enjoy* auf dem Weingut Mathis Bastian – Luxemburgische Mosel Erleben Sie einen genussvollen Abend auf unserem Familienweingut! Freuen Sie sich auf ein Glas Luxemburger Créman"
+      "snippet": "Zweitägiger Workshop mit Julien Fallesen Workshop mit Julien Fallesen Tauchen Sie in die Welt der Impressionisten ein, indem Sie ihre Techniken erproben. In praktischen Workshops entdecken Sie, wie man Licht malt, einen Augenblick festhält und Farben"
+    },
+    {
+      "id": "2a7e0b1f89ac",
+      "title": "Den impressionistischen Blick einfangen",
+      "start": "2027-01-17T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/capturing-the-impressionist-gaze-UANoE3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zweitägiger Workshop mit Julien Fallesen Workshop mit Julien Fallesen Tauchen Sie in die Welt der Impressionisten ein, indem Sie ihre Techniken erproben. In praktischen Workshops entdecken Sie, wie man Licht malt, einen Augenblick festhält und Farben"
+    },
+    {
+      "id": "72cc3cebe75b",
+      "title": "Den impressionistischen Blick einfangen",
+      "start": "2027-02-20T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/capturing-the-impressionist-gaze-UANoE3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zweitägiger Workshop mit Julien Fallesen Workshop mit Julien Fallesen Tauchen Sie in die Welt der Impressionisten ein, indem Sie ihre Techniken erproben. In praktischen Workshops entdecken Sie, wie man Licht malt, einen Augenblick festhält und Farben"
+    },
+    {
+      "id": "7df151867482",
+      "title": "Den impressionistischen Blick einfangen",
+      "start": "2027-02-21T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/capturing-the-impressionist-gaze-UANoE3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zweitägiger Workshop mit Julien Fallesen Workshop mit Julien Fallesen Tauchen Sie in die Welt der Impressionisten ein, indem Sie ihre Techniken erproben. In praktischen Workshops entdecken Sie, wie man Licht malt, einen Augenblick festhält und Farben"
+    },
+    {
+      "id": "7b753f8855b9",
+      "title": "Den impressionistischen Blick einfangen",
+      "start": "2027-03-13T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/capturing-the-impressionist-gaze-UANoE3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zweitägiger Workshop mit Julien Fallesen Workshop mit Julien Fallesen Tauchen Sie in die Welt der Impressionisten ein, indem Sie ihre Techniken erproben. In praktischen Workshops entdecken Sie, wie man Licht malt, einen Augenblick festhält und Farben"
+    },
+    {
+      "id": "0fcb94ddd183",
+      "title": "Den impressionistischen Blick einfangen",
+      "start": "2027-03-14T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/capturing-the-impressionist-gaze-UANoE3",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zweitägiger Workshop mit Julien Fallesen Workshop mit Julien Fallesen Tauchen Sie in die Welt der Impressionisten ein, indem Sie ihre Techniken erproben. In praktischen Workshops entdecken Sie, wie man Licht malt, einen Augenblick festhält und Farben"
+    },
+    {
+      "id": "b66d929bd1de",
+      "title": "Flüchtige Atmosphären",
+      "start": "2027-01-23T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/ephemeral-atmospheres-kD2Olc",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Familienworkshop Workshop mit Chloé Sobczyk Entdecken Sie die Ausstellung „From Renoir to Monet“! Dieser Familienworkshop taucht ein in die magische Welt der impressionistischen Maler des 19. Jahrhunderts. Ausgehend von einer Fotografie erproben Groß"
+    },
+    {
+      "id": "5eb4644d1035",
+      "title": "Flüchtige Atmosphären",
+      "start": "2027-02-28T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/ephemeral-atmospheres-kD2Olc",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Familienworkshop Workshop mit Chloé Sobczyk Entdecken Sie die Ausstellung „From Renoir to Monet“! Dieser Familienworkshop taucht ein in die magische Welt der impressionistischen Maler des 19. Jahrhunderts. Ausgehend von einer Fotografie erproben Groß"
+    },
+    {
+      "id": "2f55b93122c8",
+      "title": "Flüchtige Atmosphären",
+      "start": "2027-03-20T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/ephemeral-atmospheres-kD2Olc",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Familienworkshop Workshop mit Chloé Sobczyk Entdecken Sie die Ausstellung „From Renoir to Monet“! Dieser Familienworkshop taucht ein in die magische Welt der impressionistischen Maler des 19. Jahrhunderts. Ausgehend von einer Fotografie erproben Groß"
+    },
+    {
+      "id": "ee247ce5c396",
+      "title": "Simone Decker. Lëtzebuerger Konschtpräis 2026",
+      "start": "2027-01-07T18:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/simone-decker-letzebuerger-konschtprais-2026-IlM5X9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Vernissage Ausstellungseröffnung Seit 2022 zeichnet das luxemburgische Kulturministerium alle zwei Jahre eine Künstlerin oder einen Künstler mit dem Lëtzebuerger Konschtpräis aus. Der Preis ist mit 10.000 € dotiert und ehrt Künstler für ihr Gesamtwer"
+    },
+    {
+      "id": "40f7f0c00efb",
+      "title": "Simone Decker. Lëtzebuerger Konschtpräis 2026",
+      "start": "2027-01-31T16:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/simone-decker-letzebuerger-konschtprais-2026-IlM5X9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Vernissage Ausstellungseröffnung Seit 2022 zeichnet das luxemburgische Kulturministerium alle zwei Jahre eine Künstlerin oder einen Künstler mit dem Lëtzebuerger Konschtpräis aus. Der Preis ist mit 10.000 € dotiert und ehrt Künstler für ihr Gesamtwer"
+    },
+    {
+      "id": "08628e318822",
+      "title": "Simone Decker. Lëtzebuerger Konschtpräis 2026",
+      "start": "2027-02-11T18:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/simone-decker-letzebuerger-konschtprais-2026-IlM5X9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Vernissage Ausstellungseröffnung Seit 2022 zeichnet das luxemburgische Kulturministerium alle zwei Jahre eine Künstlerin oder einen Künstler mit dem Lëtzebuerger Konschtpräis aus. Der Preis ist mit 10.000 € dotiert und ehrt Künstler für ihr Gesamtwer"
+    },
+    {
+      "id": "681c004d3a1e",
+      "title": "Simone Decker. Lëtzebuerger Konschtpräis 2026",
+      "start": "2027-02-28T16:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/simone-decker-letzebuerger-konschtprais-2026-IlM5X9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Vernissage Ausstellungseröffnung Seit 2022 zeichnet das luxemburgische Kulturministerium alle zwei Jahre eine Künstlerin oder einen Künstler mit dem Lëtzebuerger Konschtpräis aus. Der Preis ist mit 10.000 € dotiert und ehrt Künstler für ihr Gesamtwer"
+    },
+    {
+      "id": "3b0c7ac17701",
+      "title": "Simone Decker. Lëtzebuerger Konschtpräis 2026",
+      "start": "2027-03-07T16:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/simone-decker-letzebuerger-konschtprais-2026-IlM5X9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Vernissage Ausstellungseröffnung Seit 2022 zeichnet das luxemburgische Kulturministerium alle zwei Jahre eine Künstlerin oder einen Künstler mit dem Lëtzebuerger Konschtpräis aus. Der Preis ist mit 10.000 € dotiert und ehrt Künstler für ihr Gesamtwer"
+    },
+    {
+      "id": "043deb554d92",
+      "title": "Simone Decker. Lëtzebuerger Konschtpräis 2026",
+      "start": "2027-03-21T16:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/simone-decker-letzebuerger-konschtprais-2026-IlM5X9",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Vernissage Ausstellungseröffnung Seit 2022 zeichnet das luxemburgische Kulturministerium alle zwei Jahre eine Künstlerin oder einen Künstler mit dem Lëtzebuerger Konschtpräis aus. Der Preis ist mit 10.000 € dotiert und ehrt Künstler für ihr Gesamtwer"
+    },
+    {
+      "id": "cf9fd545a0d1",
+      "title": "Bach in the Subways",
+      "start": "2027-03-23T10:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/bach-in-the-subways-PJy8Kg",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Konzerte Veranstaltung Mini-Konzerte Festival mit instrumentalen und vokalen Mini-Konzerten rund um die Musik von J. S. Bach. Die jährliche Veranstaltung Bach in the Subways findet am 21. März statt, dem Geburtstag von Johann Sebastian Bach. Musiker "
+    },
+    {
+      "id": "8f3b0fa1d6f0",
+      "title": "How to draw (Anfänger)",
+      "start": "2027-02-04T17:30",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/how-to-draw-beginners-AALc1-",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zweitägiger Zeichenkurs mit Pit Molling Workshop mit Pit Molling, Künstler Der Zeichenkurs How to Draw ist für Erwachsene und Jugendliche ab 16 Jahren. Gemeinsam mit dem Künstler Pit Molling entdecken Sie die Sammlung des Museums. Im Anschluss an die"
+    },
+    {
+      "id": "c9fb7d5b94e5",
+      "title": "How to draw (Anfänger)",
+      "start": "2027-02-06T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/how-to-draw-beginners-AALc1-",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zweitägiger Zeichenkurs mit Pit Molling Workshop mit Pit Molling, Künstler Der Zeichenkurs How to Draw ist für Erwachsene und Jugendliche ab 16 Jahren. Gemeinsam mit dem Künstler Pit Molling entdecken Sie die Sammlung des Museums. Im Anschluss an die"
+    },
+    {
+      "id": "f4b991fa20d8",
+      "title": "How to draw (Anfänger)",
+      "start": "2027-04-01T17:30",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/how-to-draw-beginners-AALc1-",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zweitägiger Zeichenkurs mit Pit Molling Workshop mit Pit Molling, Künstler Der Zeichenkurs How to Draw ist für Erwachsene und Jugendliche ab 16 Jahren. Gemeinsam mit dem Künstler Pit Molling entdecken Sie die Sammlung des Museums. Im Anschluss an die"
+    },
+    {
+      "id": "0a278208cd0e",
+      "title": "How to draw (Anfänger)",
+      "start": "2027-04-03T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/how-to-draw-beginners-AALc1-",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Zweitägiger Zeichenkurs mit Pit Molling Workshop mit Pit Molling, Künstler Der Zeichenkurs How to Draw ist für Erwachsene und Jugendliche ab 16 Jahren. Gemeinsam mit dem Künstler Pit Molling entdecken Sie die Sammlung des Museums. Im Anschluss an die"
+    },
+    {
+      "id": "3c50f1ee6f69",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2027-01-03T15:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "4d3c370673e5",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2027-01-10T15:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "d9d32f613c58",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2027-01-17T15:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "88c75d905acd",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2027-01-24T16:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "ab5f1a0baaef",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2027-01-31T15:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "516a0ce2f951",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2027-02-07T15:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "479cb2b5b090",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2027-02-21T15:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "f3cfa91ca272",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2027-03-04T18:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "f4e7e3fb1a37",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2027-03-18T18:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "b64b79b17fba",
+      "title": "From Renoir to Monet. Impressionism from the Rau Collection",
+      "start": "2027-04-01T18:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/from-renoir-to-monet-impressionism-from-the-rau-collection-tFgG3y",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Führung Führung Impressionism from the Rau Collection Das Nationalmusée um Fëschmaart zeigt Meisterwerke der Sammlung Rau, darunter Arbeiten von Monet, Renoir, Cassatt und vielen anderen. Ergänzt um Kostbarkeiten aus unseren eigenen Beständen bietet "
+    },
+    {
+      "id": "837949a57274",
+      "title": "INTERNATIONAL CONTEST OF CARICATURE AND CARTOON",
+      "start": "2027-04-17T10:00",
+      "end": "2027-05-17T18:00",
+      "venue": "Château de Vianden",
+      "url": "https://www.echo.lu/fr/experiences/international-contest-of-caricature-and-cartoon-YH8Oke",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Thema der Ausstellung: Der königliche Hofnarr INTERNATIONAL CONTEST OF CARICATURE AND CARTOON Ausstellung vom 17. April bis 17. Mai 2027 im Saal Jemmy Koltz 20. Jubiläum des INTERNATIONAL CONTEST OF CARICATURE AND CARTOON Thema der Ausstellung: Der k"
+    },
+    {
+      "id": "4a8cdc9a83ad",
+      "title": "Aquarellmalerei. Praxis und Exploration",
+      "start": "2027-04-22T17:30",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/watercolour-workshop-practice-and-exploration-ZHJIO2",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Dreitägiger Workshop mit Julien Fallesen Workshop mit Julien Fallesen, Künstler Lassen Sie sich von den Farben und dem Wasser leiten und bringen Sie Ihre Kreativität in einer inspirierenden Umgebung zum Ausdruck. Entdecken oder perfektionieren Sie Ih"
+    },
+    {
+      "id": "e464d3f0ca23",
+      "title": "Aquarellmalerei. Praxis und Exploration",
+      "start": "2027-04-24T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/watercolour-workshop-practice-and-exploration-ZHJIO2",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Dreitägiger Workshop mit Julien Fallesen Workshop mit Julien Fallesen, Künstler Lassen Sie sich von den Farben und dem Wasser leiten und bringen Sie Ihre Kreativität in einer inspirierenden Umgebung zum Ausdruck. Entdecken oder perfektionieren Sie Ih"
+    },
+    {
+      "id": "ad1dba0005bd",
+      "title": "Aquarellmalerei. Praxis und Exploration",
+      "start": "2027-04-25T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/watercolour-workshop-practice-and-exploration-ZHJIO2",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Dreitägiger Workshop mit Julien Fallesen Workshop mit Julien Fallesen, Künstler Lassen Sie sich von den Farben und dem Wasser leiten und bringen Sie Ihre Kreativität in einer inspirierenden Umgebung zum Ausdruck. Entdecken oder perfektionieren Sie Ih"
+    },
+    {
+      "id": "cacafdfcbbaf",
+      "title": "DIALOGUE & COMBAT SOCIAL",
+      "start": "2027-05-22T10:00",
+      "end": "2027-06-27T18:00",
+      "venue": "Château de Vianden",
+      "url": "https://www.echo.lu/fr/experiences/the-artistry-of-easter-eggs-in-romania-Jiiabp",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "projet Développement Athénée de Luxembourg Ausstellung vom 22.05.2027 – 27.06.2027 im Saal Jemmy Koltz „Sapere aude.“ – „Wage es, selbst zu denken.“ (Horaz, Episteln I, 2, 40) lautet der Leitspruch des Projekts „Développement“ des Athénée de Luxembou"
+    },
+    {
+      "id": "d30543389a4e",
+      "title": "Maacher Moart",
+      "start": "2027-01-04T08:00",
+      "end": "2027-01-04T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "29e6061370fc",
+      "title": "Maacher Moart",
+      "start": "2027-02-01T08:00",
+      "end": "2027-02-01T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "0258077b430e",
+      "title": "Maacher Moart",
+      "start": "2027-03-01T08:00",
+      "end": "2027-03-01T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "594f6a7a0851",
+      "title": "Maacher Moart",
+      "start": "2027-04-05T08:00",
+      "end": "2027-04-05T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "f50cbecfba27",
+      "title": "Maacher Moart",
+      "start": "2027-05-03T08:00",
+      "end": "2027-05-03T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "83ce9acbf60b",
+      "title": "Maacher Moart",
+      "start": "2027-06-07T08:00",
+      "end": "2027-06-07T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "48409a21d5d4",
+      "title": "Maacher Moart",
+      "start": "2027-07-05T08:00",
+      "end": "2027-07-05T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "78433f09d0f5",
+      "title": "Maacher Moart",
+      "start": "2027-08-02T08:00",
+      "end": "2027-08-02T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "4d9017909d29",
+      "title": "Maacher Moart",
+      "start": "2027-09-06T08:00",
+      "end": "2027-09-06T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "f12fc01d6754",
+      "title": "Maacher Moart",
+      "start": "2027-10-04T08:00",
+      "end": "2027-10-04T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "3d059739a317",
+      "title": "Maacher Moart",
+      "start": "2027-10-25T08:00",
+      "end": "2027-10-25T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
+    },
+    {
+      "id": "de9ad98d4ce7",
+      "title": "Maacher Moart",
+      "start": "2027-12-06T08:00",
+      "end": "2027-12-06T13:00",
+      "venue": "Place du Marché Grevenmacher",
+      "url": "https://www.echo.lu/fr/experiences/maacher-moart-idrH4X",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Monatsmarkt in Grevenmacher - Regionale und lokale Frischeprodukte sowie Textilien, Haushaltswaren und vielem mehr erwarten Sie."
     }
   ]
 }

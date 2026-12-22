@@ -1351,7 +1351,7 @@
     "end": "2027-01-26T21:00",
     "venue": "TRIFOLION Echternach",
     "address": "Porte St. Willlibrord 2, L-6486 Echternach",
-    "description": "Mobilitéit & Neigestaltung vum Stadkär La réunion présentera les différentes phases de travaux et le déroulement du chantier, avec un accent particulier sur la gestion du trafic et ses répercussions sur la mobilité en ville. La réunion se tiendra en luxembourgeois avec traduction en français. Inscription demandée s.v.p.",
+    "description": "Mobilitéit & Neigestaltung vum Stadkär La réunion présentera les différentes phases de travaux et le déroulement du chantier, avec un accent particulier sur la gestion du trafic et ses répercussions sur la mobilité en ville. La réunion se tiendra en luxembourgeois avec traduction en français. Nous vous invitons s.v.p. à vous inscrire via le code QR ou par courriel à l’adresse suivante : communication@echternach.lu",
     "url": "https://www.echo.lu/fr/experiences/soiree-d-information-_yA_Ct",
     "source": "ECHO API (officielle)",
     "echo": true,
@@ -1681,6 +1681,20 @@
     "reason": "lb déclaré + mention explicite dans le texte"
   },
   {
+    "id": "d7821e41794c",
+    "title": "Flower Power op der Sauer",
+    "start": "2027-01-30T20:00",
+    "end": "",
+    "venue": "Salle François Blouet",
+    "address": "GRand-Rue 40, L-3394 ROESER",
+    "description": "!!! Virverkaaf ab dem 04.01.2027 ëm 10h00 !!! Ofgehuewen Flower-Power op der Sauer Mir sinn am Joer 1971 … Och an deem kléngen Duerf Lichbech wat am Éislek idyllesch un der Sauer läit, fänken di gesellschaftlech Verännerungen aus de 60er Joren un, hir Spueren ze hannerloossen. Den Néckel säi Café ass ëmmer manner de gesellschaftleche Mëttelpunkt vum Duerf a fir ze iwwerliewen huet d’Maddi, dem Néckel säi Meedchen ugefaangen, aus dem Café eng Auberge ze maachen, woubäi hat op senger Mamm Lisy hir Hëllef ziele kann. Deng Heng an d’Siss liewen och net méi just nach vun hirem Bauerebetrib. Fir d’Enner finanziell beieneen ze kréien, hunn si op der Wiss nieft dem Haff e Camping opgemaach, dee besonnesch bei den Hollänner vill Succès huet. Den Alphonse, den Gianni, de Blum, … jidderee vun hinnen huet sech ugepasst a säi Wee fonnt, fir gutt iwwert d’Ronnen ze kommen. « Tout est au mieux dans le meilleur des mondes ??? » Leider net. Nodeems d’Louise als Touristin an d‘Duerf kënnt, mussen d’Lichbecher op eemol feststellen, dass hir Existenzen um Spill stinn. De Versuch, ze retten, wat nach ze retten ass, féiert zu villen komeschen a lëschtegen Situatiounen, déi d’Laachmuskele ferm strapazéiere wäerten …",
+    "url": "https://www.echo.lu/fr/experiences/flower-power-op-der-sauer-LnaQLn",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (10 mots typiques)"
+  },
+  {
     "id": "3479d9034e10",
     "title": "Karneval Party für Kinder",
     "start": "2027-01-31T14:00",
@@ -1721,6 +1735,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (7 mots typiques)"
+  },
+  {
+    "id": "500c885c0c86",
+    "title": "Flower Power op der Sauer",
+    "start": "2027-01-31T16:00",
+    "end": "",
+    "venue": "Salle François Blouet",
+    "address": "GRand-Rue 40, L-3394 ROESER",
+    "description": "!!! Virverkaaf ab dem 04.01.2027 ëm 10h00 !!! Ofgehuewen Flower-Power op der Sauer Mir sinn am Joer 1971 … Och an deem kléngen Duerf Lichbech wat am Éislek idyllesch un der Sauer läit, fänken di gesellschaftlech Verännerungen aus de 60er Joren un, hir Spueren ze hannerloossen. Den Néckel säi Café ass ëmmer manner de gesellschaftleche Mëttelpunkt vum Duerf a fir ze iwwerliewen huet d’Maddi, dem Néckel säi Meedchen ugefaangen, aus dem Café eng Auberge ze maachen, woubäi hat op senger Mamm Lisy hir Hëllef ziele kann. Deng Heng an d’Siss liewen och net méi just nach vun hirem Bauerebetrib. Fir d’Enner finanziell beieneen ze kréien, hunn si op der Wiss nieft dem Haff e Camping opgemaach, dee besonnesch bei den Hollänner vill Succès huet. Den Alphonse, den Gianni, de Blum, … jidderee vun hinnen huet sech ugepasst a säi Wee fonnt, fir gutt iwwert d’Ronnen ze kommen. « Tout est au mieux dans le meilleur des mondes ??? » Leider net. Nodeems d’Louise als Touristin an d‘Duerf kënnt, mussen d’Lichbecher op eemol feststellen, dass hir Existenzen um Spill stinn. De Versuch, ze retten, wat nach ze retten ass, féiert zu villen komeschen a lëschtegen Situatiounen, déi d’Laachmuskele ferm strapazéiere wäerten …",
+    "url": "https://www.echo.lu/fr/experiences/flower-power-op-der-sauer-LnaQLn",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (10 mots typiques)"
   },
   {
     "id": "2ff991ae61c0",
@@ -1961,6 +1989,20 @@
     "reason": "texte en luxembourgeois (11 mots typiques)"
   },
   {
+    "id": "0be837c2bd6a",
+    "title": "Flower Power op der Sauer",
+    "start": "2027-02-05T20:00",
+    "end": "",
+    "venue": "Salle François Blouet",
+    "address": "GRand-Rue 40, L-3394 ROESER",
+    "description": "!!! Virverkaaf ab dem 04.01.2027 ëm 10h00 !!! Ofgehuewen Flower-Power op der Sauer Mir sinn am Joer 1971 … Och an deem kléngen Duerf Lichbech wat am Éislek idyllesch un der Sauer läit, fänken di gesellschaftlech Verännerungen aus de 60er Joren un, hir Spueren ze hannerloossen. Den Néckel säi Café ass ëmmer manner de gesellschaftleche Mëttelpunkt vum Duerf a fir ze iwwerliewen huet d’Maddi, dem Néckel säi Meedchen ugefaangen, aus dem Café eng Auberge ze maachen, woubäi hat op senger Mamm Lisy hir Hëllef ziele kann. Deng Heng an d’Siss liewen och net méi just nach vun hirem Bauerebetrib. Fir d’Enner finanziell beieneen ze kréien, hunn si op der Wiss nieft dem Haff e Camping opgemaach, dee besonnesch bei den Hollänner vill Succès huet. Den Alphonse, den Gianni, de Blum, … jidderee vun hinnen huet sech ugepasst a säi Wee fonnt, fir gutt iwwert d’Ronnen ze kommen. « Tout est au mieux dans le meilleur des mondes ??? » Leider net. Nodeems d’Louise als Touristin an d‘Duerf kënnt, mussen d’Lichbecher op eemol feststellen, dass hir Existenzen um Spill stinn. De Versuch, ze retten, wat nach ze retten ass, féiert zu villen komeschen a lëschtegen Situatiounen, déi d’Laachmuskele ferm strapazéiere wäerten …",
+    "url": "https://www.echo.lu/fr/experiences/flower-power-op-der-sauer-LnaQLn",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (10 mots typiques)"
+  },
+  {
     "id": "7d0408767496",
     "title": "Piccobello 2027",
     "start": "2027-02-05T21:00",
@@ -2001,6 +2043,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (3 mots typiques)"
+  },
+  {
+    "id": "ee6994bb6d58",
+    "title": "Flower Power op der Sauer",
+    "start": "2027-02-06T20:00",
+    "end": "",
+    "venue": "Salle François Blouet",
+    "address": "GRand-Rue 40, L-3394 ROESER",
+    "description": "!!! Virverkaaf ab dem 04.01.2027 ëm 10h00 !!! Ofgehuewen Flower-Power op der Sauer Mir sinn am Joer 1971 … Och an deem kléngen Duerf Lichbech wat am Éislek idyllesch un der Sauer läit, fänken di gesellschaftlech Verännerungen aus de 60er Joren un, hir Spueren ze hannerloossen. Den Néckel säi Café ass ëmmer manner de gesellschaftleche Mëttelpunkt vum Duerf a fir ze iwwerliewen huet d’Maddi, dem Néckel säi Meedchen ugefaangen, aus dem Café eng Auberge ze maachen, woubäi hat op senger Mamm Lisy hir Hëllef ziele kann. Deng Heng an d’Siss liewen och net méi just nach vun hirem Bauerebetrib. Fir d’Enner finanziell beieneen ze kréien, hunn si op der Wiss nieft dem Haff e Camping opgemaach, dee besonnesch bei den Hollänner vill Succès huet. Den Alphonse, den Gianni, de Blum, … jidderee vun hinnen huet sech ugepasst a säi Wee fonnt, fir gutt iwwert d’Ronnen ze kommen. « Tout est au mieux dans le meilleur des mondes ??? » Leider net. Nodeems d’Louise als Touristin an d‘Duerf kënnt, mussen d’Lichbecher op eemol feststellen, dass hir Existenzen um Spill stinn. De Versuch, ze retten, wat nach ze retten ass, féiert zu villen komeschen a lëschtegen Situatiounen, déi d’Laachmuskele ferm strapazéiere wäerten …",
+    "url": "https://www.echo.lu/fr/experiences/flower-power-op-der-sauer-LnaQLn",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (10 mots typiques)"
   },
   {
     "id": "466a3c7c6fac",
@@ -2155,6 +2211,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (10 mots typiques)"
+  },
+  {
+    "id": "0a01f6f8f819",
+    "title": "Follow me!",
+    "start": "2027-02-13T14:30",
+    "end": "",
+    "venue": "Nationalmusée um Fëschmaart",
+    "address": "Marché-aux-Poissons - 1, L-2345 Luxembourg",
+    "description": "Familienführung Führung mat Brigitte Tesch Kommt a gitt mat op eng Entdeckungsrees duerch dem Musée seng 6.000 m² – méi grouss wéi e Fussballsterrain! Mir gi vun den ënneschte Stäck bis op déi iewescht Etagen an iwwert d'Bréck an en aneren Deel vum Musée. Mir entdecken Archeologie, Mënzen a Medailen, Dekoratiounen, Konscht an Handwierk. Iwwert déi spannendst Objeten erzielt d'Brigitte Tesch eis eng Geschicht. Optional: Dir kënnt och e Skizzebuch matbrénge fir äert Liblingswierk ze zeechnen oder déi spannend Geschicht opzeschreiwen, fir datt dir se net vergiesst. Alle Termine : - 09/05/2026, 14:30, LU - 22/08/2026, 14:30, EN - 13/02/2027, 14:30, LU Preis : 5 € (+ Eintrittspreis): Mehr erfahren",
+    "url": "https://www.echo.lu/fr/experiences/follow-me-dg3dyO",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (12 mots typiques)"
   },
   {
     "id": "f3c88a7f35ce",
@@ -2799,6 +2869,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "d5998fe5f418",
+    "title": "Mam Mansfeld um Tour",
+    "start": "2027-02-28T11:00",
+    "end": "",
+    "venue": "Nationalmusée um Fëschmaart",
+    "address": "Marché-aux-Poissons - 1, L-2345 Luxembourg",
+    "description": "Theaterführung Theatralische Führung mat Lex Gillen Wéi wär et d'Geschicht mat engem richtege Renaissance-Mann ze erfuerschen? De Pierre-Ernest de Mansfeld war net just 59 Joer laang de Gouverneur vu Lëtzebuerg, mee hien huet sech och fir Konscht, Geschicht, Bicher an Technik interesséiert! Mat senger Zäitmaschinn hëlt hien Iech mat op eng Rees vum Neolithikum bis an d'siechzéngt Joerhonnert, wou hien Iech säin Hond weist a vu sengem Schlass a sengen Aventuren erzielt. Alle Termine : - 25/04/2026, 11:00, LU - 28/02/2027, 11:00, LU Preis : 5 € (+ Eintrittspreis): Mehr erfahren",
+    "url": "https://www.echo.lu/fr/experiences/on-tour-with-mansfeld-UyRMlh",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (3 mots typiques)"
   },
   {
     "id": "efa6bc8b7303",
