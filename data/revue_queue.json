@@ -43,6 +43,16 @@
       "snippet": "Workshop für Erwachsene Workshop mit Julien Fallesen Inspiriert von Berthe BrincourDieser Workshop bietet Aktzeichenübungen, inspiriert von Berthe Brincours Arbeit am Körper. Er ist für alle Niveaus offen. Die Teilnehmenden erproben verschiedene Wege"
     },
     {
+      "id": "5f22cf8a925e",
+      "title": "Wine, Cheese, Enjoy - Hotel Ecluse",
+      "start": "2027-01-08T12:00",
+      "end": "2027-02-12T21:00",
+      "venue": "Hotel Restaurant Ecluse",
+      "url": "https://www.echo.lu/fr/experiences/wine-cheese-enjoy-1NS71a",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Entdecken Sie unsere Käsegerichte begleitet von lokalen Weinen. Reservieren Sie Ihren Tisch : +(352) 23619191 / hotel@ecluse.lu Vorspeisen Knuspriger Ziegenkäse mit Birne und karamellisierten Walnüssen 16,50 € Hausgemachte Käsekroketten auf Salatbouq"
+    },
+    {
       "id": "d2647c428734",
       "title": "De Schräiner Biver",
       "start": "2027-01-10T11:00",
@@ -91,6 +101,26 @@
       "url": "https://www.echo.lu/fr/experiences/repair-cafe-linux-install-party-kweD8p",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Les bénévoles vous accompagnent dans la réparation de vos objets et l’installation de Linux sur vos ordinateurs. Un objet à réparer ? Envie de passer à Linux - libre et open source ? Retrouvez-nous à Facilitec, en collaboration avec le CELL et Repair"
+    },
+    {
+      "id": "64d02de9d60e",
+      "title": "Raclette Abend - Wine Cheese Enjoy",
+      "start": "2027-02-19T19:00",
+      "end": "2027-02-19T22:00",
+      "venue": "Caves du sud Remerschen",
+      "url": "https://www.echo.lu/fr/experiences/raclette-evening-wine-cheese-enjoy-jnu7Vq",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die Raclette-Saison ist eröffnet 🧀🍷 Komm zu uns und genieße einen genussvollen Abend. Käse, eine Auswahl an Schinken und das Wichtigste: gute Weine aus unsere Weinkarte. Die perfekte Gelegenheit, um sich mit Freunden oder der Familie in einer gemütli"
+    },
+    {
+      "id": "d445aee3696d",
+      "title": "Raclette-Abend",
+      "start": "2027-02-26T18:30",
+      "end": "2027-02-26T20:00",
+      "venue": "Pavillon Desom",
+      "url": "https://www.echo.lu/fr/experiences/raclette-evening-_4TOjH",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "RACLETTE-ABEND Ein Glas Crémant Desom INKLUSIVE Großes Buffet Die echte Raclette mit Schweizer und Savoyer Alpkäse Café Gourmand"
     },
     {
       "id": "c619eeb34586",
@@ -503,6 +533,16 @@
       "snippet": "30.04.2027 – 10.10.2027 In einer Zeit, in der Grenzen neu gezogen werden, Erinnerungen aufeinanderprallen und sich Gebiete verändern, regt die Ausstellung Walking Together: Places and Traces dazu an, über Europa nachzudenken – anhand der Orte, aus de"
     },
     {
+      "id": "887cd26ab0fc",
+      "title": "Sängerbond Helvetia Tandel & Northwest Firelight Chorale",
+      "start": "2027-05-20T19:00",
+      "end": "2027-05-20T21:00",
+      "venue": "Château de Vianden",
+      "url": "https://www.echo.lu/fr/experiences/sangerbond-helvetia-tandel-northwest-firelight-chorale-S5VSLD",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Konzert, Donnerstag den 20. Mai 2027 um 19.00 Uhr im Festsaal Vic. Abens „ Sängerbond HELVETIA“ Gegründet Anfang 2009 von Mitgliedern der drei Gesangvereine der Fusionsgemeinde Tandel, vereint der „Sängerbond HELVETIA“ heute Sängerinnen und Sänger au"
+    },
+    {
       "id": "cacafdfcbbaf",
       "title": "DIALOGUE & COMBAT SOCIAL",
       "start": "2027-05-22T10:00",
@@ -523,6 +563,16 @@
       "snippet": "Ab 16.07.2027 Die Nutzung der gesamten dritten Etage des Nationalmusée für die Sonderausstellung From Renoir to Monet (zu sehen bis zum 4. April 2027) bot zum ersten Mal seit zehn Jahren die Gelegenheit, die Dauerausstellung der alten Meister im Ansc"
     },
     {
+      "id": "2eecb359d2cd",
+      "title": "Spaghettisfest 2027",
+      "start": "2027-08-15T11:00",
+      "end": "2027-08-15T22:00",
+      "venue": "Pompjeesbau Eppelduerf",
+      "url": "https://www.echo.lu/fr/experiences/spaghettisfest-2027-_X4Y5N",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Jedes Jahr am 15. August lädt das Dorf Eppeldorf zum Spaghettisfest ein – einer lokalen Tradition, die es seit 42 Jahren gibt. Alles dreht sich um große Teller Spaghetti, die mittags und abends von Ehrenamtlichen serviert werden. Organisiert von Eppe"
+    },
+    {
       "id": "1e74833ff0d9",
       "title": "L’autre 68. Un voyage démocratique",
       "start": "2027-10-08T00:00",
@@ -531,6 +581,36 @@
       "url": "https://www.echo.lu/fr/experiences/l-autre-68-un-voyage-democratique-ATyK2C",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "08.10.2027 – 08.10.2028 Die Abgeordnetenkammer und das Nationalmusée widmen der Verfassung von 1868 eine große interaktive Ausstellung. Trotz zahlreicher Anpassungen bildet dieses Regelwerk bis heute das Fundament der demokratischen Institutionen Lux"
+    },
+    {
+      "id": "3ed72f5c088d",
+      "title": "welan.lu 2027",
+      "start": "2027-11-05T12:00",
+      "end": "2027-11-05T23:45",
+      "venue": "Hall Sportif, Medernach",
+      "url": "https://www.echo.lu/fr/experiences/welan-lu-2027-856PXX",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die größten LAN-Party in Luxemburgs! Mit welan.lu bringt Eppelduerfer a.s.b.l. vom 5. bis 7. November die 5. Edition der größten LAN-Party Luxemburgs in die Sporthalle von Medernach. Dafür wird das Fußballtor durch Tische, Stühle, Strom und Netzwerki"
+    },
+    {
+      "id": "15070888a265",
+      "title": "welan.lu 2027",
+      "start": "2027-11-06T00:00",
+      "end": "2027-11-06T23:45",
+      "venue": "Hall Sportif, Medernach",
+      "url": "https://www.echo.lu/fr/experiences/welan-lu-2027-856PXX",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die größten LAN-Party in Luxemburgs! Mit welan.lu bringt Eppelduerfer a.s.b.l. vom 5. bis 7. November die 5. Edition der größten LAN-Party Luxemburgs in die Sporthalle von Medernach. Dafür wird das Fußballtor durch Tische, Stühle, Strom und Netzwerki"
+    },
+    {
+      "id": "c5697c23c95d",
+      "title": "welan.lu 2027",
+      "start": "2027-11-07T00:00",
+      "end": "2027-11-07T12:00",
+      "venue": "Hall Sportif, Medernach",
+      "url": "https://www.echo.lu/fr/experiences/welan-lu-2027-856PXX",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Die größten LAN-Party in Luxemburgs! Mit welan.lu bringt Eppelduerfer a.s.b.l. vom 5. bis 7. November die 5. Edition der größten LAN-Party Luxemburgs in die Sporthalle von Medernach. Dafür wird das Fußballtor durch Tische, Stühle, Strom und Netzwerki"
     },
     {
       "id": "78f1a81afa2e",
