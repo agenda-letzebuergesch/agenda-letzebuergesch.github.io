@@ -168,6 +168,20 @@
     "reason": "texte en luxembourgeois (3 mots typiques)"
   },
   {
+    "id": "ee247ce5c396",
+    "title": "Simone Decker. Lëtzebuerger Konschtpräis 2026",
+    "start": "2027-01-07T18:00",
+    "end": "",
+    "venue": "Nationalmusée um Fëschmaart",
+    "address": "Marché-aux-Poissons - 1, L-2345 Luxembourg",
+    "description": "Vernissage Ausstellungseröffnung Seit 2022 zeichnet das luxemburgische Kulturministerium alle zwei Jahre eine Künstlerin oder einen Künstler mit dem Lëtzebuerger Konschtpräis aus. Der Preis ist mit 10.000 € dotiert und ehrt Künstler für ihr Gesamtwerk und ihr kontinuierliches Engagement für die luxemburgische Kunstszene. Der/die Künstler/in muss Luxemburger/in sein, in Luxemburg leben oder einen sonstigen besonderen Bezug zum Land haben. Nach der Verleihung des Preises an Berthe Lutgen im Jahr 2022 und an Marc-Henri Reckinger im Jahr 2024 wählte eine Fachjury Simone Decker zur Preisträgerin des Jahres 2026. Alle Termine : - 12/11/2026, 18:00, FR/EN/DE/LU - 07/01/2027, 18:00, LU - 31/01/2027, 16:00, FR - 11/02/2027, 18:00, EN - 28/02/2027, 16:00, FR - 07/03/2027, 16:00, LU - 21/03/2027, 16:00, EN Preis : Frei Mehr erfahren",
+    "url": "https://www.echo.lu/fr/experiences/simone-decker-letzebuerger-konschtprais-2026-IlM5X9",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "b8a385bc9eab",
     "title": "\"\"Waffen-SS 1940-1945 Luxemburg \"",
     "start": "2027-01-07T19:30",
@@ -236,6 +250,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (3 mots typiques)"
+  },
+  {
+    "id": "d2647c428734",
+    "title": "De Schräiner Biver",
+    "start": "2027-01-10T11:00",
+    "end": "",
+    "venue": "Nationalmusée um Fëschmaart",
+    "address": "Marché-aux-Poissons - 1, L-2345 Luxembourg",
+    "description": "Theater-Tour Führung, Theatralische Führung Die Führung mit Theateranimation bietet einen Überblick über das Wohnen in Luxemburg von der Renaissance bis zum 21. Jahrhundert. Alle Termine : - 23/11/2025, 11:00, LU - 10/01/2027, 11:00, LU Preis : Frei ab 6 Jahren: Auf Anmeldung : +352 47 93 30-214/414 servicedespublics@mnaha.etat.lu Mehr erfahren",
+    "url": "https://www.echo.lu/fr/experiences/de-schrainer-biwer-CofyWG",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "3384c9e5ba98",
@@ -686,6 +714,20 @@
     "reason": "texte en luxembourgeois (4 mots typiques)"
   },
   {
+    "id": "6daf08d0198f",
+    "title": "Jahreskonzert",
+    "start": "2027-01-16T20:00",
+    "end": "",
+    "venue": "Centre Culturel Weiswampach",
+    "address": "Schullweeg 9, L-9990 Weiswampach",
+    "description": "Jahreskonzert",
+    "url": "https://www.echo.lu/fr/experiences/concert-de-gala-U-0Yuu",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "be128e7b0ccc",
     "title": "Zessinger Büchermarkt",
     "start": "2027-01-17T10:00",
@@ -1100,6 +1142,20 @@
     "address": "rue St. Joseph 1, L-1838 LUXEMBOURG",
     "description": "Verkauf von Secondhand-Büchern, die nach Sprachen und Rubriken präsentiert werden. Der Erlös ist für ausgewählte schulische und pädagogische Projekte bestimmt.",
     "url": "https://www.echo.lu/fr/experiences/second-hand-booksale-J3AoLz",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "b66d929bd1de",
+    "title": "Flüchtige Atmosphären",
+    "start": "2027-01-23T14:00",
+    "end": "",
+    "venue": "Nationalmusée um Fëschmaart",
+    "address": "Marché-aux-Poissons - 1, L-2345 Luxembourg",
+    "description": "Familienworkshop Workshop mit Chloé Sobczyk Entdecken Sie die Ausstellung „From Renoir to Monet“! Dieser Familienworkshop taucht ein in die magische Welt der impressionistischen Maler des 19. Jahrhunderts. Ausgehend von einer Fotografie erproben Groß und Klein die Geheimnisse der impressionistischen Malerei. Pinsel, leuchtende Farben und schnelle Tupfer: Schaffen Sie als Familie Ihr eigenes Meisterwerk! Eine bereichernde Kunsterfahrung, die Kunst für alle zugänglich und unterhaltsam macht. Alle Termine : - 08/11/2026, 14:00, FR/LU - 23/01/2027, 14:00, FR/LU - 28/02/2027, 14:00, FR/LU - 20/03/2027, 14:00, FR/LU Preis : 12 €: ab 8 Jahren: auf Anmeldung : +352 47 93 30-214/414 servicedespublics@mnaha.etat.lu Mehr erfahren",
+    "url": "https://www.echo.lu/fr/experiences/ephemeral-atmospheres-kD2Olc",
     "source": "ECHO API (officielle)",
     "echo": true,
     "status": "confirmé",
@@ -1721,6 +1777,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (10 mots typiques)"
+  },
+  {
+    "id": "40f7f0c00efb",
+    "title": "Simone Decker. Lëtzebuerger Konschtpräis 2026",
+    "start": "2027-01-31T16:00",
+    "end": "",
+    "venue": "Nationalmusée um Fëschmaart",
+    "address": "Marché-aux-Poissons - 1, L-2345 Luxembourg",
+    "description": "Vernissage Ausstellungseröffnung Seit 2022 zeichnet das luxemburgische Kulturministerium alle zwei Jahre eine Künstlerin oder einen Künstler mit dem Lëtzebuerger Konschtpräis aus. Der Preis ist mit 10.000 € dotiert und ehrt Künstler für ihr Gesamtwerk und ihr kontinuierliches Engagement für die luxemburgische Kunstszene. Der/die Künstler/in muss Luxemburger/in sein, in Luxemburg leben oder einen sonstigen besonderen Bezug zum Land haben. Nach der Verleihung des Preises an Berthe Lutgen im Jahr 2022 und an Marc-Henri Reckinger im Jahr 2024 wählte eine Fachjury Simone Decker zur Preisträgerin des Jahres 2026. Alle Termine : - 12/11/2026, 18:00, FR/EN/DE/LU - 07/01/2027, 18:00, LU - 31/01/2027, 16:00, FR - 11/02/2027, 18:00, EN - 28/02/2027, 16:00, FR - 07/03/2027, 16:00, LU - 21/03/2027, 16:00, EN Preis : Frei Mehr erfahren",
+    "url": "https://www.echo.lu/fr/experiences/simone-decker-letzebuerger-konschtprais-2026-IlM5X9",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
   },
   {
     "id": "2ff991ae61c0",
