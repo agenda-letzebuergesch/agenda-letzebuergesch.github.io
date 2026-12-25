@@ -56,6 +56,20 @@
     "reason": "lb déclaré + mention explicite dans le texte"
   },
   {
+    "id": "218ed3c3d15f",
+    "title": "Generalversammlung 2026",
+    "start": "2026-12-27T18:00",
+    "end": "2026-12-27T21:00",
+    "venue": "Centre Culturel Härenhaus",
+    "address": "Gäich 6, 9365 Eppeldorf",
+    "description": "Der Vorstand der Eppelduerfer lädt herzlich zur Generalversammlung 2026 um 18:00 Uhr im Härenhaus in Eppeldorf ein. Hier rekapitulieren wir das letzte Jahr und gestalten gemeinsam die Zukunft des Vereins. Im Anschluss startet ab 21:00 Uhr eine Afterparty im Clubsaal, um das Jahr gemeinsam ausklingen zu lassen! Diese Veranstaltung ist öffentlich. Jeder ist willkommen, dazuzustoßen. Die Mitglieder der Eppelduerfer werden gebeten, anwesend zu sein oder ihre Stimme schriftlich auf ein anderes Mitglied zu übertragen (Formular unten). Wir heißen auch die Spaghettisfest-Crew , die welan.lu-Crew 2026 und unsere Partner vom Spaghettisfest und welan.lu herzlich willkommen, um sich hier einzubringen und mitzudiskutieren. Dies gilt auch dann, wenn man kein Mitglied ist. Für Essen und Getränke ist gesorgt! Wir freuen uns auf euch alle!",
+    "url": "https://www.echo.lu/fr/experiences/generalversammlung-2026-GkDpy3",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "f272c7ce95b0",
     "title": "Kreativer Winterspaß für die ganze Familie !",
     "start": "2026-12-29T14:00",
@@ -3485,20 +3499,6 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (8 mots typiques)"
-  },
-  {
-    "id": "c20b87c80252",
-    "title": "Atelier danse et théâtre",
-    "start": "2027-03-14T14:00",
-    "end": "",
-    "venue": "Aalt Stadhaus",
-    "address": "Avenue Charlotte 38, L-4530 Differdange",
-    "description": "Dans l’univers de Glittergirl Et si les objets du quotidien devenaient les accessoires d’une aventure extraordinaire? En écho au spectacle Glittergirl , les enfants sont invités à plonger dans un univers imaginaire où le mouvement, le jeu et la créativité sont au coeur de l’expérience. À travers une série de jeux corporels et d’explorations théâtrales, ils partiront à la découverte des objets qui peuplent le spectacle: un bonnet magique, une couverture, une longue-vue et bien d’autres surprises. Comment transformer une couverture en cape, en abri ou en paysage? Quels pouvoirs mystérieux peut cacher un bonnet? Que peut-on découvrir en regardant le monde à travers une longue-vue? Seul, à deux ou en groupe, chacun sera amené à inventer des gestes, à explorer diff érentes façons de bouger, à imaginer des personnages et à donner vie à de petites histoires en mouvement. Cet atelier ludique et participatif invite les enfants à développer leur imagination, leur expression corporelle et leur plaisir de jouer ensemble, tout en prolongeant de manière créative l’univers de Glittergirl. Informations additionnelles Produktioun: Finestra Kollektiv, Nuit de la culture Esch avec l’aide de la Fondation Indépendance BIL, la Bourse Aide à la Création du Ministère de la Culture Alter: ab 4 Joer Sprooch: Lëtzebuergesch Dauer: 45 Minutten En savoir plus",
-    "url": "https://www.echo.lu/fr/experiences/atelier-danse-et-theatre-fujdwn",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "probable",
-    "reason": "mention « en luxembourgeois » dans le texte, lb non déclaré"
   },
   {
     "id": "adcf732f76de",

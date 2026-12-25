@@ -1,27 +1,6 @@
 {
-  "verifier": [
-    {
-      "id": "c20b87c80252",
-      "title": "Atelier danse et théâtre",
-      "start": "2027-03-14T14:00",
-      "end": "",
-      "venue": "Aalt Stadhaus",
-      "url": "https://www.echo.lu/fr/experiences/atelier-danse-et-theatre-fujdwn",
-      "reason": "mention « en luxembourgeois » dans le texte, lb non déclaré",
-      "snippet": "Dans l’univers de Glittergirl Et si les objets du quotidien devenaient les accessoires d’une aventure extraordinaire? En écho au spectacle Glittergirl , les enfants sont invités à plonger dans un univers imaginaire où le mouvement, le jeu et la créat"
-    }
-  ],
+  "verifier": [],
   "sauver": [
-    {
-      "id": "218ed3c3d15f",
-      "title": "Generalversammlung 2026",
-      "start": "2026-12-27T18:00",
-      "end": "2026-12-27T21:00",
-      "venue": "Centre Culturel Härenhaus",
-      "url": "https://www.echo.lu/fr/experiences/generalversammlung-2026-GkDpy3",
-      "reason": "lb déclaré mais aucune indication dans le texte",
-      "snippet": "Der Vorstand der Eppelduerfer lädt herzlich zur Generalversammlung 2026 um 18:00 Uhr im Härenhaus in Eppeldorf ein. Hier rekapitulieren wir das letzte Jahr und gestalten gemeinsam die Zukunft des Vereins. Im Anschluss startet ab 21:00 Uhr eine Afterp"
-    },
     {
       "id": "a613fda22a2b",
       "title": "Wanter Soldefest",
