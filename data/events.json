@@ -1148,6 +1148,34 @@
     "reason": "texte en luxembourgeois (5 mots typiques)"
   },
   {
+    "id": "21de942c0e7c",
+    "title": "Winter Weather Saturday: Hurricane in a Bottle auf Deutsch und Luxemburgisch",
+    "start": "2027-01-23T11:00",
+    "end": "2027-01-23T11:45",
+    "venue": "Centre Sociétaire et Sportif Gare",
+    "address": "Rue de Strasbourg 29, 2561 Luxembourg",
+    "description": "Kinder von 5 bis 11 Jahren bauen in einem 50-minütigen Workshop auf Deutsch und Luxemburgisch eine Luftkanone und beobachten einen Tornadowirbel. Die Workshops „Winter Weather Saturday“ führen Kinder in einem zweisprachigen Rahmen praktisch an die Naturwissenschaften heran. Jedes Experiment in diesem Workshop am Vormittag wird von der Kursleitung des Junior Einsteins Science Club auf Deutsch und Luxemburgisch erklärt. Die Workshops am Nachmittag finden auf Französisch und Englisch statt. Hurricane in a Bottle findet am Samstag, dem 23. Januar 2027, von 11.00 bis 11.50 Uhr im Centre Sociétaire et Sportif Gare statt (29 rue de Strasbourg, L-2561 Luxembourg). Der Workshop richtet sich an Kinder von 5 bis 11 Jahren und kostet 30 Euro pro Kind, zahlbar bei der Buchung. Der Workshop befasst sich mit Luftbewegungen, Luftdruck und Wirbeln, jenen rotierenden Formen, die Hurrikans und Tornados bilden. Jedes Kind verwandelt einen Becher und einen Ballon in eine Luftkanone und schießt unsichtbare Luftstöße ab, um ein Becherziel umzuwerfen. Danach verbindet die Kursleitung zwei Flaschen mit gefärbtem Wasser, und die Kinder beobachten, wie ein Tornado von einer Flasche in die andere wirbelt. Möglicherweise lernen sie auch den Coriolis-Effekt kennen, der erklärt, warum Stürme rotieren. Derselbe Workshop findet auch um 15.00 Uhr statt. Am selben Tag finden zwei weitere Workshops statt, jeweils vormittags und nachmittags, die einzeln gebucht werden können: Storm Watch Lab um 10.00 und 14.00 Uhr sowie Blubber Gloves um 12.00 und 16.00 Uhr. Die Eltern bringen ihre Kinder und holen sie wieder ab. Während der Workshops müssen sie nicht anwesend sein. Laborkittel und Schutzbrillen werden gestellt. Die Plätze sind begrenzt. Fragen beantwortet das Team unter luxembourg@junioreinsteinsscienceclub.com oder +352 621 888 799.",
+    "url": "https://www.echo.lu/fr/experiences/winter-weather-saturday-hurricane-in-a-bottle-B_0gGR",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
+    "id": "3db813074743",
+    "title": "Winter Weather Saturday: Blubber Gloves auf Deutsch und Luxemburgisch",
+    "start": "2027-01-23T12:00",
+    "end": "2027-01-23T12:45",
+    "venue": "Centre Sociétaire et Sportif Gare",
+    "address": "Rue de Strasbourg 29, 2561 Luxembourg",
+    "description": "Kinder von 5 bis 11 Jahren testen in einem 50-minütigen Workshop auf Deutsch und Luxemburgisch, wie gut eine Fettschicht Polartiere warmhält. Die Workshops „Winter Weather Saturday“ führen Kinder in einem zweisprachigen Rahmen praktisch an die Naturwissenschaften heran. Jedes Experiment in diesem Workshop am Vormittag wird von der Kursleitung des Junior Einsteins Science Club auf Deutsch und Luxemburgisch erklärt. Die Workshops am Nachmittag finden auf Französisch und Englisch statt. Blubber Gloves findet am Samstag, dem 23. Januar 2027, von 12.00 bis 12.50 Uhr im Centre Sociétaire et Sportif Gare statt (29 rue de Strasbourg, L-2561 Luxembourg). Der Workshop richtet sich an Kinder von 5 bis 11 Jahren und kostet 30 Euro pro Kind, zahlbar bei der Buchung. Der Workshop widmet sich der Frage, wie Eisbären, Robben und Pinguine die extreme Kälte überleben. Jedes Kind schlüpft mit einer Hand in einen Handschuh mit Fettschicht, taucht sie in Eiswasser und vergleicht das Gefühl mit dem kurzen Eintauchen der bloßen Hand. In Gruppen ordnen die Kinder zu, welche Überlebensstrategie Eisbär, Pinguin, Robbe und Polarfuchs jeweils nutzen. Außerdem drücken sie ein Spielzeugtier mit und ohne Schneeschuhe aus Pappe in Schnee aus Mehl, um zu sehen, warum große Tatzen einen Eisbären vor dem Einsinken bewahren. Während des Workshops wird nichts probiert, und eventuelle Nahrungsmittelallergien teilen die Familien bei der Buchung mit. Derselbe Workshop findet auch um 16.00 Uhr statt. Am selben Tag finden zwei weitere Workshops statt, jeweils vormittags und nachmittags, die einzeln gebucht werden können: Storm Watch Lab um 10.00 und 14.00 Uhr sowie Hurricane in a Bottle um 11.00 und 15.00 Uhr. Die Eltern bringen ihre Kinder und holen sie wieder ab. Während der Workshops müssen sie nicht anwesend sein. Laborkittel und Schutzbrillen werden gestellt. Die Plätze sind begrenzt. Fragen beantwortet das Team unter luxembourg@junioreinsteinsscienceclub.com oder +352 621 888 799.",
+    "url": "https://www.echo.lu/fr/experiences/winter-weather-saturday-blubber-gloves-6sMo6b",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "4f21107534f7",
     "title": "Zessinger Büchermarkt",
     "start": "2027-01-23T14:00",
