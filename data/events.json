@@ -28,48 +28,6 @@
     "reason": "texte en luxembourgeois (15 mots typiques)"
   },
   {
-    "id": "9c604cef2f1b",
-    "title": "Wantertrëppeldeeg am Éislek",
-    "start": "2026-12-27T09:30",
-    "end": "2026-12-27T15:30",
-    "venue": "Parking Gare Drauffelt",
-    "address": "Gare, L-9746 DRAUFFELT",
-    "description": "Geführte Winterwanderung & traditionelles Mittagessen Raus aus dem Alltag, rein in die Winterlandschaft! Schon mit den ersten Schritten lassen Sie die Hektik hinter sich. Am Sonntag, 27. Dezember 2026, laden wir Sie herzlich zu einer geführten Winterwanderung durch die idyllische Natur des Éislek zwischen Drauffelt und Munshausen ein. Traditionelles Mittagessen in der Robbesscheier (inklusive): Bouchée à la Reine Ham, Fritten an Zalot (Schinken, Pommes & Salat) Vegetarische Alternative Inkl. einem Stück hausgemachter Torte Rückweg: Nach dem Essen führt der Weg in entspanntem Tempo entlang des Irbachs zurück nach Drauffelt. (Alternativ steht Ihnen nach dem Mittagessen auf Voranmeldung ein Minibus-Transfer nach Drauffelt zur Verfügung.) Wichtige Infos: Start: 09:30 Uhr – Bahnhof Drauffelt (nutzen Sie die kostenlosen öffentlichen Verkehrsmittel!) Gesamtstrecke: 12,5 km (Schwierigkeitsgrad: mittel) Hinweise: Geeignetes Schuhwerk erforderlich · Nicht für Kinderwagen geeignet Preis: 36,00 € / Erwachsene(r) | 18,00 € / Kind (< 12 Jahre) – inkl. Essen, hausgemachter Torte & geführter Wanderung Anmeldung & Zahlung (erforderlich): Anmeldung per E-Mail an info@touristcenter.lu oder telefonisch unter (+352) 92 17 45 1. Die Bestätigung erfolgt durch Überweisung auf das Konto IBAN LU72 0025 1590 6123 7500 mit dem Vermerk: Wantertrëppeldeeg 27.12.2026 + Name (wie bei der Buchung angegeben).",
-    "url": "https://www.echo.lu/fr/experiences/wantertreppeldeeg-am-eislek-v3YUf1",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "rattrapé manuellement"
-  },
-  {
-    "id": "875d7b7d8970",
-    "title": "Visites guidées de l'exposition \"La vie secrète du Naturmusée\"",
-    "start": "2026-12-27T16:00",
-    "end": "2026-12-27T17:00",
-    "venue": "Musée national d'histoire naturelle – Naturmusée",
-    "address": "Rue Münster 25, L-2160 Luxembourg",
-    "description": "Que peut révéler l’ADN présent dans l’air d’une pièce ? Comment un spécimen oublié pendant des décennies dans un tiroir peut-il devenir une découverte scientifique ? Et que peut nous apprendre un fossile vieux de millions d’années ? À l’occasion des 30 ans du Naturmusée dans le Grund, cette nouvelle exposition vous emmène dans les coulisses du musée. Loin des seules vitrines, découvrez le travail qui se cache derrière les collections : comment les spécimens sont collectés, conservés, étudiés et numérisés — et comment les nouvelles technologies permettent aujourd’hui de leur faire raconter des histoires que personne ne pouvait encore lire au moment de leur découverte. Suggéré à partir de 10 ans. 15.11.2026 : en luxembourgeois 29.11.2026 : en français 06.12.2026 : en luxembourgeois 27.12.2026 : en français (avec Patrick Michaely, directeur du musée) 03.01.2027 : en anglais 14.02.2027 : en luxembourgeois (avec Patrick Michaely, directeur du musée) 28.02.2027 : en français 14.03.2027 : en luxembourgeois (avec Patrick Michaely, directeur du musée)",
-    "url": "https://www.echo.lu/fr/experiences/visites-guidees-de-l-exposition-la-vie-secrete-du-naturmusee-uLuwcG",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "lb déclaré + mention explicite dans le texte"
-  },
-  {
-    "id": "218ed3c3d15f",
-    "title": "Generalversammlung 2026",
-    "start": "2026-12-27T18:00",
-    "end": "2026-12-27T21:00",
-    "venue": "Centre Culturel Härenhaus",
-    "address": "Gäich 6, 9365 Eppeldorf",
-    "description": "Der Vorstand der Eppelduerfer lädt herzlich zur Generalversammlung 2026 um 18:00 Uhr im Härenhaus in Eppeldorf ein. Hier rekapitulieren wir das letzte Jahr und gestalten gemeinsam die Zukunft des Vereins. Im Anschluss startet ab 21:00 Uhr eine Afterparty im Clubsaal, um das Jahr gemeinsam ausklingen zu lassen! Diese Veranstaltung ist öffentlich. Jeder ist willkommen, dazuzustoßen. Die Mitglieder der Eppelduerfer werden gebeten, anwesend zu sein oder ihre Stimme schriftlich auf ein anderes Mitglied zu übertragen (Formular unten). Wir heißen auch die Spaghettisfest-Crew , die welan.lu-Crew 2026 und unsere Partner vom Spaghettisfest und welan.lu herzlich willkommen, um sich hier einzubringen und mitzudiskutieren. Dies gilt auch dann, wenn man kein Mitglied ist. Für Essen und Getränke ist gesorgt! Wir freuen uns auf euch alle!",
-    "url": "https://www.echo.lu/fr/experiences/generalversammlung-2026-GkDpy3",
-    "source": "ECHO API (officielle)",
-    "echo": true,
-    "status": "confirmé",
-    "reason": "rattrapé manuellement"
-  },
-  {
     "id": "f272c7ce95b0",
     "title": "Kreativer Winterspaß für die ganze Familie !",
     "start": "2026-12-29T14:00",
