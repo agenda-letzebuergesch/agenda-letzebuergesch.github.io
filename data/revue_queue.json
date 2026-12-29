@@ -2,6 +2,36 @@
   "verifier": [],
   "sauver": [
     {
+      "id": "ea57c02c2fd0",
+      "title": "200 Jahre Michel Rodange",
+      "start": "2027-01-31T14:30",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/200-years-michel-rodange-zXYjhu",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Stadtgeschichte Führung Denkmäler rund um unsere luxemburgische Sprache Michel Rodange wurde am 3. Januar 1827 in Waldbillig geboren. Dieses Jubiläum ist eine Gelegenheit, die Denkmäler und Geburtshäuser rund um unsere luxemburgischen Schriftsteller "
+    },
+    {
+      "id": "55e825a9c133",
+      "title": "Frants Henningsen: Die Malschule für Frauen",
+      "start": "2027-02-09T12:30",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/frants-henningsen-the-painting-school-for-women-Z9rPj8",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Hungry for Culture Veranstaltung Schöne Künste — um 1880, Öl auf Leinwand Zur Mittagszeit bietet Hungry for Culture eine Museums Pause, die den Geist nährt. Von einem unserer Guides zubereitet, führt dieser zwanzigminütige kulturelle Häppchen zu eine"
+    },
+    {
+      "id": "dc3d80cb4be7",
+      "title": "Frants Henningsen: Die Malschule für Frauen",
+      "start": "2027-02-23T12:30",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/frants-henningsen-the-painting-school-for-women-Z9rPj8",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Hungry for Culture Veranstaltung Schöne Künste — um 1880, Öl auf Leinwand Zur Mittagszeit bietet Hungry for Culture eine Museums Pause, die den Geist nährt. Von einem unserer Guides zubereitet, führt dieser zwanzigminütige kulturelle Häppchen zu eine"
+    },
+    {
       "id": "f42ecc6c7e51",
       "title": "Wine Cheese Enjoy 2027!",
       "start": "2027-02-26T18:30",
@@ -50,6 +80,126 @@
       "url": "https://www.echo.lu/fr/experiences/manner-e-steck-iwwer-manner-hir-gefiller-hir-schwachten-starkten-3g2sxS",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Eng gesonge Satir, eng Mëschung aus Theater, Cabaret a Gesank"
+    },
+    {
+      "id": "ea844811ff40",
+      "title": "Skulptieren, rahmen, klicken!",
+      "start": "2027-01-09T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/sculpt-frame-click-kmVJWI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Generationenübergreifender Workshop Workshop Kleine Objekte, große Illusionen Ein riesiger Kaugummi mitten auf einem Platz in Venedig? Manche Kunstwerke entstehen aus Alltagsmaterialien: Kaugummi, Zellophan, Leuchtpapier, Spiegel oder Klebeband. Groß"
+    },
+    {
+      "id": "498866432511",
+      "title": "Skulptieren, rahmen, klicken!",
+      "start": "2027-02-07T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/sculpt-frame-click-kmVJWI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Generationenübergreifender Workshop Workshop Kleine Objekte, große Illusionen Ein riesiger Kaugummi mitten auf einem Platz in Venedig? Manche Kunstwerke entstehen aus Alltagsmaterialien: Kaugummi, Zellophan, Leuchtpapier, Spiegel oder Klebeband. Groß"
+    },
+    {
+      "id": "49b9ee543204",
+      "title": "Skulptieren, rahmen, klicken!",
+      "start": "2027-03-21T14:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/sculpt-frame-click-kmVJWI",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Generationenübergreifender Workshop Workshop Kleine Objekte, große Illusionen Ein riesiger Kaugummi mitten auf einem Platz in Venedig? Manche Kunstwerke entstehen aus Alltagsmaterialien: Kaugummi, Zellophan, Leuchtpapier, Spiegel oder Klebeband. Groß"
+    },
+    {
+      "id": "47ff32fbf524",
+      "title": "Geschäfte und Hotels von früher",
+      "start": "2027-03-21T14:30",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/shops-and-hotels-of-the-past-xN6eeG",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Stadtgeschichte Führung Handel und Hotellerie in der Oberstadt Diese Führung mit Robert L. Philippart zeigt, wie sich Handel und Hotellerie in der Oberstadt entwickelten. Wir blicken zurück auf die Festungszeit, die Grand Magasins der Belle Époque un"
+    },
+    {
+      "id": "480205ecd199",
+      "title": "Samurai. Beyond the Blade",
+      "start": "2027-03-25T18:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/samurai-beyond-the-blade-YfE46f",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Vernissage Ausstellungseröffnung Ausstellung vom 26. März 2027 bis 16. Januar 2028 Das Musée national d'archéologie, d'histoire et d'art (MNAHA) präsentiert Samurai – Beyond the Blade. In enger Zusammenarbeit mit dem renommierten Museo Stibbert in Fl"
+    },
+    {
+      "id": "aaafa3283bfb",
+      "title": "Shibori",
+      "start": "2027-04-17T10:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/shibori-vRoD5M",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Workshop für Erwachsene Workshop Nähen, falten, färben: eine Einführung in die japanische Textilkunst Shibori ist eine der berühmtesten Textiltraditionen Japans, bei der Stoff vor dem Färben genäht, gefaltet und gebunden wird, um stets einzigartige M"
+    },
+    {
+      "id": "53d2818823e5",
+      "title": "Samurai. Beyond the Blade",
+      "start": "2027-04-08T18:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/samurai-beyond-the-blade-r7d9vQ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Regelmäßige Führung Führung Ausstellung In enger Zusammenarbeit mit dem renommierten Museo Stibbert in Florenz entstanden, vereint die Ausstellung rund hundert Kunstopjekte von absoluter Seltenheit, die die Geschichte der legendären japanischen Krieg"
+    },
+    {
+      "id": "6a796e690f42",
+      "title": "Samurai. Beyond the Blade",
+      "start": "2027-04-25T16:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/samurai-beyond-the-blade-r7d9vQ",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Regelmäßige Führung Führung Ausstellung In enger Zusammenarbeit mit dem renommierten Museo Stibbert in Florenz entstanden, vereint die Ausstellung rund hundert Kunstopjekte von absoluter Seltenheit, die die Geschichte der legendären japanischen Krieg"
+    },
+    {
+      "id": "1dda8d5f1f70",
+      "title": "Richard Serra: Modell der Skulptur „Exchange\"",
+      "start": "2027-04-06T12:30",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/richard-serra-maquette-for-the-sculpture-exchange-Vm4bWO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Hungry for Culture Veranstaltung Schöne Künste — 1996, Stahl Zur Mittagszeit bietet Hungry for Culture eine Museums Pause, die den Geist nährt. Von einem unserer Guides zubereitet, führt dieser zwanzigminütige kulturelle Häppchen zu einem Werk oder O"
+    },
+    {
+      "id": "2c3517cdb360",
+      "title": "Richard Serra: Modell der Skulptur „Exchange\"",
+      "start": "2027-04-20T12:30",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/richard-serra-maquette-for-the-sculpture-exchange-Vm4bWO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Hungry for Culture Veranstaltung Schöne Künste — 1996, Stahl Zur Mittagszeit bietet Hungry for Culture eine Museums Pause, die den Geist nährt. Von einem unserer Guides zubereitet, führt dieser zwanzigminütige kulturelle Häppchen zu einem Werk oder O"
+    },
+    {
+      "id": "3c4479da3a46",
+      "title": "Richard Serra: Modell der Skulptur „Exchange\"",
+      "start": "2027-04-27T12:30",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/richard-serra-maquette-for-the-sculpture-exchange-Vm4bWO",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Hungry for Culture Veranstaltung Schöne Künste — 1996, Stahl Zur Mittagszeit bietet Hungry for Culture eine Museums Pause, die den Geist nährt. Von einem unserer Guides zubereitet, führt dieser zwanzigminütige kulturelle Häppchen zu einem Werk oder O"
+    },
+    {
+      "id": "33af734dc0b7",
+      "title": "Walking Together. Places and Traces",
+      "start": "2027-04-29T18:00",
+      "end": "",
+      "venue": "Nationalmusée um Fëschmaart",
+      "url": "https://www.echo.lu/fr/experiences/walking-together-places-and-traces-ZRKj2S",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Vernissage Ausstellungseröffnung European Month of Photography 2027 — vom 30. April bis 10. Oktober 2027 In einer Zeit, in der Grenzen neu gezogen werden, Erinnerungen aufeinandertreffen und Territorien sich wandeln, bietet Walking Together: Places a"
     },
     {
       "id": "9037a1815a16",
