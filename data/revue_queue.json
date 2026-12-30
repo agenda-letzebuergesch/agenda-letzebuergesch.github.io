@@ -2,6 +2,16 @@
   "verifier": [],
   "sauver": [
     {
+      "id": "68552a7b1a94",
+      "title": "geführte Besichtigung des Schiefermuseums",
+      "start": "2027-01-03T14:30",
+      "end": "2027-01-03T16:30",
+      "venue": "Musée de l'Ardoise Haut-Martelange",
+      "url": "https://www.echo.lu/fr/experiences/guided-tour-of-the-slate-museum-Juc6Ki",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Geführte Besichtigung Unter Tage Führungen im Schiefermuseum – Entdecken Sie die historischen Schiefergruben von Haut-Martelange! Entdecken Sie jeden ersten Sonntag im Monat einen der sehenswertesten Orte des luxemburgischen Industrieerbes! Erkunden "
+    },
+    {
       "id": "ea57c02c2fd0",
       "title": "200 Jahre Michel Rodange",
       "start": "2027-01-31T14:30",
@@ -10,6 +20,16 @@
       "url": "https://www.echo.lu/fr/experiences/200-years-michel-rodange-zXYjhu",
       "reason": "lb déclaré mais aucune indication dans le texte",
       "snippet": "Stadtgeschichte Führung Denkmäler rund um unsere luxemburgische Sprache Michel Rodange wurde am 3. Januar 1827 in Waldbillig geboren. Dieses Jubiläum ist eine Gelegenheit, die Denkmäler und Geburtshäuser rund um unsere luxemburgischen Schriftsteller "
+    },
+    {
+      "id": "f7289dfc9b99",
+      "title": "geführte Besichtigung des Schiefermuseums",
+      "start": "2027-02-07T14:30",
+      "end": "2027-02-07T16:30",
+      "venue": "Musée de l'Ardoise Haut-Martelange",
+      "url": "https://www.echo.lu/fr/experiences/guided-tour-of-the-slate-museum-vcb8tj",
+      "reason": "lb déclaré mais aucune indication dans le texte",
+      "snippet": "Geführte Besichtigung Unter Tage Führungen im Schiefermuseum – Entdecken Sie die historischen Schiefergruben von Haut-Martelange! Entdecken Sie jeden ersten Sonntag im Monat einen der sehenswertesten Orte des luxemburgischen Industrieerbes! Erkunden "
     },
     {
       "id": "55e825a9c133",
