@@ -2661,6 +2661,20 @@
     "reason": "rattrapé manuellement"
   },
   {
+    "id": "fd1cf9ae4f9c",
+    "title": "D’Kris vum Multilateralismus: Lëtzebuerger Perspektiven",
+    "start": "2027-02-23T19:00",
+    "end": "",
+    "venue": "Bibliothèque nationale du Luxembourg",
+    "address": "Avenue John F. Kennedy 37D, L-1855 Luxembourg",
+    "description": "De multilaterale System, deen nom Zweete Weltkrich opgebaut gouf, erlieft eng déif Kris, wärend déi global Erausfuerderungen ëmmer méi grouss ginn. Institutiounen ewéi d’UNO an den Internationale Geriichtshaff kämpfe mat finanziellen a politesche Schwieregkeeten a ginn ëmmer méi staark kritiséiert. Gläichzäiteg gi si vu Regierungen ugegraff, déi déi international Uerdnung, déi op gemeinsame Reegelen, Zesummenaarbecht a kollektiver Sécherheet baséiert, ofschafe wëllen. De Réckgrëff op Gewalt gëtt ëmmer méi zur Normalitéit, an d’Verstéiss géint d’international Recht huelen zou. Wéi eng Konsequenzen huet dës Entwécklung fir d’global Sécherheet a besonnesch fir kleng Staate wéi Lëtzebuerg? Wéi wierkt sech d’Kris op d’Bevëlkerungen am globale Süden an op déi humanitär Acteuren aus? A wéi kënnen d’Zivilgesellschaft an d’Regierungen eng international Uerdnung nees hierstellen, déi op Recht a Gerechtegkeet baséiert? Dës Froe diskutéiere véier Experten: d’Arlette Conzemius, éischt Fra Ambassadrice an der Lëtzebuerger Diplomatie; de Michel Erpelding, Fuerscher am internationale Recht; den Hubert Wurth, fréiere lëtzebuergeschen Ambassadeur bei der UNO; an den Thomas Kauffmann, Direkter vu Care Luxembourg. Moderatioun vum Sonia Da Silva",
+    "url": "https://www.echo.lu/fr/experiences/d-kris-vum-multilateralismus-letzebuerger-perspektiven-jwr8g7",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (16 mots typiques)"
+  },
+  {
     "id": "68743cc9b23a",
     "title": "Klassisches Yoga",
     "start": "2027-02-23T19:00",
@@ -3345,6 +3359,20 @@
     "echo": true,
     "status": "confirmé",
     "reason": "texte en luxembourgeois (6 mots typiques)"
+  },
+  {
+    "id": "908dfbdf416f",
+    "title": "Mir sinn op Lëtzebuerg komm: 16 Fraen, 16 Weeër, 1 Buch",
+    "start": "2027-03-09T19:00",
+    "end": "",
+    "venue": "Bibliothèque nationale du Luxembourg",
+    "address": "Avenue John F. Kennedy 37D, L-1855 Luxembourg",
+    "description": "« Certaines ont appris à nager à contre-courant. Toutes ont appris à ne jamais couler » – dat ass d’Devise vu 16 Frae mat Migratiounshannergrond, déi am Buch Mir sinn op Lëtzebuerg komm vu Femmes Pionnières du Luxembourg hir Geschichten erzielen. Si erziele vum Äddi soen, deen heiansdo fräi gewielt, heiansdo erzwonge wor, vu Kämpf, Zweifel a Leed, mee och vu Resilienz an Erfolleger. Vill bauen hiert Liewen tëscht méi wéi engem Milieu op an droen hir kulturell Ierfschaft mat Stolz. Si sinn net nëmmen Zeien, mee Gestalterinne vun der Migratiounsgeschicht vum Land. Fir den Internationalen Dag vun de Fraen invitéiere mir zu enger Lektür vun Auszich op Franséisch an Däitsch mat enger Diskussioun an Echange mat verschiddene vun den Auteurinne vum Band mat Portraite vun Antonia Afonso, Barbara Agostino, Sasha Baillie, Violetta Caldarelli, Gaby Damjanović, Carisa Delgado, Anja Di Bartolomeo, Sandy Lopes, Lisa Mariotto, Liz May, Neda Moayed-Rafii, Ana Pinto, Bettina Scholl-Sab Interventantë: Carisa Delgado, Liz May an Amela Skenderovic",
+    "url": "https://www.echo.lu/fr/experiences/mir-sinn-op-letzebuerg-komm-16-fraen-16-weeer-1-buch-qqmqU6",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "texte en luxembourgeois (7 mots typiques)"
   },
   {
     "id": "9afb54cb00db",
