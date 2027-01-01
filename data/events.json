@@ -42,6 +42,20 @@
     "reason": "rattrapé manuellement"
   },
   {
+    "id": "68552a7b1a94",
+    "title": "geführte Besichtigung des Schiefermuseums",
+    "start": "2027-01-03T14:30",
+    "end": "2027-01-03T16:30",
+    "venue": "Musée de l'Ardoise Haut-Martelange",
+    "address": "(CR311) Entrée principale, 8823 Haut-Martelange",
+    "description": "Geführte Besichtigung Unter Tage Führungen im Schiefermuseum – Entdecken Sie die historischen Schiefergruben von Haut-Martelange! Entdecken Sie jeden ersten Sonntag im Monat einen der sehenswertesten Orte des luxemburgischen Industrieerbes! Erkunden Sie gemeinsam mit einem engagierten Gästeführer die ehemaligen Schiefergruben von Haut-Martelange, entdecken Sie die historischen Betriebsgebäude und erfahren Sie mehr über das traditionelle Handwerk und den Arbeitsalltag der Schieferarbeiter. Anschließend führt Sie die Besichtigung 42 Meter unter die Erde in den Besucherstollen „Johanna“. Entdecken Sie die beeindruckenden Abbaukammern, in denen einst die Bergleute arbeiteten. Ein besonderes Ausflugsziel in Luxemburg, das Geschichte, Industriekultur und spannende Entdeckungen verbindet – ideal für Familien, Paare und Freunde. Dauer : ca. 2 Stunden Sprache : Luxemburgisch Eintrittspreise : Erwachsene: 20 € Senioren (ab 65 Jahren) & Studierende: 15 € Jugendliche (12–17 Jahre): 12 € Kinder (4–11 Jahre): 10 € Mindestalter für das Besucherbergwerk: 4 Jahre Reservierung erforderlich Telefon: +352 23 640 141 E-Mail: info@ardoise.lu Webshop: https://webshop.ardoise.lu/exhibitions/overview",
+    "url": "https://www.echo.lu/fr/experiences/guided-tour-of-the-slate-museum-Juc6Ki",
+    "source": "ECHO API (officielle)",
+    "echo": true,
+    "status": "confirmé",
+    "reason": "rattrapé manuellement"
+  },
+  {
     "id": "187c9e907b7a",
     "title": "Visites guidées de l'exposition \"La vie secrète du Naturmusée\"",
     "start": "2027-01-03T16:00",
